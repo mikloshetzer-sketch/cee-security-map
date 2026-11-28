@@ -6,6 +6,64 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          27.7,
+          56.3
+        ]
+      },
+      "properties": {
+        "source": "DIRECT_FEED",
+        "feed_name": "The Guardian Europe",
+        "kind": "news_direct",
+        "type": "News",
+        "time": "2026-11-28T03:19:04Z",
+        "title": "Ukraine war briefing: Zelenskyy criticises Trump for calling Putin his ‘friend’; Kyiv deploys new laser weapon",
+        "description": "&lt;p&gt;Ukrainian leader likens Putin to Hitler; laser system intercepts Russian drone but not ready for ‘mass deployment’. What we know on day 1,739&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Volodymyr Zelenskyy has criticised Donald Trump for calling Vladimir Putin &lt;a href=\"https://www.theguardian.com/politics/2026/nov/22/british-right-reform-tory-party-distances-itself-from-trump-putin-friend-post\"&gt;his “friend”&lt;/a&gt;, likening the Russian leader to Adolf Hitler&lt;/strong&gt;. “Of course it’s up to the president of the United States, but ... it’s strange,” the Ukrainian leader told the BBC in an interview aired on Friday. “He is an aggressor, and a killer... He can’t be a friend. Just cannot be. It’s the same that somebody says about Hitler during the second world war, that he’s a good ",
+        "url": "https://www.theguardian.com/world/2026/nov/28/ukraine-war-briefing-zelenskyy-criticises-trump-for-calling-putin-his-friend-kyiv-deploys-new-laser-weapon",
+        "country_hint": "Latvia",
+        "relation_hits": [
+          "Russia",
+          "Russian",
+          "EU"
+        ],
+        "category": "air",
+        "impact_mult": 1.8,
+        "incident_family": "air",
+        "incident_subcategory": "drone",
+        "incident_subtype": "drone_strike",
+        "incident_object": "drone",
+        "incident_action": "impact",
+        "incident_actor": "russia",
+        "incident_target": "transport",
+        "severity": "critical",
+        "classification_confidence": 0.98,
+        "matched_rule_id": "AIR.DRONE.STRIKE",
+        "article_role": "incident",
+        "actual_incident": true,
+        "risk_eligible": true,
+        "fingerprint": {
+          "country": "Latvia",
+          "family": "air",
+          "subcategory": "drone",
+          "subtype": "drone_strike",
+          "object": "drone",
+          "action": "impact",
+          "actor": "russia",
+          "target": "transport",
+          "place": "Latvia",
+          "event_date": "2026-11-28",
+          "hash": "4d5e4674fba10a2816ee1742"
+        },
+        "classification_source": "security_classifier",
+        "classifier_version": "1.1.0",
+        "taxonomy_version": "1.0.1",
+        "rejection_reason": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           19.15,
           52.1
         ]
@@ -234,65 +292,6 @@
           "place": "Poland",
           "event_date": "2026-11-21",
           "hash": "e3ed34a1927c0b205fcc742e"
-        },
-        "classification_source": "security_classifier",
-        "classifier_version": "1.1.0",
-        "taxonomy_version": "1.0.1",
-        "rejection_reason": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          19.15,
-          52.1
-        ]
-      },
-      "properties": {
-        "source": "DIRECT_FEED",
-        "feed_name": "Politico Europe",
-        "kind": "news_direct",
-        "type": "News",
-        "time": "2026-11-21T12:36:56Z",
-        "title": "Russian ship damaged by drone attack in Gulf of Finland, Helsinki and Moscow say",
-        "description": "A cargo ship sailing under the Russian flag was damaged by a drone attack in the Gulf of Finland on Saturday morning, the defense ministry in Helsinki said . Finnish authorities said at a press conference Saturday afternoon that Ukraine carried out the attack in international waters, and that the ship then drifted into Finnish territorial waters in the Eastern Gulf of Finland, according to Yle . Authorities also said that the ship is known to have links with the Russian armed forces, but that it could not be confirmed whether military equipment was on board. Russian state-owned news agency Tass said the vessel was transporting “paints and coatings,” citing a single unnamed source . The ship, which Estonian border authorities identified as Sparta II, was still on fire as of Saturday afterno",
-        "url": "https://www.politico.eu/article/russian-ship-damaged-drone-attack-gulf-finland-helsinki-moscow-say/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication",
-        "country_hint": "Poland",
-        "relation_hits": [
-          "Ukraine",
-          "Russia",
-          "Russian",
-          "Lithuania"
-        ],
-        "category": "air",
-        "impact_mult": 1.12,
-        "incident_family": "air",
-        "incident_subcategory": "aircraft",
-        "incident_subtype": "military_aircraft_incident",
-        "incident_object": "military_aircraft",
-        "incident_action": "damaged",
-        "incident_actor": "russia",
-        "incident_target": "government",
-        "severity": "medium",
-        "classification_confidence": 0.98,
-        "matched_rule_id": "AIR.AIRCRAFT.INCIDENT",
-        "article_role": "incident",
-        "actual_incident": true,
-        "risk_eligible": true,
-        "fingerprint": {
-          "country": "Poland",
-          "family": "air",
-          "subcategory": "aircraft",
-          "subtype": "military_aircraft_incident",
-          "object": "military_aircraft",
-          "action": "damaged",
-          "actor": "russia",
-          "target": "government",
-          "place": "Poland",
-          "event_date": "2026-11-21",
-          "hash": "9df1c1282dbcd289bb394e20"
         },
         "classification_source": "security_classifier",
         "classifier_version": "1.1.0",

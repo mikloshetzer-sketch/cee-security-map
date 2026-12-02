@@ -6,6 +6,125 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          19.15,
+          52.1
+        ]
+      },
+      "properties": {
+        "source": "DIRECT_FEED",
+        "feed_name": "The Guardian Europe",
+        "kind": "news_direct",
+        "type": "News",
+        "time": "2026-12-02T02:03:49Z",
+        "title": "Ukraine war briefing: Rare Russian daylight barrage an attempt to ‘break’ Ukraine, Zelenskyy says",
+        "description": "&lt;p&gt;Daytime missile and drone strike on Ukraine capital kills at least five, wounds dozens. What we know on day 1,743&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Russian strikes on Kyiv claimed at least five lives on Tuesday&lt;/strong&gt;, while Britain said shrapnel &lt;a href=\"https://www.theguardian.com/world/2026/dec/01/russia-launches-mass-missile-and-drone-strikes-on-ukraine\"&gt;hit its ambassador’s residence&lt;/a&gt; in the Ukrainian capital. President Volodymyr Zelenskyy said after the attack that Russia was exploiting Ukraine’s lack of air defences to try to break the country. Russia fired 40 ballistic and cruise missiles ⁠in a rare daytime barrage using its ​strategic bombers, as well as nearly 100 drones of various types, he said. “We know ‌what Russia’s up to: they want to break Ukr",
+        "url": "https://www.theguardian.com/world/2026/dec/02/ukraine-war-briefing-rare-russian-daylight-barrage-an-attempt-to-break-ukraine-zelenskyy-says",
+        "country_hint": "Poland",
+        "relation_hits": [
+          "Ukraine",
+          "Ukrainian",
+          "Russia",
+          "Russian",
+          "EU",
+          "NATO"
+        ],
+        "category": "air",
+        "impact_mult": 1.7200000000000006,
+        "incident_family": "air",
+        "incident_subcategory": "drone",
+        "incident_subtype": "drone_strike",
+        "incident_object": "drone",
+        "incident_action": "impact",
+        "incident_actor": "russia",
+        "incident_target": "civilian",
+        "severity": "critical",
+        "classification_confidence": 0.98,
+        "matched_rule_id": "AIR.DRONE.STRIKE",
+        "article_role": "incident",
+        "actual_incident": true,
+        "risk_eligible": true,
+        "fingerprint": {
+          "country": "Poland",
+          "family": "air",
+          "subcategory": "drone",
+          "subtype": "drone_strike",
+          "object": "drone",
+          "action": "impact",
+          "actor": "russia",
+          "target": "civilian",
+          "place": "Poland",
+          "event_date": "2026-12-02",
+          "hash": "b48c796d6cb44ea086a382c0"
+        },
+        "classification_source": "security_classifier",
+        "classifier_version": "1.1.0",
+        "taxonomy_version": "1.0.1",
+        "rejection_reason": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.7,
+          59.2
+        ]
+      },
+      "properties": {
+        "source": "DIRECT_FEED",
+        "feed_name": "The Guardian World",
+        "kind": "news_direct",
+        "type": "News",
+        "time": "2026-12-01T16:23:10Z",
+        "title": "Fears of hardship in Estonian border city as crossing to Russia closed after spate of attacks",
+        "description": "&lt;p&gt;Residents of Narva, mostly Russian speakers, say closure will make life more difficult, causing more collateral damage from war&lt;/p&gt;&lt;p&gt;A scything wind blasted flurries of snow across the empty car park. The gates leading to the Friendship Bridge were firmly shut. In the gloom of the deserted border post, offices and cabins were dark, but green lights above the inspection lanes still blinked. No one had yet thought to turn them to red.&lt;/p&gt;&lt;p&gt;In Narva, the small Estonian frontier city that was until Tuesday morning a key point of passage from the European Union into Russia, there was a sense of desolation. Local officials sought to cast the closure of the border there – shut on Tuesday after a spate of clandestine attacks blamed by Tallinn on Moscow’s security",
+        "url": "https://www.theguardian.com/world/2026/dec/01/estonia-border-city-narva-russia-crossing-closed",
+        "country_hint": "Estonia",
+        "relation_hits": [
+          "Russia",
+          "Russian",
+          "EU"
+        ],
+        "category": "maritime",
+        "impact_mult": 1.0,
+        "incident_family": "maritime",
+        "incident_subcategory": "port_security",
+        "incident_subtype": "port_disruption",
+        "incident_object": "critical_infrastructure",
+        "incident_action": "closed",
+        "incident_actor": "russia",
+        "incident_target": "transport",
+        "severity": "medium",
+        "classification_confidence": 0.9,
+        "matched_rule_id": "MARITIME.PORT.DISRUPTION",
+        "article_role": "incident",
+        "actual_incident": true,
+        "risk_eligible": true,
+        "fingerprint": {
+          "country": "Estonia",
+          "family": "maritime",
+          "subcategory": "port_security",
+          "subtype": "port_disruption",
+          "object": "critical_infrastructure",
+          "action": "closed",
+          "actor": "russia",
+          "target": "transport",
+          "place": "Estonia",
+          "event_date": "2026-12-01",
+          "hash": "7e432d18b520e735ff4b3cdc"
+        },
+        "classification_source": "security_classifier",
+        "classifier_version": "1.1.0",
+        "taxonomy_version": "1.0.1",
+        "rejection_reason": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           27.7,
           56.3
         ]

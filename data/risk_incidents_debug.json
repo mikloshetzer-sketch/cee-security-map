@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-01T08:25:46.344184+00:00",
+  "generated_utc": "2026-12-02T10:00:29.372149+00:00",
   "purpose": "Exact validated incident records admitted to cee_country_risk_v2.",
   "model": "cee_country_risk_v2",
   "window_days": 7,
   "totals": {
-    "incident_count": 0,
-    "local_event_count": 0,
+    "incident_count": 1,
+    "local_event_count": 1,
     "crossborder_event_count": 0
   },
   "country_summary": {
@@ -20,9 +20,13 @@
       "source_files": {}
     },
     "Romania": {
-      "incident_count": 0,
-      "category_counts": {},
-      "source_files": {}
+      "incident_count": 1,
+      "category_counts": {
+        "drone": 1
+      },
+      "source_files": {
+        "local_events.geojson": 1
+      }
     },
     "Slovakia": {
       "incident_count": 0,
@@ -53,7 +57,29 @@
   "countries": {
     "Czech Republic": [],
     "Hungary": [],
-    "Romania": [],
+    "Romania": [
+      {
+        "id": "3b159cd550a4ec320338",
+        "date": "2026-12-02",
+        "time": "2026-12-02T05:00:46+00:00",
+        "category": "drone",
+        "severity": "low",
+        "title": "Comandantul paradei militare de 1 Decembrie: Știu deja ce e de făcut pentru anul viitor",
+        "source": "Digi24",
+        "url": "https://www.digi24.ro/stiri/actualitate/comandantul-paradei-militare-de-1-decembrie-stiu-deja-ce-e-de-facut-pentru-anul-viitor-4061259",
+        "source_file": "local_events.geojson",
+        "classification_source": "security_classifier_compatible_local",
+        "actual_incident": true,
+        "risk_eligible": null,
+        "article_role": "incident",
+        "incident_family": "air",
+        "incident_subcategory": "drone",
+        "incident_subtype": "drone_detection",
+        "classification_confidence": 0.82,
+        "matched_rule_id": "AIR.DRONE.DETECTION",
+        "fingerprint_hash": "7a578d7616f5cd664924f0e4"
+      }
+    ],
     "Slovakia": [],
     "Poland": [],
     "Lithuania": [],

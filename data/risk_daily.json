@@ -1,24 +1,27 @@
 {
-  "generated_utc": "2026-12-02T10:00:29.371453+00:00",
+  "generated_utc": "2026-12-03T14:25:37.267560+00:00",
   "country_scores": {
     "Czech Republic": {
-      "normalized": 0.0,
-      "overall": "insufficient_data",
+      "normalized": 2.071,
+      "overall": "elevated",
       "confidence": "low",
-      "confidence_value": 0.2,
+      "confidence_value": 0.355,
       "dimensions": {
-        "incident_pressure": 0.0,
-        "military_drone": 0.0,
+        "incident_pressure": 1.667,
+        "military_drone": 2.857,
         "cyber": 0.0,
         "infrastructure": 0.0,
         "crossborder": 0.0,
-        "trend": 0.0
+        "trend": 10.0
       },
-      "drivers": [],
-      "local_event_count": 0,
+      "drivers": [
+        "friss aktivitási trend",
+        "katonai és drónaktivitás"
+      ],
+      "local_event_count": 1,
       "infra_proximity_count": 0,
       "high_critical_infra_count": 0,
-      "evidence_status": "no_validated_evidence",
+      "evidence_status": "observed",
       "model": "cee_country_risk_v2",
       "weights": {
         "incident_pressure": 0.3,
@@ -58,26 +61,23 @@
       }
     },
     "Romania": {
-      "normalized": 2.071,
-      "overall": "elevated",
+      "normalized": 0.0,
+      "overall": "insufficient_data",
       "confidence": "low",
-      "confidence_value": 0.355,
+      "confidence_value": 0.2,
       "dimensions": {
-        "incident_pressure": 1.667,
-        "military_drone": 2.857,
+        "incident_pressure": 0.0,
+        "military_drone": 0.0,
         "cyber": 0.0,
         "infrastructure": 0.0,
         "crossborder": 0.0,
-        "trend": 10.0
+        "trend": 0.0
       },
-      "drivers": [
-        "friss aktivitási trend",
-        "katonai és drónaktivitás"
-      ],
-      "local_event_count": 1,
+      "drivers": [],
+      "local_event_count": 0,
       "infra_proximity_count": 0,
       "high_critical_infra_count": 0,
-      "evidence_status": "observed",
+      "evidence_status": "no_validated_evidence",
       "model": "cee_country_risk_v2",
       "weights": {
         "incident_pressure": 0.3,
@@ -231,7 +231,7 @@
   },
   "countries": [
     {
-      "country": "Romania",
+      "country": "Czech Republic",
       "overall": "elevated",
       "overall_score": 2.071,
       "normalized": 2.071,
@@ -251,7 +251,7 @@
       }
     },
     {
-      "country": "Czech Republic",
+      "country": "Hungary",
       "overall": "insufficient_data",
       "overall_score": 0.0,
       "normalized": 0.0,
@@ -268,7 +268,7 @@
       }
     },
     {
-      "country": "Hungary",
+      "country": "Romania",
       "overall": "insufficient_data",
       "overall_score": 0.0,
       "normalized": 0.0,

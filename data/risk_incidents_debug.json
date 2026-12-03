@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-02T10:00:29.372149+00:00",
+  "generated_utc": "2026-12-03T14:25:37.268485+00:00",
   "purpose": "Exact validated incident records admitted to cee_country_risk_v2.",
   "model": "cee_country_risk_v2",
   "window_days": 7,
@@ -10,9 +10,13 @@
   },
   "country_summary": {
     "Czech Republic": {
-      "incident_count": 0,
-      "category_counts": {},
-      "source_files": {}
+      "incident_count": 1,
+      "category_counts": {
+        "kinetic_attack": 1
+      },
+      "source_files": {
+        "local_events.geojson": 1
+      }
     },
     "Hungary": {
       "incident_count": 0,
@@ -20,13 +24,9 @@
       "source_files": {}
     },
     "Romania": {
-      "incident_count": 1,
-      "category_counts": {
-        "drone": 1
-      },
-      "source_files": {
-        "local_events.geojson": 1
-      }
+      "incident_count": 0,
+      "category_counts": {},
+      "source_files": {}
     },
     "Slovakia": {
       "incident_count": 0,
@@ -55,31 +55,31 @@
     }
   },
   "countries": {
-    "Czech Republic": [],
-    "Hungary": [],
-    "Romania": [
+    "Czech Republic": [
       {
-        "id": "3b159cd550a4ec320338",
-        "date": "2026-12-02",
-        "time": "2026-12-02T05:00:46+00:00",
-        "category": "drone",
-        "severity": "low",
-        "title": "Comandantul paradei militare de 1 Decembrie: Știu deja ce e de făcut pentru anul viitor",
-        "source": "Digi24",
-        "url": "https://www.digi24.ro/stiri/actualitate/comandantul-paradei-militare-de-1-decembrie-stiu-deja-ce-e-de-facut-pentru-anul-viitor-4061259",
+        "id": "7dfaaf8430d0499c1d75",
+        "date": "2026-12-03",
+        "time": "2026-12-03T12:42:00+00:00",
+        "category": "kinetic_attack",
+        "severity": "high",
+        "title": "Střelba na branku, rychlobalení dárků i nošení plyšáků. Kapličtí studenti uspořádali hry pro seniory",
+        "source": "iROZHLAS",
+        "url": "https://www.irozhlas.cz/zivotni-styl/spolecnost/strelba-na-branku-rychlobaleni-darku-i-noseni-plysaku-kaplicti-studenti_2612031342_raf",
         "source_file": "local_events.geojson",
         "classification_source": "security_classifier_compatible_local",
         "actual_incident": true,
         "risk_eligible": null,
         "article_role": "incident",
-        "incident_family": "air",
-        "incident_subcategory": "drone",
-        "incident_subtype": "drone_detection",
-        "classification_confidence": 0.82,
-        "matched_rule_id": "AIR.DRONE.DETECTION",
-        "fingerprint_hash": "7a578d7616f5cd664924f0e4"
+        "incident_family": "ground",
+        "incident_subcategory": "armed_incident",
+        "incident_subtype": "shooting",
+        "classification_confidence": 0.76,
+        "matched_rule_id": "GROUND.ARMED.SHOOTING",
+        "fingerprint_hash": "31855a32d1caa61974057adc"
       }
     ],
+    "Hungary": [],
+    "Romania": [],
     "Slovakia": [],
     "Poland": [],
     "Lithuania": [],

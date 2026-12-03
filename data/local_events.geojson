@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "generated_utc": "2026-12-02T10:00:23.423887+00:00",
+  "generated_utc": "2026-12-03T14:25:29.344321+00:00",
   "classifier_version": "1.1.0",
   "taxonomy_version": "1.0.1",
   "features": [
@@ -9,64 +9,63 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.9668,
-          45.9432
+          15.473,
+          49.8175
         ]
       },
       "properties": {
-        "id": "3b159cd550a4ec320338",
-        "title": "Comandantul paradei militare de 1 Decembrie: Știu deja ce e de făcut pentru anul viitor",
-        "summary": "Mobilizare uriașă pentru parada de Ziua Națională în Capitală. Peste 2.000 de militari, alături de trupe din statele aliate NATO, zeci de vehicule și avioane de luptă au urmat un program gândit la secundă. În spatele spectacolului, au stat ore întregi de repetiții. Despre provocările din spatele acestui eveniment urmărit de mii de oameni în stradă și de milioane în fața televizoarelor a vorbit la Digi24 cel care a coordonat parada din acest an, general-locotenent Dragoș Iacob, locțiitor al șefului Statului Major al Apărării. Acesta a spus că fiecare paradă este diferită și că a observat câteva aspecte care pot fi îmbunătățite pentru anul viitor. În plus, Dragoș Iacob a vorbit și despre înzestrarea armatei, numărul militari necesari României, precum și despre drone, noua tehnologie folosită",
-        "source": "Digi24",
-        "url": "https://www.digi24.ro/stiri/actualitate/comandantul-paradei-militare-de-1-decembrie-stiu-deja-ce-e-de-facut-pentru-anul-viitor-4061259",
-        "published": "Wed, 02 Dec 2026 07:00:46 +0200",
-        "country": "Romania",
+        "id": "7dfaaf8430d0499c1d75",
+        "title": "Střelba na branku, rychlobalení dárků i nošení plyšáků. Kapličtí studenti uspořádali hry pro seniory",
+        "summary": "Studenti Střední odborné školy Kaplice uspořádali ve spolupráci s Českým červeným křížem sportovní seniorské hry. Senioři si zde zkusili střelbu hokejkou a hod na cíl i více vánoční aktivity, jako je balení dárků a zdobení stromku na čas. „Díky spolupráci se střední školou podporujeme mezigenerační setkávání studentů a seniorů,“ říká pro Český rozhlas České Budějovice ředitelka českokrumlovské pobočky červeného kříže Michaela Šrenková.",
+        "source": "iROZHLAS",
+        "url": "https://www.irozhlas.cz/zivotni-styl/spolecnost/strelba-na-branku-rychlobaleni-darku-i-noseni-plysaku-kaplicti-studenti_2612031342_raf",
+        "published": "Thu, 03 Dec 2026 13:42:00 +0100",
+        "country": "Czechia",
         "city": null,
-        "family": "air",
-        "subcategory": "drone",
-        "subtype": "drone_detection",
-        "object": "drone",
-        "action": "detected",
-        "actor": "nato",
+        "family": "ground",
+        "subcategory": "armed_incident",
+        "subtype": "shooting",
+        "object": "firearm",
+        "action": "shooting",
+        "actor": "unknown",
         "target": "unknown",
         "context": [],
         "consequences": [],
-        "severity": "low",
-        "confidence": 0.82,
+        "severity": "high",
+        "confidence": 0.76,
         "article_role": "incident",
         "actual_incident": true,
-        "matched_rule_id": "AIR.DRONE.DETECTION",
+        "matched_rule_id": "GROUND.ARMED.SHOOTING",
         "fingerprint": {
-          "country": "Romania",
-          "family": "air",
-          "subcategory": "drone",
-          "subtype": "drone_detection",
-          "object": "drone",
-          "action": "detected",
-          "actor": "nato",
+          "country": "Czechia",
+          "family": "ground",
+          "subcategory": "armed_incident",
+          "subtype": "shooting",
+          "object": "firearm",
+          "action": "shooting",
+          "actor": "unknown",
           "target": "unknown",
-          "place": "Romania",
-          "event_date": "Wed, 02 De",
-          "hash": "7a578d7616f5cd664924f0e4"
+          "place": "Czechia",
+          "event_date": "Thu, 03 De",
+          "hash": "31855a32d1caa61974057adc"
         },
         "classifier_version": "1.1.0",
         "taxonomy_version": "1.0.1",
         "matched_terms": {
           "article_role": [],
           "objects": [
-            "drone"
+            "firearm",
+            "inferred:shooting"
           ],
           "actions": [
-            "detected",
-            "observat"
+            "shooting",
+            "střelba"
           ],
           "targets": [],
-          "actors": [
-            "nato"
-          ],
+          "actors": [],
           "consequences": [],
           "extra_context": [
-            "feed_country=Romania",
+            "feed_country=Czechia",
             "geocode_quality=country_fallback"
           ]
         },
@@ -75,11 +74,36 @@
           "base": 0.2,
           "object_match": 0.2,
           "action_match": 0.2,
-          "actor_match": 0.06,
           "country_match": 0.1,
           "supporting_evidence": 0.06
         },
         "candidate_rules": [
+          {
+            "rule_id": "GROUND.ARMED.SHOOTING",
+            "family": "ground",
+            "subcategory": "armed_incident",
+            "subtype": "shooting",
+            "severity": "high",
+            "priority": 0,
+            "score": 2.26,
+            "matched": true,
+            "missing": [],
+            "matched_context": []
+          },
+          {
+            "rule_id": "GROUND.ARMED.ATTACK",
+            "family": "ground",
+            "subcategory": "armed_incident",
+            "subtype": "armed_attack",
+            "severity": "high",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "actions:all:attacked"
+            ],
+            "matched_context": []
+          },
           {
             "rule_id": "AIR.DRONE.DETECTION",
             "family": "air",
@@ -87,9 +111,12 @@
             "subtype": "drone_detection",
             "severity": "low",
             "priority": 0,
-            "score": 2.26,
-            "matched": true,
-            "missing": [],
+            "score": 0.0,
+            "matched": false,
+            "missing": [
+              "objects:all:drone",
+              "actions:all:detected"
+            ],
             "matched_context": []
           },
           {
@@ -99,9 +126,10 @@
             "subtype": "drone_intrusion",
             "severity": "medium",
             "priority": 0,
-            "score": 1.1,
+            "score": 0.0,
             "matched": false,
             "missing": [
+              "objects:all:drone",
               "actions:all:entered"
             ],
             "matched_context": []
@@ -113,9 +141,10 @@
             "subtype": "drone_interception",
             "severity": "medium",
             "priority": 0,
-            "score": 1.1,
+            "score": 0.0,
             "matched": false,
             "missing": [
+              "objects:all:drone",
               "actions:all:intercepted"
             ],
             "matched_context": []
@@ -127,9 +156,10 @@
             "subtype": "drone_shootdown",
             "severity": "high",
             "priority": 0,
-            "score": 1.1,
+            "score": 0.0,
             "matched": false,
             "missing": [
+              "objects:all:drone",
               "actions:all:shot_down"
             ],
             "matched_context": []
@@ -141,9 +171,10 @@
             "subtype": "drone_strike",
             "severity": "high",
             "priority": 0,
-            "score": 1.1,
+            "score": 0.0,
             "matched": false,
             "missing": [
+              "objects:all:drone",
               "actions:any:attacked,exploded,impact"
             ],
             "matched_context": []
@@ -155,10 +186,11 @@
             "subtype": "missile_detection",
             "severity": "medium",
             "priority": 0,
-            "score": 1.1,
+            "score": 0.0,
             "matched": false,
             "missing": [
-              "objects:all:missile"
+              "objects:all:missile",
+              "actions:all:detected"
             ],
             "matched_context": []
           },
@@ -191,36 +223,6 @@
               "actions:any:exploded,impact"
             ],
             "matched_context": []
-          },
-          {
-            "rule_id": "AIR.AIRCRAFT.INCIDENT",
-            "family": "air",
-            "subcategory": "aircraft",
-            "subtype": "military_aircraft_incident",
-            "severity": "medium",
-            "priority": 0,
-            "score": 0.0,
-            "matched": false,
-            "missing": [
-              "objects:all:military_aircraft",
-              "actions:any:damaged,entered,impact"
-            ],
-            "matched_context": []
-          },
-          {
-            "rule_id": "GROUND.EXPLOSIVE.ATTACK",
-            "family": "ground",
-            "subcategory": "explosive_attack",
-            "subtype": "explosive_attack",
-            "severity": "high",
-            "priority": 0,
-            "score": 0.0,
-            "matched": false,
-            "missing": [
-              "objects:all:explosive_device",
-              "actions:any:attacked,exploded"
-            ],
-            "matched_context": []
           }
         ],
         "rejection_reason": null,
@@ -228,30 +230,30 @@
         "article_text_chars": 0,
         "article_fetch_source": "fetch_limit",
         "article_text_excerpt": "",
-        "place": "Romania",
-        "time": "Wed, 02 Dec 2026 07:00:46 +0200",
-        "category": "air",
+        "place": "Czechia",
+        "time": "Thu, 03 Dec 2026 13:42:00 +0100",
+        "category": "ground",
         "kind": "local_media",
         "geocode_quality": "country_fallback",
         "force_included": false,
         "source_count": 1,
         "sources": [
-          "Digi24"
+          "iROZHLAS"
         ],
         "urls": [
-          "https://www.digi24.ro/stiri/actualitate/comandantul-paradei-militare-de-1-decembrie-stiu-deja-ce-e-de-facut-pentru-anul-viitor-4061259"
+          "https://www.irozhlas.cz/zivotni-styl/spolecnost/strelba-na-branku-rychlobaleni-darku-i-noseni-plysaku-kaplicti-studenti_2612031342_raf"
         ],
         "merged_titles": [
-          "Comandantul paradei militare de 1 Decembrie: Știu deja ce e de făcut pentru anul viitor"
+          "Střelba na branku, rychlobalení dárků i nošení plyšáků. Kapličtí studenti uspořádali hry pro seniory"
         ],
-        "incident_family": "air",
-        "incident_subcategory": "drone",
-        "incident_subtype": "drone_detection",
-        "incident_object": "drone",
-        "incident_action": "detected",
-        "incident_actor": "nato",
+        "incident_family": "ground",
+        "incident_subcategory": "armed_incident",
+        "incident_subtype": "shooting",
+        "incident_object": "firearm",
+        "incident_action": "shooting",
+        "incident_actor": "unknown",
         "incident_target": "unknown",
-        "classification_confidence": 0.82
+        "classification_confidence": 0.76
       }
     }
   ]

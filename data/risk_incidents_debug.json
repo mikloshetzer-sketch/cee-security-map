@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-05T15:08:38.993025+00:00",
+  "generated_utc": "2026-12-05T23:53:59.214424+00:00",
   "purpose": "Exact validated incident records admitted to cee_country_risk_v2.",
   "model": "cee_country_risk_v2",
   "window_days": 7,
   "totals": {
-    "incident_count": 0,
-    "local_event_count": 0,
+    "incident_count": 1,
+    "local_event_count": 1,
     "crossborder_event_count": 0
   },
   "country_summary": {
@@ -15,9 +15,13 @@
       "source_files": {}
     },
     "Hungary": {
-      "incident_count": 0,
-      "category_counts": {},
-      "source_files": {}
+      "incident_count": 1,
+      "category_counts": {
+        "kinetic_attack": 1
+      },
+      "source_files": {
+        "local_events.geojson": 1
+      }
     },
     "Romania": {
       "incident_count": 0,
@@ -52,7 +56,29 @@
   },
   "countries": {
     "Czech Republic": [],
-    "Hungary": [],
+    "Hungary": [
+      {
+        "id": "2d0434bcd7c4e69a61bb",
+        "date": "2026-12-05",
+        "time": "2026-12-05T21:56:00+00:00",
+        "category": "kinetic_attack",
+        "severity": "high",
+        "title": "65 nem történt ilyen az Egyesült Államokban: kivégzőosztag végzett a tömeggyilkossal",
+        "source": "Portfolio",
+        "url": "https://www.portfolio.hu/global/20261205/65-nem-tortent-ilyen-az-egyesult-allamokban-kivegzoosztag-vegzett-a-tomeggyilkossal-881672",
+        "source_file": "local_events.geojson",
+        "classification_source": "security_classifier_compatible_local",
+        "actual_incident": true,
+        "risk_eligible": null,
+        "article_role": "incident",
+        "incident_family": "ground",
+        "incident_subcategory": "armed_incident",
+        "incident_subtype": "shooting",
+        "classification_confidence": 0.76,
+        "matched_rule_id": "GROUND.ARMED.SHOOTING",
+        "fingerprint_hash": "7535ddac91d1d0a67e861f28"
+      }
+    ],
     "Romania": [],
     "Slovakia": [],
     "Poland": [],

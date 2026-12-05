@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-05T15:08:38.992475+00:00",
+  "generated_utc": "2026-12-05T23:53:59.213467+00:00",
   "country_scores": {
     "Czech Republic": {
       "normalized": 0.0,
@@ -30,23 +30,26 @@
       }
     },
     "Hungary": {
-      "normalized": 0.0,
-      "overall": "insufficient_data",
+      "normalized": 2.071,
+      "overall": "elevated",
       "confidence": "low",
-      "confidence_value": 0.2,
+      "confidence_value": 0.355,
       "dimensions": {
-        "incident_pressure": 0.0,
-        "military_drone": 0.0,
+        "incident_pressure": 1.667,
+        "military_drone": 2.857,
         "cyber": 0.0,
         "infrastructure": 0.0,
         "crossborder": 0.0,
-        "trend": 0.0
+        "trend": 10.0
       },
-      "drivers": [],
-      "local_event_count": 0,
+      "drivers": [
+        "friss aktivitási trend",
+        "katonai és drónaktivitás"
+      ],
+      "local_event_count": 1,
       "infra_proximity_count": 0,
       "high_critical_infra_count": 0,
-      "evidence_status": "no_validated_evidence",
+      "evidence_status": "observed",
       "model": "cee_country_risk_v2",
       "weights": {
         "incident_pressure": 0.3,
@@ -228,24 +231,27 @@
   },
   "countries": [
     {
-      "country": "Czech Republic",
-      "overall": "insufficient_data",
-      "overall_score": 0.0,
-      "normalized": 0.0,
+      "country": "Hungary",
+      "overall": "elevated",
+      "overall_score": 2.071,
+      "normalized": 2.071,
       "confidence": "low",
-      "confidence_value": 0.2,
-      "drivers": [],
+      "confidence_value": 0.355,
+      "drivers": [
+        "friss aktivitási trend",
+        "katonai és drónaktivitás"
+      ],
       "dimensions": {
-        "incident_pressure": 0.0,
-        "military_drone": 0.0,
+        "incident_pressure": 1.667,
+        "military_drone": 2.857,
         "cyber": 0.0,
         "infrastructure": 0.0,
         "crossborder": 0.0,
-        "trend": 0.0
+        "trend": 10.0
       }
     },
     {
-      "country": "Hungary",
+      "country": "Czech Republic",
       "overall": "insufficient_data",
       "overall_score": 0.0,
       "normalized": 0.0,
@@ -365,20 +371,20 @@
     }
   ],
   "region": {
-    "overall": "insufficient_data",
-    "overall_score": 0.0,
+    "overall": "normal",
+    "overall_score": 0.259,
     "confidence": "low",
-    "confidence_value": 0.2,
+    "confidence_value": 0.219,
     "dimension_scores": {
-      "incident_pressure": 0.0,
-      "military_drone": 0.0,
+      "incident_pressure": 0.208,
+      "military_drone": 0.357,
       "cyber": 0.0,
       "infrastructure": 0.0,
       "crossborder": 0.0,
-      "trend": 0.0
+      "trend": 1.25
     },
-    "evidence_count": 0,
-    "evidence_status": "no_validated_evidence"
+    "evidence_count": 1,
+    "evidence_status": "observed"
   },
   "model": {
     "name": "cee_country_risk_v2",

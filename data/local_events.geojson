@@ -1,7 +1,262 @@
 {
   "type": "FeatureCollection",
-  "generated_utc": "2026-12-05T15:08:31.902696+00:00",
+  "generated_utc": "2026-12-05T23:53:48.705920+00:00",
   "classifier_version": "1.1.0",
   "taxonomy_version": "1.0.1",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.5033,
+          47.1625
+        ]
+      },
+      "properties": {
+        "id": "2d0434bcd7c4e69a61bb",
+        "title": "65 nem történt ilyen az Egyesült Államokban: kivégzőosztag végzett a tömeggyilkossal",
+        "summary": "<p>Kivégezték szombaton Nidal Hasant, aki 2009-ben 13 embert ölt meg és további 31-et megsebesített a texasi Fort Hood katonai támaszponton. Az amerikai hadsereg 65 éve először hajtotta végre egy katona halálos ítéletét – írja a Reuters.</p>",
+        "source": "Portfolio",
+        "url": "https://www.portfolio.hu/global/20261205/65-nem-tortent-ilyen-az-egyesult-allamokban-kivegzoosztag-vegzett-a-tomeggyilkossal-881672",
+        "published": "Sat, 05 Dec 2026 22:56:00 +0100",
+        "country": "Hungary",
+        "city": null,
+        "family": "ground",
+        "subcategory": "armed_incident",
+        "subtype": "shooting",
+        "object": "firearm",
+        "action": "shooting",
+        "actor": "unknown",
+        "target": "unknown",
+        "context": [],
+        "consequences": [],
+        "severity": "high",
+        "confidence": 0.76,
+        "article_role": "incident",
+        "actual_incident": true,
+        "matched_rule_id": "GROUND.ARMED.SHOOTING",
+        "fingerprint": {
+          "country": "Hungary",
+          "family": "ground",
+          "subcategory": "armed_incident",
+          "subtype": "shooting",
+          "object": "firearm",
+          "action": "shooting",
+          "actor": "unknown",
+          "target": "unknown",
+          "place": "Hungary",
+          "event_date": "Sat, 05 De",
+          "hash": "7535ddac91d1d0a67e861f28"
+        },
+        "classifier_version": "1.1.0",
+        "taxonomy_version": "1.0.1",
+        "matched_terms": {
+          "article_role": [
+            "történt"
+          ],
+          "objects": [
+            "firearm",
+            "inferred:shooting"
+          ],
+          "actions": [
+            "shooting",
+            "lövöldözés"
+          ],
+          "targets": [],
+          "actors": [],
+          "consequences": [],
+          "extra_context": [
+            "feed_country=Hungary",
+            "geocode_quality=country_fallback"
+          ]
+        },
+        "negative_terms": [],
+        "confidence_components": {
+          "base": 0.2,
+          "object_match": 0.2,
+          "action_match": 0.2,
+          "country_match": 0.1,
+          "supporting_evidence": 0.06
+        },
+        "candidate_rules": [
+          {
+            "rule_id": "GROUND.ARMED.SHOOTING",
+            "family": "ground",
+            "subcategory": "armed_incident",
+            "subtype": "shooting",
+            "severity": "high",
+            "priority": 0,
+            "score": 2.26,
+            "matched": true,
+            "missing": [],
+            "matched_context": []
+          },
+          {
+            "rule_id": "GROUND.ARMED.ATTACK",
+            "family": "ground",
+            "subcategory": "armed_incident",
+            "subtype": "armed_attack",
+            "severity": "high",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "actions:all:attacked"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.DETECTION",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_detection",
+            "severity": "low",
+            "priority": 0,
+            "score": 0.0,
+            "matched": false,
+            "missing": [
+              "objects:all:drone",
+              "actions:all:detected"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.INTRUSION",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_intrusion",
+            "severity": "medium",
+            "priority": 0,
+            "score": 0.0,
+            "matched": false,
+            "missing": [
+              "objects:all:drone",
+              "actions:all:entered"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.INTERCEPT",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_interception",
+            "severity": "medium",
+            "priority": 0,
+            "score": 0.0,
+            "matched": false,
+            "missing": [
+              "objects:all:drone",
+              "actions:all:intercepted"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.SHOOTDOWN",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_shootdown",
+            "severity": "high",
+            "priority": 0,
+            "score": 0.0,
+            "matched": false,
+            "missing": [
+              "objects:all:drone",
+              "actions:all:shot_down"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.STRIKE",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_strike",
+            "severity": "high",
+            "priority": 0,
+            "score": 0.0,
+            "matched": false,
+            "missing": [
+              "objects:all:drone",
+              "actions:any:attacked,exploded,impact"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.MISSILE.DETECTION",
+            "family": "air",
+            "subcategory": "missile",
+            "subtype": "missile_detection",
+            "severity": "medium",
+            "priority": 0,
+            "score": 0.0,
+            "matched": false,
+            "missing": [
+              "objects:all:missile",
+              "actions:all:detected"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.MISSILE.INTERCEPT",
+            "family": "air",
+            "subcategory": "missile",
+            "subtype": "missile_interception",
+            "severity": "high",
+            "priority": 0,
+            "score": 0.0,
+            "matched": false,
+            "missing": [
+              "objects:all:missile",
+              "actions:any:intercepted,shot_down"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.MISSILE.IMPACT",
+            "family": "air",
+            "subcategory": "missile",
+            "subtype": "missile_impact",
+            "severity": "high",
+            "priority": 0,
+            "score": 0.0,
+            "matched": false,
+            "missing": [
+              "objects:all:missile",
+              "actions:any:exploded,impact"
+            ],
+            "matched_context": []
+          }
+        ],
+        "rejection_reason": null,
+        "full_article_enriched": true,
+        "article_text_chars": 3467,
+        "article_fetch_source": "network",
+        "article_text_excerpt": "65 éve nem történt ilyen az amerikai hadseregben – Kivégezték a Fort Hood-i tömeggyilkost Az egykori katonai pszichiáter halálos ítéletét kivégzőosztag hajtotta végre, miután az amerikai legfelsőbb bíróság elutasította az utolsó pillanatban benyújtott fellebbezését. A második világháború óta ez volt az első kivégzőosztag által végrehajtott halálbüntetés az amerikai hadseregben. A kivégzésen a támadás 55 túlélője, illetve az áldozatok hozzátartozói, valamint a Fox News és a Reuters képviselői is jelen voltak. Az ügy politikai vihart is kavart, miután Pete Hegseth amerikai védelmi miniszter eredetileg élőben akarta közvetíteni a kivégzést. Donald Trump a széles körű társadalmi felháborodást követően megvétózta a közvetítést, a kivégzés Hegseth által javasolt módját azonban jóváhagyta. Hasan, aki palesztin szülők gyermekeként született az Egyesült Államokban, nem tanúsított megbánást a 2009-es támadás miatt. A támadás következtében részlegesen lebénult, és kerekesszékbe kényszerült. A For",
+        "place": "Hungary",
+        "time": "Sat, 05 Dec 2026 22:56:00 +0100",
+        "category": "ground",
+        "kind": "local_media",
+        "geocode_quality": "country_fallback",
+        "force_included": false,
+        "source_count": 1,
+        "sources": [
+          "Portfolio"
+        ],
+        "urls": [
+          "https://www.portfolio.hu/global/20261205/65-nem-tortent-ilyen-az-egyesult-allamokban-kivegzoosztag-vegzett-a-tomeggyilkossal-881672"
+        ],
+        "merged_titles": [
+          "65 nem történt ilyen az Egyesült Államokban: kivégzőosztag végzett a tömeggyilkossal"
+        ],
+        "incident_family": "ground",
+        "incident_subcategory": "armed_incident",
+        "incident_subtype": "shooting",
+        "incident_object": "firearm",
+        "incident_action": "shooting",
+        "incident_actor": "unknown",
+        "incident_target": "unknown",
+        "classification_confidence": 0.76
+      }
+    }
+  ]
 }

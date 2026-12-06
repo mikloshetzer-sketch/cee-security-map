@@ -1,270 +1,9 @@
 {
   "type": "FeatureCollection",
-  "generated_utc": "2026-12-06T15:08:48.295970+00:00",
+  "generated_utc": "2026-12-06T23:59:26.231755+00:00",
   "classifier_version": "1.1.0",
   "taxonomy_version": "1.0.1",
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          19.5033,
-          47.1625
-        ]
-      },
-      "properties": {
-        "id": "5f08b09e06ccb3a16790",
-        "title": "Őrizetbe vettek egy férfit a Bondi Beach-i megemlékezés előtt, fejszét és kést találtak nála",
-        "summary": "<p>Tavaly 15 ember halt meg abban a terrortámadásban, amely során egy apa és a fia tüzet nyitott a hanukát ünneplő tömegre.</p>\n<p>The post <a href=\"https://24.hu/kulfold/2026/12/06/bondi-beach-megemlekezes-orizetbe-vettek/\">Őrizetbe vettek egy férfit a Bondi Beach-i megemlékezés előtt, fejszét és kést találtak nála</a> first appeared on <a href=\"https://24.hu\">24.hu</a>.</p>",
-        "source": "24.hu",
-        "url": "https://24.hu/kulfold/2026/12/06/bondi-beach-megemlekezes-orizetbe-vettek/",
-        "published": "Sun, 06 Dec 2026 14:45:47 +0000",
-        "country": "Hungary",
-        "city": null,
-        "family": "ground",
-        "subcategory": "armed_incident",
-        "subtype": "shooting",
-        "object": "firearm",
-        "action": "shooting",
-        "actor": "unknown",
-        "target": "unknown",
-        "context": [],
-        "consequences": [
-          "fatality"
-        ],
-        "severity": "critical",
-        "confidence": 0.84,
-        "article_role": "incident",
-        "actual_incident": true,
-        "matched_rule_id": "GROUND.ARMED.SHOOTING",
-        "fingerprint": {
-          "country": "Hungary",
-          "family": "ground",
-          "subcategory": "armed_incident",
-          "subtype": "shooting",
-          "object": "firearm",
-          "action": "shooting",
-          "actor": "unknown",
-          "target": "unknown",
-          "place": "Hungary",
-          "event_date": "Sun, 06 De",
-          "hash": "8acd07339e591cfc99587669"
-        },
-        "classifier_version": "1.1.0",
-        "taxonomy_version": "1.0.1",
-        "matched_terms": {
-          "article_role": [
-            "történt"
-          ],
-          "objects": [
-            "firearm",
-            "inferred:shooting"
-          ],
-          "actions": [
-            "closed",
-            "lezárták",
-            "shooting",
-            "lövöldözés",
-            "tüzet nyitott"
-          ],
-          "targets": [],
-          "actors": [],
-          "consequences": [
-            "fatality",
-            "meghalt"
-          ],
-          "extra_context": [
-            "feed_country=Hungary",
-            "geocode_quality=country_fallback"
-          ]
-        },
-        "negative_terms": [],
-        "confidence_components": {
-          "base": 0.2,
-          "object_match": 0.2,
-          "action_match": 0.2,
-          "country_match": 0.1,
-          "consequence_match": 0.08,
-          "supporting_evidence": 0.06
-        },
-        "candidate_rules": [
-          {
-            "rule_id": "GROUND.ARMED.SHOOTING",
-            "family": "ground",
-            "subcategory": "armed_incident",
-            "subtype": "shooting",
-            "severity": "high",
-            "priority": 0,
-            "score": 2.26,
-            "matched": true,
-            "missing": [],
-            "matched_context": []
-          },
-          {
-            "rule_id": "MARITIME.PORT.DISRUPTION",
-            "family": "maritime",
-            "subcategory": "port_security",
-            "subtype": "port_disruption",
-            "severity": "medium",
-            "priority": 0,
-            "score": 1.1,
-            "matched": false,
-            "missing": [
-              "targets:all:transport"
-            ],
-            "matched_context": []
-          },
-          {
-            "rule_id": "CRITICAL.INFRASTRUCTURE.DISRUPTION",
-            "family": "critical_infrastructure",
-            "subcategory": "public_services",
-            "subtype": "critical_infrastructure_disruption",
-            "severity": "high",
-            "priority": 0,
-            "score": 1.1,
-            "matched": false,
-            "missing": [
-              "objects:all:critical_infrastructure"
-            ],
-            "matched_context": []
-          },
-          {
-            "rule_id": "TRANSPORT.AVIATION.CLOSURE",
-            "family": "transport",
-            "subcategory": "aviation",
-            "subtype": "airport_closure",
-            "severity": "medium",
-            "priority": 0,
-            "score": 1.1,
-            "matched": false,
-            "missing": [
-              "targets:all:transport",
-              "context:any"
-            ],
-            "matched_context": []
-          },
-          {
-            "rule_id": "GROUND.ARMED.ATTACK",
-            "family": "ground",
-            "subcategory": "armed_incident",
-            "subtype": "armed_attack",
-            "severity": "high",
-            "priority": 0,
-            "score": 1.1,
-            "matched": false,
-            "missing": [
-              "actions:all:attacked"
-            ],
-            "matched_context": []
-          },
-          {
-            "rule_id": "AIR.DRONE.DETECTION",
-            "family": "air",
-            "subcategory": "drone",
-            "subtype": "drone_detection",
-            "severity": "low",
-            "priority": 0,
-            "score": 0.0,
-            "matched": false,
-            "missing": [
-              "objects:all:drone",
-              "actions:all:detected"
-            ],
-            "matched_context": []
-          },
-          {
-            "rule_id": "AIR.DRONE.INTRUSION",
-            "family": "air",
-            "subcategory": "drone",
-            "subtype": "drone_intrusion",
-            "severity": "medium",
-            "priority": 0,
-            "score": 0.0,
-            "matched": false,
-            "missing": [
-              "objects:all:drone",
-              "actions:all:entered"
-            ],
-            "matched_context": []
-          },
-          {
-            "rule_id": "AIR.DRONE.INTERCEPT",
-            "family": "air",
-            "subcategory": "drone",
-            "subtype": "drone_interception",
-            "severity": "medium",
-            "priority": 0,
-            "score": 0.0,
-            "matched": false,
-            "missing": [
-              "objects:all:drone",
-              "actions:all:intercepted"
-            ],
-            "matched_context": []
-          },
-          {
-            "rule_id": "AIR.DRONE.SHOOTDOWN",
-            "family": "air",
-            "subcategory": "drone",
-            "subtype": "drone_shootdown",
-            "severity": "high",
-            "priority": 0,
-            "score": 0.0,
-            "matched": false,
-            "missing": [
-              "objects:all:drone",
-              "actions:all:shot_down"
-            ],
-            "matched_context": []
-          },
-          {
-            "rule_id": "AIR.DRONE.STRIKE",
-            "family": "air",
-            "subcategory": "drone",
-            "subtype": "drone_strike",
-            "severity": "high",
-            "priority": 0,
-            "score": 0.0,
-            "matched": false,
-            "missing": [
-              "objects:all:drone",
-              "actions:any:attacked,exploded,impact"
-            ],
-            "matched_context": []
-          }
-        ],
-        "rejection_reason": null,
-        "full_article_enriched": true,
-        "article_text_chars": 2023,
-        "article_fetch_source": "network",
-        "article_text_excerpt": "A sydney-i Bondi Beachen több ezer ember gyűlt össze a zsidó fény ünnepe, a hanuka kezdetén, hogy megemlékezzenek a tavalyi halálos tömeglövöldözés első évfordulójáról. A We Are One – From Darkness to Light elnevezésű vasárnapi rendezvény célja az volt, hogy tisztelegjenek az áldozatok előtt, és kifejezzék a közösség összetartását. Az eseményre több ezer embert vártak, akik a tengerparton gyűltek össze nem messze attól a helytől, ahol tavaly a lövöldözés történt. A színpadon több megszólaló váltotta egymást: beszélt többek közt az ausztrál miniszterelnök, Anthony Albanese is. A jelentős rendőri készültség mellett megrendezett eseményen a hatóságok őrizetbe vettek egy 32 éves férfit, ami miatt egy időre lezárták a környéket. A férfit helyi idő szerint délután 3 órakor vették őrizetbe, az akció során átvizsgáltak egy, a parkban található hűtőládát, amelyben fejszét, tapétavágó kést, kalapácsot és egyéb szerszámokat találtak, amelyeket lefoglaltak. Szintén átvizsgálták a férfi autóját. A ",
-        "place": "Hungary",
-        "time": "Sun, 06 Dec 2026 14:45:47 +0000",
-        "category": "ground",
-        "kind": "local_media",
-        "geocode_quality": "country_fallback",
-        "force_included": false,
-        "source_count": 1,
-        "sources": [
-          "24.hu"
-        ],
-        "urls": [
-          "https://24.hu/kulfold/2026/12/06/bondi-beach-megemlekezes-orizetbe-vettek/"
-        ],
-        "merged_titles": [
-          "Őrizetbe vettek egy férfit a Bondi Beach-i megemlékezés előtt, fejszét és kést találtak nála"
-        ],
-        "incident_family": "ground",
-        "incident_subcategory": "armed_incident",
-        "incident_subtype": "shooting",
-        "incident_object": "firearm",
-        "incident_action": "shooting",
-        "incident_actor": "unknown",
-        "incident_target": "unknown",
-        "classification_confidence": 0.84
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
@@ -495,7 +234,7 @@
         "rejection_reason": null,
         "full_article_enriched": true,
         "article_text_chars": 1931,
-        "article_fetch_source": "network",
+        "article_fetch_source": "cache",
         "article_text_excerpt": "Un marinar român a fost rănit după ce nava Andromeda, care transportă combustibil, a fost atacată, în apropiere de portul Fujairah din Emiratele Arabe Unite. Românul a suferit răni la un picior de la schije şi a fost transportat la spital, fiind în afara pericolului El urmează să fie repatriat. Un alt român aflat la bord nu a păţit nimic. În schimb, un navigator filipinez a murit în urma rănilor suferite, afirmă liderul Sindicatului Liber al Navigatorilor, Adrian Mihălcioiu. Incidentul a avut loc în apropierea portului Fujairah, situat în afara Strâmtorii Ormuz. Setarile tale privind cookie-urile nu permit afisarea continutul din aceasta sectiune. Poti actualiza setarile modulelor coookie direct din browser sau de aici – e nevoie sa accepti cookie-urile social media „Au fost atacate mai multe nave, între care şi această navă, nava Andromeda. Atacul s-a produs dimineaţa, pe la ora 6.30. Ei făceau manevre de plecare, au luat combustibil pentru Singapore. La manevră se aflau trei navigato",
         "place": "Romania",
         "time": "Sun, 06 Dec 2026 13:50:27 +0200",
@@ -521,6 +260,265 @@
         "incident_actor": "unknown",
         "incident_target": "unknown",
         "classification_confidence": 0.84
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.9668,
+          45.9432
+        ]
+      },
+      "properties": {
+        "id": "e0018ba787d39dee6db7",
+        "title": "Marinar român rănit după ce petrolierul „Andromeda” a fost lovit de un proiectil într-un port din Emirate. Precizările MAE",
+        "summary": "Un marinar român a fost rănit după ce nava Andromeda, care transportă combustibil, a fost atacată duminică, în apropiere de portul Fujairah din Emiratele Arabe Unite. Este vorba despre un petrolier care se afla în zona de ancoraj în Fujairah, în Emiratele Arabe Unite, în proximitatea Golfului Oman. Acolo participa la o acțiune de încărcare &#8230;",
+        "source": "HotNews",
+        "url": "https://hotnews.ro/marinar-roman-ranit-dupa-ce-petrolierul-andromeda-a-fost-lovit-de-un-proiectil-intr-un-port-din-emirate-precizarile-mae-2423994",
+        "published": "Sun, 06 Dec 2026 18:10:27 +0000",
+        "country": "Romania",
+        "city": null,
+        "family": "maritime",
+        "subcategory": "ship_incident",
+        "subtype": "ship_attack",
+        "object": "ship",
+        "action": "damaged",
+        "actor": "unknown",
+        "target": "civilian",
+        "context": [],
+        "consequences": [
+          "fatality",
+          "injury"
+        ],
+        "severity": "critical",
+        "confidence": 0.92,
+        "article_role": "incident",
+        "actual_incident": true,
+        "matched_rule_id": "MARITIME.SHIP.ATTACK",
+        "fingerprint": {
+          "country": "Romania",
+          "family": "maritime",
+          "subcategory": "ship_incident",
+          "subtype": "ship_attack",
+          "object": "ship",
+          "action": "damaged",
+          "actor": "unknown",
+          "target": "civilian",
+          "place": "Romania",
+          "event_date": "Sun, 06 De",
+          "hash": "5862e635568e012ad46e0cc5"
+        },
+        "classifier_version": "1.1.0",
+        "taxonomy_version": "1.0.1",
+        "matched_terms": {
+          "article_role": [],
+          "objects": [
+            "drone",
+            "dronă",
+            "ship",
+            "navă",
+            "critical_infrastructure",
+            "port"
+          ],
+          "actions": [
+            "damaged",
+            "distrus"
+          ],
+          "targets": [
+            "civilian",
+            "hospital",
+            "transport",
+            "port"
+          ],
+          "actors": [],
+          "consequences": [
+            "fatality",
+            "decedat",
+            "injury",
+            "rănit"
+          ],
+          "extra_context": [
+            "feed_country=Romania",
+            "geocode_quality=country_fallback"
+          ]
+        },
+        "negative_terms": [],
+        "confidence_components": {
+          "base": 0.2,
+          "object_match": 0.2,
+          "action_match": 0.2,
+          "target_match": 0.08,
+          "country_match": 0.1,
+          "consequence_match": 0.08,
+          "supporting_evidence": 0.06
+        },
+        "candidate_rules": [
+          {
+            "rule_id": "MARITIME.SHIP.ATTACK",
+            "family": "maritime",
+            "subcategory": "ship_incident",
+            "subtype": "ship_attack",
+            "severity": "high",
+            "priority": 0,
+            "score": 2.32,
+            "matched": true,
+            "missing": [],
+            "matched_context": []
+          },
+          {
+            "rule_id": "MARITIME.PORT.DISRUPTION",
+            "family": "maritime",
+            "subcategory": "port_security",
+            "subtype": "port_disruption",
+            "severity": "medium",
+            "priority": 0,
+            "score": 2.32,
+            "matched": true,
+            "missing": [],
+            "matched_context": []
+          },
+          {
+            "rule_id": "CRITICAL.INFRASTRUCTURE.DISRUPTION",
+            "family": "critical_infrastructure",
+            "subcategory": "public_services",
+            "subtype": "critical_infrastructure_disruption",
+            "severity": "high",
+            "priority": 0,
+            "score": 2.32,
+            "matched": true,
+            "missing": [],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.DETECTION",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_detection",
+            "severity": "low",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "actions:all:detected"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.INTRUSION",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_intrusion",
+            "severity": "medium",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "actions:all:entered"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.INTERCEPT",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_interception",
+            "severity": "medium",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "actions:all:intercepted"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.SHOOTDOWN",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_shootdown",
+            "severity": "high",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "actions:all:shot_down"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.STRIKE",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_strike",
+            "severity": "high",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "actions:any:attacked,exploded,impact"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.AIRCRAFT.INCIDENT",
+            "family": "air",
+            "subcategory": "aircraft",
+            "subtype": "military_aircraft_incident",
+            "severity": "medium",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "objects:all:military_aircraft"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "GROUND.SABOTAGE",
+            "family": "ground",
+            "subcategory": "sabotage",
+            "subtype": "sabotage",
+            "severity": "high",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "actions:all:sabotaged"
+            ],
+            "matched_context": []
+          }
+        ],
+        "rejection_reason": null,
+        "full_article_enriched": true,
+        "article_text_chars": 3799,
+        "article_fetch_source": "network",
+        "article_text_excerpt": "Un marinar român a fost rănit după ce nava Andromeda, care transportă combustibil, a fost atacată duminică, în apropiere de portul Fujairah din Emiratele Arabe Unite. Este vorba despre un petrolier care se afla în zona de ancoraj în Fujairah, în Emiratele Arabe Unite, în proximitatea Golfului Oman. Acolo participa la o acțiune de încărcare cu combustibil de la o altă navă, iar la un moment dat o dronă ar fi lovit nava, timp în care la prova navei se aflau trei marinari. Potrivit lui Adrian Mihălcioiu, președintele Sindicatului Liber al Navigatorilor (SNL), citat de News.ro, unul dintre marinari, cetățean român, a suferit răni la un picior, de la schije, şi a fost transportat la spital, fiind în afara pericolului. Un alt român aflat la bord nu a păţit nimic. În schimb, un navigator filipinez a murit în urma rănilor suferite. Informația a fost confirmată de Ministerul român de Externe. MAE precizează că autorităţile emirateze au confirmat existenţa unui marinar român printre răniţi, aces",
+        "place": "Romania",
+        "time": "Sun, 06 Dec 2026 18:10:27 +0000",
+        "category": "maritime",
+        "kind": "local_media",
+        "geocode_quality": "country_fallback",
+        "force_included": false,
+        "source_count": 1,
+        "sources": [
+          "HotNews"
+        ],
+        "urls": [
+          "https://hotnews.ro/marinar-roman-ranit-dupa-ce-petrolierul-andromeda-a-fost-lovit-de-un-proiectil-intr-un-port-din-emirate-precizarile-mae-2423994"
+        ],
+        "merged_titles": [
+          "Marinar român rănit după ce petrolierul „Andromeda” a fost lovit de un proiectil într-un port din Emirate. Precizările MAE"
+        ],
+        "incident_family": "maritime",
+        "incident_subcategory": "ship_incident",
+        "incident_subtype": "ship_attack",
+        "incident_object": "ship",
+        "incident_action": "damaged",
+        "incident_actor": "unknown",
+        "incident_target": "civilian",
+        "classification_confidence": 0.92
       }
     }
   ]

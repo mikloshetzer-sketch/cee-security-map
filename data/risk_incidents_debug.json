@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-06T15:08:55.902036+00:00",
+  "generated_utc": "2026-12-06T23:59:33.910457+00:00",
   "purpose": "Exact validated incident records admitted to cee_country_risk_v2.",
   "model": "cee_country_risk_v2",
   "window_days": 7,
@@ -15,21 +15,17 @@
       "source_files": {}
     },
     "Hungary": {
-      "incident_count": 1,
-      "category_counts": {
-        "kinetic_attack": 1
-      },
-      "source_files": {
-        "local_events.geojson": 1
-      }
+      "incident_count": 0,
+      "category_counts": {},
+      "source_files": {}
     },
     "Romania": {
-      "incident_count": 1,
+      "incident_count": 2,
       "category_counts": {
-        "infrastructure_disruption": 1
+        "infrastructure_disruption": 2
       },
       "source_files": {
-        "local_events.geojson": 1
+        "local_events.geojson": 2
       }
     },
     "Slovakia": {
@@ -60,30 +56,29 @@
   },
   "countries": {
     "Czech Republic": [],
-    "Hungary": [
+    "Hungary": [],
+    "Romania": [
       {
-        "id": "5f08b09e06ccb3a16790",
+        "id": "e0018ba787d39dee6db7",
         "date": "2026-12-06",
-        "time": "2026-12-06T14:45:47+00:00",
-        "category": "kinetic_attack",
+        "time": "2026-12-06T18:10:27+00:00",
+        "category": "infrastructure_disruption",
         "severity": "critical",
-        "title": "Őrizetbe vettek egy férfit a Bondi Beach-i megemlékezés előtt, fejszét és kést találtak nála",
-        "source": "24.hu",
-        "url": "https://24.hu/kulfold/2026/12/06/bondi-beach-megemlekezes-orizetbe-vettek/",
+        "title": "Marinar român rănit după ce petrolierul „Andromeda” a fost lovit de un proiectil într-un port din Emirate. Precizările MAE",
+        "source": "HotNews",
+        "url": "https://hotnews.ro/marinar-roman-ranit-dupa-ce-petrolierul-andromeda-a-fost-lovit-de-un-proiectil-intr-un-port-din-emirate-precizarile-mae-2423994",
         "source_file": "local_events.geojson",
         "classification_source": "security_classifier_compatible_local",
         "actual_incident": true,
         "risk_eligible": null,
         "article_role": "incident",
-        "incident_family": "ground",
-        "incident_subcategory": "armed_incident",
-        "incident_subtype": "shooting",
-        "classification_confidence": 0.84,
-        "matched_rule_id": "GROUND.ARMED.SHOOTING",
-        "fingerprint_hash": "8acd07339e591cfc99587669"
-      }
-    ],
-    "Romania": [
+        "incident_family": "maritime",
+        "incident_subcategory": "ship_incident",
+        "incident_subtype": "ship_attack",
+        "classification_confidence": 0.92,
+        "matched_rule_id": "MARITIME.SHIP.ATTACK",
+        "fingerprint_hash": "5862e635568e012ad46e0cc5"
+      },
       {
         "id": "0993921f169ad1254354",
         "date": "2026-12-06",

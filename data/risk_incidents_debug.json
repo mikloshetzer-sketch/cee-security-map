@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-07T05:34:18.408124+00:00",
+  "generated_utc": "2026-12-07T18:12:05.181631+00:00",
   "purpose": "Exact validated incident records admitted to cee_country_risk_v2.",
   "model": "cee_country_risk_v2",
   "window_days": 7,
@@ -20,13 +20,9 @@
       "source_files": {}
     },
     "Romania": {
-      "incident_count": 1,
-      "category_counts": {
-        "infrastructure_disruption": 1
-      },
-      "source_files": {
-        "local_events.geojson": 1
-      }
+      "incident_count": 0,
+      "category_counts": {},
+      "source_files": {}
     },
     "Slovakia": {
       "incident_count": 0,
@@ -34,9 +30,13 @@
       "source_files": {}
     },
     "Poland": {
-      "incident_count": 0,
-      "category_counts": {},
-      "source_files": {}
+      "incident_count": 1,
+      "category_counts": {
+        "kinetic_attack": 1
+      },
+      "source_files": {
+        "local_events.geojson": 1
+      }
     },
     "Lithuania": {
       "incident_count": 0,
@@ -57,31 +57,31 @@
   "countries": {
     "Czech Republic": [],
     "Hungary": [],
-    "Romania": [
+    "Romania": [],
+    "Slovakia": [],
+    "Poland": [
       {
-        "id": "e0018ba787d39dee6db7",
-        "date": "2026-12-06",
-        "time": "2026-12-06T18:10:27+00:00",
-        "category": "infrastructure_disruption",
-        "severity": "critical",
-        "title": "Marinar român rănit după ce petrolierul „Andromeda” a fost lovit de un proiectil într-un port din Emirate. Precizările MAE",
-        "source": "HotNews",
-        "url": "https://hotnews.ro/marinar-roman-ranit-dupa-ce-petrolierul-andromeda-a-fost-lovit-de-un-proiectil-intr-un-port-din-emirate-precizarile-mae-2423994",
+        "id": "d1230f3b05f7053f6b24",
+        "date": "2026-12-07",
+        "time": "2026-12-07T09:40:00+00:00",
+        "category": "kinetic_attack",
+        "severity": "high",
+        "title": "Security expert: Poland should consider intercepting Russian missiles over Ukraine",
+        "source": "ERR",
+        "url": "https://news.err.ee/1610217473/security-expert-poland-should-consider-intercepting-russian-missiles-over-ukraine",
         "source_file": "local_events.geojson",
         "classification_source": "security_classifier_compatible_local",
         "actual_incident": true,
         "risk_eligible": null,
         "article_role": "incident",
-        "incident_family": "maritime",
-        "incident_subcategory": "ship_incident",
-        "incident_subtype": "ship_attack",
-        "classification_confidence": 0.92,
-        "matched_rule_id": "MARITIME.SHIP.ATTACK",
-        "fingerprint_hash": "5862e635568e012ad46e0cc5"
+        "incident_family": "ground",
+        "incident_subcategory": "armed_incident",
+        "incident_subtype": "shooting",
+        "classification_confidence": 0.82,
+        "matched_rule_id": "GROUND.ARMED.SHOOTING",
+        "fingerprint_hash": "7b22e6a386149eee9d1d6525"
       }
     ],
-    "Slovakia": [],
-    "Poland": [],
     "Lithuania": [],
     "Latvia": [],
     "Estonia": []

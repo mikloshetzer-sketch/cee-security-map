@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "generated_utc": "2026-12-07T05:34:11.377922+00:00",
+  "generated_utc": "2026-12-07T18:11:58.267155+00:00",
   "classifier_version": "1.1.0",
   "taxonomy_version": "1.0.1",
   "features": [
@@ -9,80 +9,68 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.9668,
-          45.9432
+          19.1451,
+          51.9194
         ]
       },
       "properties": {
-        "id": "e0018ba787d39dee6db7",
-        "title": "Marinar român rănit după ce petrolierul „Andromeda” a fost lovit de un proiectil într-un port din Emirate. Precizările MAE",
-        "summary": "Un marinar român a fost rănit după ce nava Andromeda, care transportă combustibil, a fost atacată duminică, în apropiere de portul Fujairah din Emiratele Arabe Unite. Este vorba despre un petrolier care se afla în zona de ancoraj în Fujairah, în Emiratele Arabe Unite, în proximitatea Golfului Oman. Acolo participa la o acțiune de încărcare &#8230;",
-        "source": "HotNews",
-        "url": "https://hotnews.ro/marinar-roman-ranit-dupa-ce-petrolierul-andromeda-a-fost-lovit-de-un-proiectil-intr-un-port-din-emirate-precizarile-mae-2423994",
-        "published": "Sun, 06 Dec 2026 18:10:27 +0000",
-        "country": "Romania",
+        "id": "d1230f3b05f7053f6b24",
+        "title": "Security expert: Poland should consider intercepting Russian missiles over Ukraine",
+        "summary": "Former Estonian ambassador to NATO Jüri Luik said Poland should consider shooting down Russian missiles and drones over Ukrainian territory, though such a move would require coordination with Ukraine and currently lacks consensus within NATO.",
+        "source": "ERR",
+        "url": "https://news.err.ee/1610217473/security-expert-poland-should-consider-intercepting-russian-missiles-over-ukraine",
+        "published": "Mon, 07 Dec 2026 11:40:00 +0200",
+        "country": "Poland",
         "city": null,
-        "family": "maritime",
-        "subcategory": "ship_incident",
-        "subtype": "ship_attack",
-        "object": "ship",
-        "action": "damaged",
-        "actor": "unknown",
-        "target": "civilian",
+        "family": "ground",
+        "subcategory": "armed_incident",
+        "subtype": "shooting",
+        "object": "firearm",
+        "action": "shooting",
+        "actor": "russia",
+        "target": "unknown",
         "context": [],
-        "consequences": [
-          "fatality",
-          "injury"
-        ],
-        "severity": "critical",
-        "confidence": 0.92,
+        "consequences": [],
+        "severity": "high",
+        "confidence": 0.82,
         "article_role": "incident",
         "actual_incident": true,
-        "matched_rule_id": "MARITIME.SHIP.ATTACK",
+        "matched_rule_id": "GROUND.ARMED.SHOOTING",
         "fingerprint": {
-          "country": "Romania",
-          "family": "maritime",
-          "subcategory": "ship_incident",
-          "subtype": "ship_attack",
-          "object": "ship",
-          "action": "damaged",
-          "actor": "unknown",
-          "target": "civilian",
-          "place": "Romania",
-          "event_date": "Sun, 06 De",
-          "hash": "5862e635568e012ad46e0cc5"
+          "country": "Poland",
+          "family": "ground",
+          "subcategory": "armed_incident",
+          "subtype": "shooting",
+          "object": "firearm",
+          "action": "shooting",
+          "actor": "russia",
+          "target": "unknown",
+          "place": "Poland",
+          "event_date": "Mon, 07 De",
+          "hash": "7b22e6a386149eee9d1d6525"
         },
         "classifier_version": "1.1.0",
         "taxonomy_version": "1.0.1",
         "matched_terms": {
           "article_role": [],
           "objects": [
-            "drone",
-            "dronă",
-            "ship",
-            "navă",
-            "critical_infrastructure",
-            "port"
+            "firearm",
+            "inferred:shooting"
           ],
           "actions": [
-            "damaged",
-            "distrus"
+            "shooting"
           ],
-          "targets": [
-            "civilian",
-            "hospital",
-            "transport",
-            "port"
+          "targets": [],
+          "actors": [
+            "russia",
+            "russian",
+            "ukraine",
+            "ukrainian",
+            "nato"
           ],
-          "actors": [],
-          "consequences": [
-            "fatality",
-            "decedat",
-            "injury",
-            "rănit"
-          ],
+          "consequences": [],
           "extra_context": [
-            "feed_country=Romania",
+            "feed_country=Estonia",
             "geocode_quality=country_fallback"
           ]
         },
@@ -91,46 +79,35 @@
           "base": 0.2,
           "object_match": 0.2,
           "action_match": 0.2,
-          "target_match": 0.08,
+          "actor_match": 0.06,
           "country_match": 0.1,
-          "consequence_match": 0.08,
           "supporting_evidence": 0.06
         },
         "candidate_rules": [
           {
-            "rule_id": "MARITIME.SHIP.ATTACK",
-            "family": "maritime",
-            "subcategory": "ship_incident",
-            "subtype": "ship_attack",
+            "rule_id": "GROUND.ARMED.SHOOTING",
+            "family": "ground",
+            "subcategory": "armed_incident",
+            "subtype": "shooting",
             "severity": "high",
             "priority": 0,
-            "score": 2.32,
+            "score": 2.26,
             "matched": true,
             "missing": [],
             "matched_context": []
           },
           {
-            "rule_id": "MARITIME.PORT.DISRUPTION",
-            "family": "maritime",
-            "subcategory": "port_security",
-            "subtype": "port_disruption",
-            "severity": "medium",
-            "priority": 0,
-            "score": 2.32,
-            "matched": true,
-            "missing": [],
-            "matched_context": []
-          },
-          {
-            "rule_id": "CRITICAL.INFRASTRUCTURE.DISRUPTION",
-            "family": "critical_infrastructure",
-            "subcategory": "public_services",
-            "subtype": "critical_infrastructure_disruption",
+            "rule_id": "GROUND.ARMED.ATTACK",
+            "family": "ground",
+            "subcategory": "armed_incident",
+            "subtype": "armed_attack",
             "severity": "high",
             "priority": 0,
-            "score": 2.32,
-            "matched": true,
-            "missing": [],
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "actions:all:attacked"
+            ],
             "matched_context": []
           },
           {
@@ -140,9 +117,10 @@
             "subtype": "drone_detection",
             "severity": "low",
             "priority": 0,
-            "score": 1.1,
+            "score": 0.0,
             "matched": false,
             "missing": [
+              "objects:all:drone",
               "actions:all:detected"
             ],
             "matched_context": []
@@ -154,9 +132,10 @@
             "subtype": "drone_intrusion",
             "severity": "medium",
             "priority": 0,
-            "score": 1.1,
+            "score": 0.0,
             "matched": false,
             "missing": [
+              "objects:all:drone",
               "actions:all:entered"
             ],
             "matched_context": []
@@ -168,9 +147,10 @@
             "subtype": "drone_interception",
             "severity": "medium",
             "priority": 0,
-            "score": 1.1,
+            "score": 0.0,
             "matched": false,
             "missing": [
+              "objects:all:drone",
               "actions:all:intercepted"
             ],
             "matched_context": []
@@ -182,9 +162,10 @@
             "subtype": "drone_shootdown",
             "severity": "high",
             "priority": 0,
-            "score": 1.1,
+            "score": 0.0,
             "matched": false,
             "missing": [
+              "objects:all:drone",
               "actions:all:shot_down"
             ],
             "matched_context": []
@@ -196,71 +177,89 @@
             "subtype": "drone_strike",
             "severity": "high",
             "priority": 0,
-            "score": 1.1,
+            "score": 0.0,
             "matched": false,
             "missing": [
+              "objects:all:drone",
               "actions:any:attacked,exploded,impact"
             ],
             "matched_context": []
           },
           {
-            "rule_id": "AIR.AIRCRAFT.INCIDENT",
+            "rule_id": "AIR.MISSILE.DETECTION",
             "family": "air",
-            "subcategory": "aircraft",
-            "subtype": "military_aircraft_incident",
+            "subcategory": "missile",
+            "subtype": "missile_detection",
             "severity": "medium",
             "priority": 0,
-            "score": 1.1,
+            "score": 0.0,
             "matched": false,
             "missing": [
-              "objects:all:military_aircraft"
+              "objects:all:missile",
+              "actions:all:detected"
             ],
             "matched_context": []
           },
           {
-            "rule_id": "GROUND.SABOTAGE",
-            "family": "ground",
-            "subcategory": "sabotage",
-            "subtype": "sabotage",
+            "rule_id": "AIR.MISSILE.INTERCEPT",
+            "family": "air",
+            "subcategory": "missile",
+            "subtype": "missile_interception",
             "severity": "high",
             "priority": 0,
-            "score": 1.1,
+            "score": 0.0,
             "matched": false,
             "missing": [
-              "actions:all:sabotaged"
+              "objects:all:missile",
+              "actions:any:intercepted,shot_down"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.MISSILE.IMPACT",
+            "family": "air",
+            "subcategory": "missile",
+            "subtype": "missile_impact",
+            "severity": "high",
+            "priority": 0,
+            "score": 0.0,
+            "matched": false,
+            "missing": [
+              "objects:all:missile",
+              "actions:any:exploded,impact"
             ],
             "matched_context": []
           }
         ],
         "rejection_reason": null,
-        "full_article_enriched": true,
-        "article_text_chars": 3799,
-        "article_fetch_source": "cache",
-        "article_text_excerpt": "Un marinar român a fost rănit după ce nava Andromeda, care transportă combustibil, a fost atacată duminică, în apropiere de portul Fujairah din Emiratele Arabe Unite. Este vorba despre un petrolier care se afla în zona de ancoraj în Fujairah, în Emiratele Arabe Unite, în proximitatea Golfului Oman. Acolo participa la o acțiune de încărcare cu combustibil de la o altă navă, iar la un moment dat o dronă ar fi lovit nava, timp în care la prova navei se aflau trei marinari. Potrivit lui Adrian Mihălcioiu, președintele Sindicatului Liber al Navigatorilor (SNL), citat de News.ro, unul dintre marinari, cetățean român, a suferit răni la un picior, de la schije, şi a fost transportat la spital, fiind în afara pericolului. Un alt român aflat la bord nu a păţit nimic. În schimb, un navigator filipinez a murit în urma rănilor suferite. Informația a fost confirmată de Ministerul român de Externe. MAE precizează că autorităţile emirateze au confirmat existenţa unui marinar român printre răniţi, aces",
-        "place": "Romania",
-        "time": "Sun, 06 Dec 2026 18:10:27 +0000",
-        "category": "maritime",
+        "full_article_enriched": false,
+        "article_text_chars": 0,
+        "article_fetch_source": "fetch_limit",
+        "article_text_excerpt": "",
+        "place": "Poland",
+        "time": "Mon, 07 Dec 2026 11:40:00 +0200",
+        "category": "ground",
         "kind": "local_media",
         "geocode_quality": "country_fallback",
         "force_included": false,
         "source_count": 1,
         "sources": [
-          "HotNews"
+          "ERR"
         ],
         "urls": [
-          "https://hotnews.ro/marinar-roman-ranit-dupa-ce-petrolierul-andromeda-a-fost-lovit-de-un-proiectil-intr-un-port-din-emirate-precizarile-mae-2423994"
+          "https://news.err.ee/1610217473/security-expert-poland-should-consider-intercepting-russian-missiles-over-ukraine"
         ],
         "merged_titles": [
-          "Marinar român rănit după ce petrolierul „Andromeda” a fost lovit de un proiectil într-un port din Emirate. Precizările MAE"
+          "Security expert: Poland should consider intercepting Russian missiles over Ukraine"
         ],
-        "incident_family": "maritime",
-        "incident_subcategory": "ship_incident",
-        "incident_subtype": "ship_attack",
-        "incident_object": "ship",
-        "incident_action": "damaged",
-        "incident_actor": "unknown",
-        "incident_target": "civilian",
-        "classification_confidence": 0.92
+        "incident_family": "ground",
+        "incident_subcategory": "armed_incident",
+        "incident_subtype": "shooting",
+        "incident_object": "firearm",
+        "incident_action": "shooting",
+        "incident_actor": "russia",
+        "incident_target": "unknown",
+        "classification_confidence": 0.82
       }
     }
   ]

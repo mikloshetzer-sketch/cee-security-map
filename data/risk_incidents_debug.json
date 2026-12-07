@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-06T23:59:33.910457+00:00",
+  "generated_utc": "2026-12-07T05:34:18.408124+00:00",
   "purpose": "Exact validated incident records admitted to cee_country_risk_v2.",
   "model": "cee_country_risk_v2",
   "window_days": 7,
   "totals": {
-    "incident_count": 2,
-    "local_event_count": 2,
+    "incident_count": 1,
+    "local_event_count": 1,
     "crossborder_event_count": 0
   },
   "country_summary": {
@@ -20,12 +20,12 @@
       "source_files": {}
     },
     "Romania": {
-      "incident_count": 2,
+      "incident_count": 1,
       "category_counts": {
-        "infrastructure_disruption": 2
+        "infrastructure_disruption": 1
       },
       "source_files": {
-        "local_events.geojson": 2
+        "local_events.geojson": 1
       }
     },
     "Slovakia": {
@@ -78,27 +78,6 @@
         "classification_confidence": 0.92,
         "matched_rule_id": "MARITIME.SHIP.ATTACK",
         "fingerprint_hash": "5862e635568e012ad46e0cc5"
-      },
-      {
-        "id": "0993921f169ad1254354",
-        "date": "2026-12-06",
-        "time": "2026-12-06T11:50:27+00:00",
-        "category": "infrastructure_disruption",
-        "severity": "critical",
-        "title": "Un marinar român a fost rănit, după ce o navă care transporta combustibil spre Singapore a fost atacată în Golful Oman",
-        "source": "Digi24",
-        "url": "https://www.digi24.ro/stiri/actualitate/un-marinar-roman-a-fost-ranit-dupa-ce-o-nava-care-transporta-combustibil-spre-singapore-a-fost-atacata-in-golful-oman-4067551",
-        "source_file": "local_events.geojson",
-        "classification_source": "security_classifier_compatible_local",
-        "actual_incident": true,
-        "risk_eligible": null,
-        "article_role": "incident",
-        "incident_family": "maritime",
-        "incident_subcategory": "ship_incident",
-        "incident_subtype": "ship_attack",
-        "classification_confidence": 0.84,
-        "matched_rule_id": "MARITIME.SHIP.ATTACK",
-        "fingerprint_hash": "2cd2625274f3688af1e936ed"
       }
     ],
     "Slovakia": [],

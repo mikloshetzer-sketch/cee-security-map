@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "generated_utc": "2026-12-08T06:10:23.212838+00:00",
+  "generated_utc": "2026-12-08T17:44:41.924034+00:00",
   "classifier_version": "1.1.0",
   "taxonomy_version": "1.0.1",
   "features": [
@@ -9,322 +9,62 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.5033,
-          47.1625
+          24.753,
+          59.437
         ]
       },
       "properties": {
-        "id": "090280fee85a5f220de7",
-        "title": "Merénylet készülhetett Magyarország legfontosabb gázvezetéke ellen – Oroszországig vezethetnek a szálak",
-        "summary": "<p>Vádat emelt hét ember ellen a szabadkai felső ügyészség, akik a gyanú szerint Oroszországból Szerbián keresztül robbanóanyagokat és harci drónokat juttattak az Európai Unióba. Sajtóértesülések szerint az ügy összefüggésben állhat a magyarországi parlamenti választás előtt, a Török Áramlat gázvezeték közelében talált robbanóanyag esetével is – írja a <a href=\"https://telex.hu/kulfold/2026/12/07/vadat-emeltek-het-ember-ellen-szerbiaban-akik-robbanoszert-es-dronokat-csempesztek-oroszorszagbol\">Telex</a>.</p>",
-        "source": "Portfolio",
-        "url": "https://www.portfolio.hu/gazdasag/20261207/merenylet-keszulhetett-magyarorszag-legfontosabb-gazvezeteke-ellen-oroszorszagig-vezethetnek-a-szalak-882018",
-        "published": "Mon, 07 Dec 2026 22:37:00 +0100",
-        "country": "Hungary",
-        "city": null,
+        "id": "863ec71b16e37916cc4d",
+        "title": "Estonian-Singaporean production starts shooting in Tallinn",
+        "summary": "Filming began in Tallinn's Old Town on Dec. 6 for \"Half Lives,\" a Singaporean-Estonian feature film bringing together internationally acclaimed Asian actors and filmmakers and Estonian film professionals.",
+        "source": "ERR",
+        "url": "https://news.err.ee/1610218519/estonian-singaporean-production-starts-shooting-in-tallinn",
+        "published": "Tue, 08 Dec 2026 14:41:00 +0200",
+        "country": "Estonia",
+        "city": "Tallinn",
         "family": "ground",
-        "subcategory": "sabotage",
-        "subtype": "sabotage",
-        "object": "energy_asset",
-        "action": "sabotaged",
+        "subcategory": "armed_incident",
+        "subtype": "shooting",
+        "object": "firearm",
+        "action": "shooting",
         "actor": "unknown",
-        "target": "energy",
+        "target": "unknown",
         "context": [],
         "consequences": [],
         "severity": "high",
         "confidence": 0.84,
         "article_role": "incident",
         "actual_incident": true,
-        "matched_rule_id": "GROUND.SABOTAGE",
+        "matched_rule_id": "GROUND.ARMED.SHOOTING",
         "fingerprint": {
-          "country": "Hungary",
+          "country": "Estonia",
           "family": "ground",
-          "subcategory": "sabotage",
-          "subtype": "sabotage",
-          "object": "energy_asset",
-          "action": "sabotaged",
+          "subcategory": "armed_incident",
+          "subtype": "shooting",
+          "object": "firearm",
+          "action": "shooting",
           "actor": "unknown",
-          "target": "energy",
-          "place": "Hungary",
-          "event_date": "Mon, 07 De",
-          "hash": "709b0207c192b11dddb8d1ed"
+          "target": "unknown",
+          "place": "Tallinn",
+          "event_date": "Tue, 08 De",
+          "hash": "e1ae86a6f1fbf012773f024a"
         },
         "classifier_version": "1.1.0",
         "taxonomy_version": "1.0.1",
         "matched_terms": {
           "article_role": [],
           "objects": [
-            "energy_asset",
-            "vezeték",
-            "cyber_system",
-            "hálózat"
+            "firearm",
+            "inferred:shooting"
           ],
           "actions": [
-            "impact",
-            "talált",
-            "sabotaged",
-            "szabotázsakció"
+            "shooting"
           ],
-          "targets": [
-            "energy",
-            "vezeték"
-          ],
+          "targets": [],
           "actors": [],
           "consequences": [],
           "extra_context": [
-            "feed_country=Hungary",
-            "geocode_quality=country_fallback"
-          ]
-        },
-        "negative_terms": [],
-        "confidence_components": {
-          "base": 0.2,
-          "object_match": 0.2,
-          "action_match": 0.2,
-          "target_match": 0.08,
-          "country_match": 0.1,
-          "supporting_evidence": 0.06
-        },
-        "candidate_rules": [
-          {
-            "rule_id": "GROUND.SABOTAGE",
-            "family": "ground",
-            "subcategory": "sabotage",
-            "subtype": "sabotage",
-            "severity": "high",
-            "priority": 0,
-            "score": 2.35,
-            "matched": true,
-            "missing": [],
-            "matched_context": []
-          },
-          {
-            "rule_id": "AIR.DRONE.STRIKE",
-            "family": "air",
-            "subcategory": "drone",
-            "subtype": "drone_strike",
-            "severity": "high",
-            "priority": 0,
-            "score": 1.1,
-            "matched": false,
-            "missing": [
-              "objects:all:drone"
-            ],
-            "matched_context": []
-          },
-          {
-            "rule_id": "AIR.MISSILE.IMPACT",
-            "family": "air",
-            "subcategory": "missile",
-            "subtype": "missile_impact",
-            "severity": "high",
-            "priority": 0,
-            "score": 1.1,
-            "matched": false,
-            "missing": [
-              "objects:all:missile"
-            ],
-            "matched_context": []
-          },
-          {
-            "rule_id": "AIR.AIRCRAFT.INCIDENT",
-            "family": "air",
-            "subcategory": "aircraft",
-            "subtype": "military_aircraft_incident",
-            "severity": "medium",
-            "priority": 0,
-            "score": 1.1,
-            "matched": false,
-            "missing": [
-              "objects:all:military_aircraft"
-            ],
-            "matched_context": []
-          },
-          {
-            "rule_id": "CYBER.INTRUSION",
-            "family": "cyber",
-            "subcategory": "intrusion",
-            "subtype": "cyber_intrusion",
-            "severity": "high",
-            "priority": 0,
-            "score": 1.1,
-            "matched": false,
-            "missing": [
-              "actions:all:compromised"
-            ],
-            "matched_context": []
-          },
-          {
-            "rule_id": "CYBER.OPERATIONAL.DISRUPTION",
-            "family": "cyber",
-            "subcategory": "operational_disruption",
-            "subtype": "cyber_operational_disruption",
-            "severity": "medium",
-            "priority": 0,
-            "score": 1.1,
-            "matched": false,
-            "missing": [
-              "actions:all:disrupted"
-            ],
-            "matched_context": []
-          },
-          {
-            "rule_id": "ENERGY.ASSET.FIRE",
-            "family": "energy",
-            "subcategory": "oil_gas",
-            "subtype": "energy_asset_fire",
-            "severity": "high",
-            "priority": 0,
-            "score": 1.1,
-            "matched": false,
-            "missing": [
-              "actions:all:burned"
-            ],
-            "matched_context": []
-          },
-          {
-            "rule_id": "ENERGY.ASSET.EXPLOSION",
-            "family": "energy",
-            "subcategory": "oil_gas",
-            "subtype": "energy_asset_explosion",
-            "severity": "high",
-            "priority": 0,
-            "score": 1.1,
-            "matched": false,
-            "missing": [
-              "actions:all:exploded"
-            ],
-            "matched_context": []
-          },
-          {
-            "rule_id": "ENERGY.SERVICE.OUTAGE",
-            "family": "energy",
-            "subcategory": "power_grid",
-            "subtype": "energy_service_outage",
-            "severity": "medium",
-            "priority": 0,
-            "score": 1.1,
-            "matched": false,
-            "missing": [
-              "actions:all:disrupted"
-            ],
-            "matched_context": []
-          },
-          {
-            "rule_id": "BORDER.ILLEGAL.CROSSING",
-            "family": "border_security",
-            "subcategory": "illegal_crossing",
-            "subtype": "illegal_border_crossing",
-            "severity": "low",
-            "priority": 0,
-            "score": 0.85,
-            "matched": false,
-            "missing": [
-              "actions:all:entered"
-            ],
-            "matched_context": [
-              "határ"
-            ]
-          }
-        ],
-        "rejection_reason": null,
-        "full_article_enriched": true,
-        "article_text_chars": 3746,
-        "article_fetch_source": "network",
-        "article_text_excerpt": "A szerb ügyészség szerint a vádlottak 2025 decembere és 2026 októbere között szervezték meg a szállítmányok továbbítását. A hatóság 6 vádlott letartóztatásának meghosszabbítását, a hetedik esetében pedig a letartóztatás elrendelését indítványozta. A Balkáni Oknyomozó Újságírói Hálózat (BIRN) értesülései szerint a vádirat a magyar határ közelében áprilisban megtalált robbanóanyag ügyére is kiterjed. Mint arról korábban beszámoltunk , április 5-én, mindössze egy héttel a magyarországi országgyűlési választás előtt robbanóanyagot találtak a Magyarországra is földgázt szállító vezeték közelében. Aleksandar Vucic akkori szerb elnök szerint egy sikeres szabotázsakció Magyarország és Észak-Szerbia gázellátását is veszélybe sodorhatta volna. Ezt követően az ügyben októberben már beszámoltunk arról, hogy a csoport egyik korábbi gyanúsítottját vádalkut követően egy év házi őrizetben letöltendő szabadságvesztésre ítélték. A szerb ügyészség mostani közleményében nem részletezte, hogy mely uniós or",
-        "place": "Hungary",
-        "time": "Mon, 07 Dec 2026 22:37:00 +0100",
-        "category": "ground",
-        "kind": "local_media",
-        "geocode_quality": "country_fallback",
-        "force_included": false,
-        "source_count": 1,
-        "sources": [
-          "Portfolio"
-        ],
-        "urls": [
-          "https://www.portfolio.hu/gazdasag/20261207/merenylet-keszulhetett-magyarorszag-legfontosabb-gazvezeteke-ellen-oroszorszagig-vezethetnek-a-szalak-882018"
-        ],
-        "merged_titles": [
-          "Merénylet készülhetett Magyarország legfontosabb gázvezetéke ellen – Oroszországig vezethetnek a szálak"
-        ],
-        "incident_family": "ground",
-        "incident_subcategory": "sabotage",
-        "incident_subtype": "sabotage",
-        "incident_object": "energy_asset",
-        "incident_action": "sabotaged",
-        "incident_actor": "unknown",
-        "incident_target": "energy",
-        "classification_confidence": 0.84
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          28.638,
-          44.173
-        ]
-      },
-      "properties": {
-        "id": "95f6966f71e6478d3442",
-        "title": "Proiectul „Iceworm”: Rețeaua secretă de rachete nucleare pe care SUA voiau să o construiască sub calota glaciară a Groenlandei",
-        "summary": "În timpul Războiului Rece, armata americană a înființat un avanpost pionier sub gheața Groenlandei, încălzit de un reactor nuclear portabil. Acesta a reprezentat primul pas către un plan îndrăzneț de construire a unei baze vaste și ascunse de rachete nucleare - și capătă astăzi o nouă relevanță, pe măsură ce omenirea își îndreaptă atenția către colonizarea Lunii, scrie BBC.",
-        "source": "Digi24",
-        "url": "https://www.digi24.ro/stiri/diverse/proiectul-iceworm-reteaua-secreta-de-rachete-nucleare-pe-care-sua-voiau-sa-o-construiasca-sub-calota-glaciara-a-groenlandei-4068401",
-        "published": "Tue, 08 Dec 2026 07:00:47 +0200",
-        "country": "Romania",
-        "city": "Constanța",
-        "family": "cyber",
-        "subcategory": "operational_disruption",
-        "subtype": "cyber_operational_disruption",
-        "object": "cyber_system",
-        "action": "disrupted",
-        "actor": "nato",
-        "target": "military",
-        "context": [],
-        "consequences": [],
-        "severity": "medium",
-        "confidence": 0.98,
-        "article_role": "incident",
-        "actual_incident": true,
-        "matched_rule_id": "CYBER.OPERATIONAL.DISRUPTION",
-        "fingerprint": {
-          "country": "Romania",
-          "family": "cyber",
-          "subcategory": "operational_disruption",
-          "subtype": "cyber_operational_disruption",
-          "object": "cyber_system",
-          "action": "disrupted",
-          "actor": "nato",
-          "target": "military",
-          "place": "Constanța",
-          "event_date": "Tue, 08 De",
-          "hash": "644cf0595be577b6b40a9621"
-        },
-        "classifier_version": "1.1.0",
-        "taxonomy_version": "1.0.1",
-        "matched_terms": {
-          "article_role": [],
-          "objects": [
-            "cyber_system",
-            "rețea"
-          ],
-          "actions": [
-            "disrupted",
-            "oprit"
-          ],
-          "targets": [
-            "military",
-            "bază militară"
-          ],
-          "actors": [
-            "nato"
-          ],
-          "consequences": [],
-          "extra_context": [
-            "feed_country=Romania",
+            "feed_country=Estonia",
             "geocode_quality=city"
           ]
         },
@@ -333,19 +73,17 @@
           "base": 0.2,
           "object_match": 0.2,
           "action_match": 0.2,
-          "target_match": 0.08,
-          "actor_match": 0.06,
           "country_match": 0.1,
           "city_match": 0.08,
           "supporting_evidence": 0.06
         },
         "candidate_rules": [
           {
-            "rule_id": "CYBER.OPERATIONAL.DISRUPTION",
-            "family": "cyber",
-            "subcategory": "operational_disruption",
-            "subtype": "cyber_operational_disruption",
-            "severity": "medium",
+            "rule_id": "GROUND.ARMED.SHOOTING",
+            "family": "ground",
+            "subcategory": "armed_incident",
+            "subtype": "shooting",
+            "severity": "high",
             "priority": 0,
             "score": 2.26,
             "matched": true,
@@ -353,91 +91,18 @@
             "matched_context": []
           },
           {
-            "rule_id": "MARITIME.PORT.DISRUPTION",
-            "family": "maritime",
-            "subcategory": "port_security",
-            "subtype": "port_disruption",
-            "severity": "medium",
-            "priority": 0,
-            "score": 1.1,
-            "matched": false,
-            "missing": [
-              "targets:all:transport"
-            ],
-            "matched_context": []
-          },
-          {
-            "rule_id": "CYBER.INTRUSION",
-            "family": "cyber",
-            "subcategory": "intrusion",
-            "subtype": "cyber_intrusion",
+            "rule_id": "GROUND.ARMED.ATTACK",
+            "family": "ground",
+            "subcategory": "armed_incident",
+            "subtype": "armed_attack",
             "severity": "high",
             "priority": 0,
             "score": 1.1,
             "matched": false,
             "missing": [
-              "actions:all:compromised"
+              "actions:all:attacked"
             ],
             "matched_context": []
-          },
-          {
-            "rule_id": "ENERGY.SERVICE.OUTAGE",
-            "family": "energy",
-            "subcategory": "power_grid",
-            "subtype": "energy_service_outage",
-            "severity": "medium",
-            "priority": 0,
-            "score": 1.1,
-            "matched": false,
-            "missing": [
-              "objects:all:energy_asset"
-            ],
-            "matched_context": []
-          },
-          {
-            "rule_id": "CRITICAL.INFRASTRUCTURE.DISRUPTION",
-            "family": "critical_infrastructure",
-            "subcategory": "public_services",
-            "subtype": "critical_infrastructure_disruption",
-            "severity": "high",
-            "priority": 0,
-            "score": 1.1,
-            "matched": false,
-            "missing": [
-              "objects:all:critical_infrastructure"
-            ],
-            "matched_context": []
-          },
-          {
-            "rule_id": "TRANSPORT.RAIL.DISRUPTION",
-            "family": "transport",
-            "subcategory": "rail",
-            "subtype": "rail_disruption",
-            "severity": "medium",
-            "priority": 0,
-            "score": 1.1,
-            "matched": false,
-            "missing": [
-              "targets:all:transport",
-              "context:any"
-            ],
-            "matched_context": []
-          },
-          {
-            "rule_id": "CBRN.RADIOLOGICAL.RELEASE",
-            "family": "cbrn",
-            "subcategory": "radiological",
-            "subtype": "radiological_release",
-            "severity": "critical",
-            "priority": 0,
-            "score": 0.85,
-            "matched": false,
-            "missing": [
-              "actions:all:leaked"
-            ],
-            "matched_context": [
-              "radioactive"
-            ]
           },
           {
             "rule_id": "AIR.DRONE.DETECTION",
@@ -483,37 +148,112 @@
               "actions:all:intercepted"
             ],
             "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.SHOOTDOWN",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_shootdown",
+            "severity": "high",
+            "priority": 0,
+            "score": 0.0,
+            "matched": false,
+            "missing": [
+              "objects:all:drone",
+              "actions:all:shot_down"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.STRIKE",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_strike",
+            "severity": "high",
+            "priority": 0,
+            "score": 0.0,
+            "matched": false,
+            "missing": [
+              "objects:all:drone",
+              "actions:any:attacked,exploded,impact"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.MISSILE.DETECTION",
+            "family": "air",
+            "subcategory": "missile",
+            "subtype": "missile_detection",
+            "severity": "medium",
+            "priority": 0,
+            "score": 0.0,
+            "matched": false,
+            "missing": [
+              "objects:all:missile",
+              "actions:all:detected"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.MISSILE.INTERCEPT",
+            "family": "air",
+            "subcategory": "missile",
+            "subtype": "missile_interception",
+            "severity": "high",
+            "priority": 0,
+            "score": 0.0,
+            "matched": false,
+            "missing": [
+              "objects:all:missile",
+              "actions:any:intercepted,shot_down"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.MISSILE.IMPACT",
+            "family": "air",
+            "subcategory": "missile",
+            "subtype": "missile_impact",
+            "severity": "high",
+            "priority": 0,
+            "score": 0.0,
+            "matched": false,
+            "missing": [
+              "objects:all:missile",
+              "actions:any:exploded,impact"
+            ],
+            "matched_context": []
           }
         ],
         "rejection_reason": null,
-        "full_article_enriched": true,
-        "article_text_chars": 15250,
-        "article_fetch_source": "network",
-        "article_text_excerpt": "În timpul Războiului Rece, armata americană a înființat un avanpost pionier sub gheața Groenlandei, încălzit de un reactor nuclear portabil. Acesta a reprezentat primul pas către un plan îndrăzneț de construire a unei baze vaste și ascunse de rachete nucleare - și capătă astăzi o nouă relevanță, pe măsură ce omenirea își îndreaptă atenția către colonizarea Lunii, scrie BBC . În iunie 1959, o mică echipă de ingineri ai Armatei SUA a început să sape primul dintr-o rețea de șanțuri mari pentru o nouă bază militară. Șanțurile nu străpungeau solul vegetal sau argila, ci stratul superior înghețat al calotei glaciare din Groenlanda, la zeci de mile de cea mai apropiată așezare. Vasta calotă glaciară care acoperă o mare parte din Groenlanda este unul dintre cele mai inospitaliere medii de pe planeta Pământ, cu temperaturi de iarnă care scad până la -56 °C (-69 °F). Noua bază semi-ascunsă urma să fie construită, în lunile următoare, în interiorul șanțurilor acoperite pe care inginerii americani",
-        "place": "Constanța",
-        "time": "Tue, 08 Dec 2026 07:00:47 +0200",
-        "category": "cyber",
+        "full_article_enriched": false,
+        "article_text_chars": 0,
+        "article_fetch_source": "fetch_limit",
+        "article_text_excerpt": "",
+        "place": "Tallinn",
+        "time": "Tue, 08 Dec 2026 14:41:00 +0200",
+        "category": "ground",
         "kind": "local_media",
         "geocode_quality": "city",
         "force_included": false,
         "source_count": 1,
         "sources": [
-          "Digi24"
+          "ERR"
         ],
         "urls": [
-          "https://www.digi24.ro/stiri/diverse/proiectul-iceworm-reteaua-secreta-de-rachete-nucleare-pe-care-sua-voiau-sa-o-construiasca-sub-calota-glaciara-a-groenlandei-4068401"
+          "https://news.err.ee/1610218519/estonian-singaporean-production-starts-shooting-in-tallinn"
         ],
         "merged_titles": [
-          "Proiectul „Iceworm”: Rețeaua secretă de rachete nucleare pe care SUA voiau să o construiască sub calota glaciară a Groenlandei"
+          "Estonian-Singaporean production starts shooting in Tallinn"
         ],
-        "incident_family": "cyber",
-        "incident_subcategory": "operational_disruption",
-        "incident_subtype": "cyber_operational_disruption",
-        "incident_object": "cyber_system",
-        "incident_action": "disrupted",
-        "incident_actor": "nato",
-        "incident_target": "military",
-        "classification_confidence": 0.98
+        "incident_family": "ground",
+        "incident_subcategory": "armed_incident",
+        "incident_subtype": "shooting",
+        "incident_object": "firearm",
+        "incident_action": "shooting",
+        "incident_actor": "unknown",
+        "incident_target": "unknown",
+        "classification_confidence": 0.84
       }
     },
     {

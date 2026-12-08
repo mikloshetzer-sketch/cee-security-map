@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-07T18:12:05.181631+00:00",
+  "generated_utc": "2026-12-08T06:10:30.187606+00:00",
   "purpose": "Exact validated incident records admitted to cee_country_risk_v2.",
   "model": "cee_country_risk_v2",
   "window_days": 7,
   "totals": {
-    "incident_count": 1,
-    "local_event_count": 1,
+    "incident_count": 3,
+    "local_event_count": 3,
     "crossborder_event_count": 0
   },
   "country_summary": {
@@ -15,14 +15,22 @@
       "source_files": {}
     },
     "Hungary": {
-      "incident_count": 0,
-      "category_counts": {},
-      "source_files": {}
+      "incident_count": 1,
+      "category_counts": {
+        "sabotage": 1
+      },
+      "source_files": {
+        "local_events.geojson": 1
+      }
     },
     "Romania": {
-      "incident_count": 0,
-      "category_counts": {},
-      "source_files": {}
+      "incident_count": 1,
+      "category_counts": {
+        "cyber": 1
+      },
+      "source_files": {
+        "local_events.geojson": 1
+      }
     },
     "Slovakia": {
       "incident_count": 0,
@@ -56,8 +64,52 @@
   },
   "countries": {
     "Czech Republic": [],
-    "Hungary": [],
-    "Romania": [],
+    "Hungary": [
+      {
+        "id": "090280fee85a5f220de7",
+        "date": "2026-12-07",
+        "time": "2026-12-07T21:37:00+00:00",
+        "category": "sabotage",
+        "severity": "high",
+        "title": "Merénylet készülhetett Magyarország legfontosabb gázvezetéke ellen – Oroszországig vezethetnek a szálak",
+        "source": "Portfolio",
+        "url": "https://www.portfolio.hu/gazdasag/20261207/merenylet-keszulhetett-magyarorszag-legfontosabb-gazvezeteke-ellen-oroszorszagig-vezethetnek-a-szalak-882018",
+        "source_file": "local_events.geojson",
+        "classification_source": "security_classifier_compatible_local",
+        "actual_incident": true,
+        "risk_eligible": null,
+        "article_role": "incident",
+        "incident_family": "ground",
+        "incident_subcategory": "sabotage",
+        "incident_subtype": "sabotage",
+        "classification_confidence": 0.84,
+        "matched_rule_id": "GROUND.SABOTAGE",
+        "fingerprint_hash": "709b0207c192b11dddb8d1ed"
+      }
+    ],
+    "Romania": [
+      {
+        "id": "95f6966f71e6478d3442",
+        "date": "2026-12-08",
+        "time": "2026-12-08T05:00:47+00:00",
+        "category": "cyber",
+        "severity": "medium",
+        "title": "Proiectul „Iceworm”: Rețeaua secretă de rachete nucleare pe care SUA voiau să o construiască sub calota glaciară a Groenlandei",
+        "source": "Digi24",
+        "url": "https://www.digi24.ro/stiri/diverse/proiectul-iceworm-reteaua-secreta-de-rachete-nucleare-pe-care-sua-voiau-sa-o-construiasca-sub-calota-glaciara-a-groenlandei-4068401",
+        "source_file": "local_events.geojson",
+        "classification_source": "security_classifier_compatible_local",
+        "actual_incident": true,
+        "risk_eligible": null,
+        "article_role": "incident",
+        "incident_family": "cyber",
+        "incident_subcategory": "operational_disruption",
+        "incident_subtype": "cyber_operational_disruption",
+        "classification_confidence": 0.98,
+        "matched_rule_id": "CYBER.OPERATIONAL.DISRUPTION",
+        "fingerprint_hash": "644cf0595be577b6b40a9621"
+      }
+    ],
     "Slovakia": [],
     "Poland": [
       {

@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-09T19:59:49.436046+00:00",
+  "generated_utc": "2026-12-10T12:23:49.760743+00:00",
   "purpose": "Exact validated incident records admitted to cee_country_risk_v2.",
   "model": "cee_country_risk_v2",
   "window_days": 7,
   "totals": {
-    "incident_count": 1,
-    "local_event_count": 1,
+    "incident_count": 0,
+    "local_event_count": 0,
     "crossborder_event_count": 0
   },
   "country_summary": {
@@ -45,13 +45,9 @@
       "source_files": {}
     },
     "Estonia": {
-      "incident_count": 1,
-      "category_counts": {
-        "kinetic_attack": 1
-      },
-      "source_files": {
-        "local_events.geojson": 1
-      }
+      "incident_count": 0,
+      "category_counts": {},
+      "source_files": {}
     }
   },
   "countries": {
@@ -62,28 +58,6 @@
     "Poland": [],
     "Lithuania": [],
     "Latvia": [],
-    "Estonia": [
-      {
-        "id": "863ec71b16e37916cc4d",
-        "date": "2026-12-08",
-        "time": "2026-12-08T12:41:00+00:00",
-        "category": "kinetic_attack",
-        "severity": "high",
-        "title": "Estonian-Singaporean production starts shooting in Tallinn",
-        "source": "ERR",
-        "url": "https://news.err.ee/1610218519/estonian-singaporean-production-starts-shooting-in-tallinn",
-        "source_file": "local_events.geojson",
-        "classification_source": "security_classifier_compatible_local",
-        "actual_incident": true,
-        "risk_eligible": null,
-        "article_role": "incident",
-        "incident_family": "ground",
-        "incident_subcategory": "armed_incident",
-        "incident_subtype": "shooting",
-        "classification_confidence": 0.84,
-        "matched_rule_id": "GROUND.ARMED.SHOOTING",
-        "fingerprint_hash": "e1ae86a6f1fbf012773f024a"
-      }
-    ]
+    "Estonia": []
   }
 }

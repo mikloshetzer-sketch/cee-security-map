@@ -1,7 +1,264 @@
 {
   "type": "FeatureCollection",
-  "generated_utc": "2026-12-12T05:05:16.807275+00:00",
+  "generated_utc": "2026-12-12T21:32:21.446923+00:00",
   "classifier_version": "1.1.0",
   "taxonomy_version": "1.0.1",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.5033,
+          47.1625
+        ]
+      },
+      "properties": {
+        "id": "712bc05fe7cd0ed60bb2",
+        "title": "Segítséget ajánlott a magyar kormány Szerbiának a Belgrád közelében történt robbanás után",
+        "summary": "Az eddigi információk alapján magyar állampolgár nem érintett a robbanásban.",
+        "source": "Telex",
+        "url": "https://telex.hu/kulfold/2026/12/12/belgrad-robbanoanyaggyar-robbanas-kulugyminiszterium-magyar-segitseg-erintettek",
+        "published": "Sat, 12 Dec 2026 11:04:52 +0100",
+        "country": "Hungary",
+        "city": null,
+        "family": "industrial",
+        "subcategory": "explosion",
+        "subtype": "industrial_explosion",
+        "object": "unknown",
+        "action": "exploded",
+        "actor": "unknown",
+        "target": "government",
+        "context": [
+          "gyár",
+          "üzem"
+        ],
+        "consequences": [],
+        "severity": "high",
+        "confidence": 0.84,
+        "article_role": "incident",
+        "actual_incident": true,
+        "matched_rule_id": "INDUSTRIAL.EXPLOSION",
+        "fingerprint": {
+          "country": "Hungary",
+          "family": "industrial",
+          "subcategory": "explosion",
+          "subtype": "industrial_explosion",
+          "object": "unknown",
+          "action": "exploded",
+          "actor": "unknown",
+          "target": "government",
+          "place": "Hungary",
+          "event_date": "Sat, 12 De",
+          "hash": "44969d302e7feb4b3fbadb53"
+        },
+        "classifier_version": "1.1.0",
+        "taxonomy_version": "1.0.1",
+        "matched_terms": {
+          "article_role": [
+            "történt"
+          ],
+          "objects": [],
+          "actions": [
+            "exploded",
+            "robbanás"
+          ],
+          "targets": [
+            "government",
+            "minisztérium"
+          ],
+          "actors": [],
+          "consequences": [],
+          "extra_context": [
+            "feed_country=Hungary",
+            "geocode_quality=country_fallback"
+          ]
+        },
+        "negative_terms": [],
+        "confidence_components": {
+          "base": 0.2,
+          "object_match": 0.2,
+          "action_match": 0.2,
+          "target_match": 0.08,
+          "country_match": 0.1,
+          "supporting_evidence": 0.06
+        },
+        "candidate_rules": [
+          {
+            "rule_id": "INDUSTRIAL.EXPLOSION",
+            "family": "industrial",
+            "subcategory": "explosion",
+            "subtype": "industrial_explosion",
+            "severity": "high",
+            "priority": 0,
+            "score": 2.24,
+            "matched": true,
+            "missing": [],
+            "matched_context": [
+              "gyár",
+              "üzem"
+            ]
+          },
+          {
+            "rule_id": "AIR.DRONE.STRIKE",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_strike",
+            "severity": "high",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "objects:all:drone"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.MISSILE.IMPACT",
+            "family": "air",
+            "subcategory": "missile",
+            "subtype": "missile_impact",
+            "severity": "high",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "objects:all:missile"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "GROUND.EXPLOSIVE.ATTACK",
+            "family": "ground",
+            "subcategory": "explosive_attack",
+            "subtype": "explosive_attack",
+            "severity": "high",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "objects:all:explosive_device"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "GROUND.SABOTAGE",
+            "family": "ground",
+            "subcategory": "sabotage",
+            "subtype": "sabotage",
+            "severity": "high",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "actions:all:sabotaged"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "MARITIME.SHIP.ATTACK",
+            "family": "maritime",
+            "subcategory": "ship_incident",
+            "subtype": "ship_attack",
+            "severity": "high",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "objects:all:ship"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "ENERGY.ASSET.EXPLOSION",
+            "family": "energy",
+            "subcategory": "oil_gas",
+            "subtype": "energy_asset_explosion",
+            "severity": "high",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "objects:all:energy_asset"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "BORDER.VIOLENCE",
+            "family": "border_security",
+            "subcategory": "border_violence",
+            "subtype": "border_violence",
+            "severity": "high",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "context:any"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "TERRORISM.ATTACK",
+            "family": "terrorism",
+            "subcategory": "attack",
+            "subtype": "terrorist_attack",
+            "severity": "critical",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "context:any"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "INDUSTRIAL.FIRE",
+            "family": "industrial",
+            "subcategory": "fire",
+            "subtype": "industrial_fire",
+            "severity": "medium",
+            "priority": 0,
+            "score": 0.9,
+            "matched": false,
+            "missing": [
+              "actions:all:burned"
+            ],
+            "matched_context": [
+              "gyár",
+              "üzem"
+            ]
+          }
+        ],
+        "rejection_reason": null,
+        "full_article_enriched": true,
+        "article_text_chars": 2105,
+        "article_fetch_source": "network",
+        "article_text_excerpt": "„A magyar kormány haladéktalanul felajánlotta segítségét a szerb félnek a mentési és kárelhárítási munkálatokhoz. A HUNOR Hivatásos Katasztrófavédelmi Mentőszervezet szükség esetén készen áll az indulásra” – írta szombati közleményében a Külügyminisztérium. Szombatra virradóra robbanás történt egy Belgrádhoz közeli robbanóanyaggyárban , többen meghaltak, hétszázan megsérültek, ezreket evakuáltak. Magyarország belgrádi külképviselete kapcsolatban áll a szerb hatóságokkal. „A jelenleg rendelkezésükre álló információk szerint magyar állampolgár nem érintett a robbanásban” – közölte a minisztérium. A Külügyminisztérium folyamatosan figyelemmel kíséri a fejleményeket, és készek a szükséges segítség megadására. Amennyiben magyar állampolgárnak konzuli segítségre vagy tájékoztatásra van szüksége, a Külügyminisztérium éjjel-nappal elérhető Konzuli Tájékoztatási és Ügyeleti Központján keresztül, telefonon, WhatsAppon és Viberen is. A felajánlást Magyar Péter a Facebook-oldalán is megerősítette.",
+        "place": "Hungary",
+        "time": "Sat, 12 Dec 2026 11:04:52 +0100",
+        "category": "industrial",
+        "kind": "local_media",
+        "geocode_quality": "country_fallback",
+        "force_included": false,
+        "source_count": 1,
+        "sources": [
+          "Telex"
+        ],
+        "urls": [
+          "https://telex.hu/kulfold/2026/12/12/belgrad-robbanoanyaggyar-robbanas-kulugyminiszterium-magyar-segitseg-erintettek"
+        ],
+        "merged_titles": [
+          "Segítséget ajánlott a magyar kormány Szerbiának a Belgrád közelében történt robbanás után"
+        ],
+        "incident_family": "industrial",
+        "incident_subcategory": "explosion",
+        "incident_subtype": "industrial_explosion",
+        "incident_object": "unknown",
+        "incident_action": "exploded",
+        "incident_actor": "unknown",
+        "incident_target": "government",
+        "classification_confidence": 0.84
+      }
+    }
+  ]
 }

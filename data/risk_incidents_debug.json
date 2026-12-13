@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-12T21:32:27.357690+00:00",
+  "generated_utc": "2026-12-13T11:08:09.591829+00:00",
   "purpose": "Exact validated incident records admitted to cee_country_risk_v2.",
   "model": "cee_country_risk_v2",
   "window_days": 7,
   "totals": {
-    "incident_count": 1,
-    "local_event_count": 1,
+    "incident_count": 2,
+    "local_event_count": 2,
     "crossborder_event_count": 0
   },
   "country_summary": {
@@ -15,12 +15,13 @@
       "source_files": {}
     },
     "Hungary": {
-      "incident_count": 1,
+      "incident_count": 2,
       "category_counts": {
-        "explosion": 1
+        "sabotage": 1,
+        "kinetic_attack": 1
       },
       "source_files": {
-        "local_events.geojson": 1
+        "local_events.geojson": 2
       }
     },
     "Romania": {
@@ -58,25 +59,46 @@
     "Czech Republic": [],
     "Hungary": [
       {
-        "id": "712bc05fe7cd0ed60bb2",
-        "date": "2026-12-12",
-        "time": "2026-12-12T10:04:52+00:00",
-        "category": "explosion",
-        "severity": "high",
-        "title": "Segítséget ajánlott a magyar kormány Szerbiának a Belgrád közelében történt robbanás után",
-        "source": "Telex",
-        "url": "https://telex.hu/kulfold/2026/12/12/belgrad-robbanoanyaggyar-robbanas-kulugyminiszterium-magyar-segitseg-erintettek",
+        "id": "91548e3af0c878776af2",
+        "date": "2026-12-13",
+        "time": "2026-12-13T10:05:00+00:00",
+        "category": "kinetic_attack",
+        "severity": "critical",
+        "title": "Lövöldözés volt Berlinben: egy ember meghalt, hajtóvadászatot indított a rendőrség",
+        "source": "Portfolio",
+        "url": "https://www.portfolio.hu/gazdasag/20261213/lovoldozes-volt-berlinben-egy-ember-meghalt-hajtovadaszatot-inditott-a-rendorseg-883306",
         "source_file": "local_events.geojson",
         "classification_source": "security_classifier_compatible_local",
         "actual_incident": true,
         "risk_eligible": null,
         "article_role": "incident",
-        "incident_family": "industrial",
-        "incident_subcategory": "explosion",
-        "incident_subtype": "industrial_explosion",
-        "classification_confidence": 0.84,
-        "matched_rule_id": "INDUSTRIAL.EXPLOSION",
-        "fingerprint_hash": "44969d302e7feb4b3fbadb53"
+        "incident_family": "ground",
+        "incident_subcategory": "armed_incident",
+        "incident_subtype": "shooting",
+        "classification_confidence": 0.9,
+        "matched_rule_id": "GROUND.ARMED.SHOOTING",
+        "fingerprint_hash": "e4facebe6da1ea91bb42e99b"
+      },
+      {
+        "id": "a841025d3b817e189857",
+        "date": "2026-12-12",
+        "time": "2026-12-12T21:39:59+00:00",
+        "category": "sabotage",
+        "severity": "critical",
+        "title": "Nem ért véget a veszély a szerbiai vegyigyárnál, a kormány szerint újabb robbanások lehetnek",
+        "source": "Telex",
+        "url": "https://telex.hu/kulfold/2026/12/12/szerbia-robbanas-robbanoanyaggyar",
+        "source_file": "local_events.geojson",
+        "classification_source": "security_classifier_compatible_local",
+        "actual_incident": true,
+        "risk_eligible": null,
+        "article_role": "incident",
+        "incident_family": "ground",
+        "incident_subcategory": "sabotage",
+        "incident_subtype": "sabotage",
+        "classification_confidence": 0.72,
+        "matched_rule_id": "GROUND.SABOTAGE",
+        "fingerprint_hash": "0fec75a19459221151cfc49d"
       }
     ],
     "Romania": [],

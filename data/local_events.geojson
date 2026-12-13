@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "generated_utc": "2026-12-12T21:32:21.446923+00:00",
+  "generated_utc": "2026-12-13T11:08:03.745453+00:00",
   "classifier_version": "1.1.0",
   "taxonomy_version": "1.0.1",
   "features": [
@@ -14,61 +14,80 @@
         ]
       },
       "properties": {
-        "id": "712bc05fe7cd0ed60bb2",
-        "title": "Segítséget ajánlott a magyar kormány Szerbiának a Belgrád közelében történt robbanás után",
-        "summary": "Az eddigi információk alapján magyar állampolgár nem érintett a robbanásban.",
+        "id": "a841025d3b817e189857",
+        "title": "Nem ért véget a veszély a szerbiai vegyigyárnál, a kormány szerint újabb robbanások lehetnek",
+        "summary": "Drónfelvételeken is látszik a hatalmas pusztítás Belgrád közelében. A katasztrófavédelem vezetője figyelmeztette a több ezer kimenekített lakót, hogy még semmiképp ne térjenek vissza Baričba.",
         "source": "Telex",
-        "url": "https://telex.hu/kulfold/2026/12/12/belgrad-robbanoanyaggyar-robbanas-kulugyminiszterium-magyar-segitseg-erintettek",
-        "published": "Sat, 12 Dec 2026 11:04:52 +0100",
+        "url": "https://telex.hu/kulfold/2026/12/12/szerbia-robbanas-robbanoanyaggyar",
+        "published": "Sat, 12 Dec 2026 22:39:59 +0100",
         "country": "Hungary",
         "city": null,
-        "family": "industrial",
-        "subcategory": "explosion",
-        "subtype": "industrial_explosion",
+        "family": "ground",
+        "subcategory": "sabotage",
+        "subtype": "sabotage",
         "object": "unknown",
-        "action": "exploded",
+        "action": "sabotaged",
         "actor": "unknown",
-        "target": "government",
+        "target": "transport",
         "context": [
-          "gyár",
-          "üzem"
+          "gyár"
         ],
-        "consequences": [],
-        "severity": "high",
-        "confidence": 0.84,
+        "consequences": [
+          "fatality",
+          "injury"
+        ],
+        "severity": "critical",
+        "confidence": 0.72,
         "article_role": "incident",
         "actual_incident": true,
-        "matched_rule_id": "INDUSTRIAL.EXPLOSION",
+        "matched_rule_id": "GROUND.SABOTAGE",
         "fingerprint": {
           "country": "Hungary",
-          "family": "industrial",
-          "subcategory": "explosion",
-          "subtype": "industrial_explosion",
+          "family": "ground",
+          "subcategory": "sabotage",
+          "subtype": "sabotage",
           "object": "unknown",
-          "action": "exploded",
+          "action": "sabotaged",
           "actor": "unknown",
-          "target": "government",
+          "target": "transport",
           "place": "Hungary",
           "event_date": "Sat, 12 De",
-          "hash": "44969d302e7feb4b3fbadb53"
+          "hash": "0fec75a19459221151cfc49d"
         },
         "classifier_version": "1.1.0",
         "taxonomy_version": "1.0.1",
         "matched_terms": {
           "article_role": [
-            "történt"
+            "történt",
+            "bekövetkezett"
           ],
           "objects": [],
           "actions": [
             "exploded",
-            "robbanás"
+            "robbanás",
+            "burned",
+            "tűz ütött ki",
+            "disrupted",
+            "leállt",
+            "evacuated",
+            "kiürítették",
+            "evakuálták",
+            "sabotaged",
+            "szabotázsakció"
           ],
           "targets": [
+            "transport",
+            "állomás",
             "government",
-            "minisztérium"
+            "parlament"
           ],
           "actors": [],
-          "consequences": [],
+          "consequences": [
+            "fatality",
+            "meghalt",
+            "injury",
+            "sérült"
+          ],
           "extra_context": [
             "feed_country=Hungary",
             "geocode_quality=country_fallback"
@@ -77,13 +96,37 @@
         "negative_terms": [],
         "confidence_components": {
           "base": 0.2,
-          "object_match": 0.2,
           "action_match": 0.2,
           "target_match": 0.08,
           "country_match": 0.1,
+          "consequence_match": 0.08,
           "supporting_evidence": 0.06
         },
         "candidate_rules": [
+          {
+            "rule_id": "GROUND.SABOTAGE",
+            "family": "ground",
+            "subcategory": "sabotage",
+            "subtype": "sabotage",
+            "severity": "high",
+            "priority": 0,
+            "score": 2.45,
+            "matched": true,
+            "missing": [],
+            "matched_context": []
+          },
+          {
+            "rule_id": "MARITIME.PORT.DISRUPTION",
+            "family": "maritime",
+            "subcategory": "port_security",
+            "subtype": "port_disruption",
+            "severity": "medium",
+            "priority": 0,
+            "score": 2.32,
+            "matched": true,
+            "missing": [],
+            "matched_context": []
+          },
           {
             "rule_id": "INDUSTRIAL.EXPLOSION",
             "family": "industrial",
@@ -91,13 +134,40 @@
             "subtype": "industrial_explosion",
             "severity": "high",
             "priority": 0,
-            "score": 2.24,
+            "score": 2.19,
             "matched": true,
             "missing": [],
             "matched_context": [
-              "gyár",
-              "üzem"
+              "gyár"
             ]
+          },
+          {
+            "rule_id": "INDUSTRIAL.FIRE",
+            "family": "industrial",
+            "subcategory": "fire",
+            "subtype": "industrial_fire",
+            "severity": "medium",
+            "priority": 0,
+            "score": 2.19,
+            "matched": true,
+            "missing": [],
+            "matched_context": [
+              "gyár"
+            ]
+          },
+          {
+            "rule_id": "TRANSPORT.RAIL.DISRUPTION",
+            "family": "transport",
+            "subcategory": "rail",
+            "subtype": "rail_disruption",
+            "severity": "medium",
+            "priority": 0,
+            "score": 2.2,
+            "matched": false,
+            "missing": [
+              "context:any"
+            ],
+            "matched_context": []
           },
           {
             "rule_id": "AIR.DRONE.STRIKE",
@@ -142,20 +212,6 @@
             "matched_context": []
           },
           {
-            "rule_id": "GROUND.SABOTAGE",
-            "family": "ground",
-            "subcategory": "sabotage",
-            "subtype": "sabotage",
-            "severity": "high",
-            "priority": 0,
-            "score": 1.1,
-            "matched": false,
-            "missing": [
-              "actions:all:sabotaged"
-            ],
-            "matched_context": []
-          },
-          {
             "rule_id": "MARITIME.SHIP.ATTACK",
             "family": "maritime",
             "subcategory": "ship_incident",
@@ -170,73 +226,28 @@
             "matched_context": []
           },
           {
-            "rule_id": "ENERGY.ASSET.EXPLOSION",
-            "family": "energy",
-            "subcategory": "oil_gas",
-            "subtype": "energy_asset_explosion",
-            "severity": "high",
-            "priority": 0,
-            "score": 1.1,
-            "matched": false,
-            "missing": [
-              "objects:all:energy_asset"
-            ],
-            "matched_context": []
-          },
-          {
-            "rule_id": "BORDER.VIOLENCE",
-            "family": "border_security",
-            "subcategory": "border_violence",
-            "subtype": "border_violence",
-            "severity": "high",
-            "priority": 0,
-            "score": 1.1,
-            "matched": false,
-            "missing": [
-              "context:any"
-            ],
-            "matched_context": []
-          },
-          {
-            "rule_id": "TERRORISM.ATTACK",
-            "family": "terrorism",
-            "subcategory": "attack",
-            "subtype": "terrorist_attack",
-            "severity": "critical",
-            "priority": 0,
-            "score": 1.1,
-            "matched": false,
-            "missing": [
-              "context:any"
-            ],
-            "matched_context": []
-          },
-          {
-            "rule_id": "INDUSTRIAL.FIRE",
-            "family": "industrial",
-            "subcategory": "fire",
-            "subtype": "industrial_fire",
+            "rule_id": "CYBER.OPERATIONAL.DISRUPTION",
+            "family": "cyber",
+            "subcategory": "operational_disruption",
+            "subtype": "cyber_operational_disruption",
             "severity": "medium",
             "priority": 0,
-            "score": 0.9,
+            "score": 1.1,
             "matched": false,
             "missing": [
-              "actions:all:burned"
+              "objects:all:cyber_system"
             ],
-            "matched_context": [
-              "gyár",
-              "üzem"
-            ]
+            "matched_context": []
           }
         ],
         "rejection_reason": null,
         "full_article_enriched": true,
-        "article_text_chars": 2105,
+        "article_text_chars": 6136,
         "article_fetch_source": "network",
-        "article_text_excerpt": "„A magyar kormány haladéktalanul felajánlotta segítségét a szerb félnek a mentési és kárelhárítási munkálatokhoz. A HUNOR Hivatásos Katasztrófavédelmi Mentőszervezet szükség esetén készen áll az indulásra” – írta szombati közleményében a Külügyminisztérium. Szombatra virradóra robbanás történt egy Belgrádhoz közeli robbanóanyaggyárban , többen meghaltak, hétszázan megsérültek, ezreket evakuáltak. Magyarország belgrádi külképviselete kapcsolatban áll a szerb hatóságokkal. „A jelenleg rendelkezésükre álló információk szerint magyar állampolgár nem érintett a robbanásban” – közölte a minisztérium. A Külügyminisztérium folyamatosan figyelemmel kíséri a fejleményeket, és készek a szükséges segítség megadására. Amennyiben magyar állampolgárnak konzuli segítségre vagy tájékoztatásra van szüksége, a Külügyminisztérium éjjel-nappal elérhető Konzuli Tájékoztatási és Ügyeleti Központján keresztül, telefonon, WhatsAppon és Viberen is. A felajánlást Magyar Péter a Facebook-oldalán is megerősítette.",
+        "article_text_excerpt": "„Először csak hatalmas villanást láttam, az első robbanás után negyedórával jött a második, sokkal erősebb, kiugrottunk az ágyunkból, miközben omlottak be a szobába a gerendák” – mondta a BBC-nek egy túlélője annak a szerbiai robbanásnak, amelyben 1700 ember megsérült és legalább 11 meghalt szombaton hajnalban. Szinte egyetlen lakóház sem maradt sértetlen, számos épület lakhatatlanná vált, beszakadtak a tetők, megrongálódtak a falak, betörtek az ablakok – írta az MTI. A detonációkat Szerbia több városában is hallani lehetett, a szerbiai szeizmológiai intézet pedig 2,8-as erősségű földmozgást regisztrált. Szerbiában háromnapos gyászt hirdettek a tragédia nyomán. A bariči Prva Iskra vegyiipari és robbanóanyaggyárban történtekről itt olvashatja összefoglalónkat. A Belgrádtól 25 kilométerre lévő település mind a 6600 lakóját evakuálták. Sok száz ember a szomszédos Obrenovac iskolájában kapott menedéket. Az aggodalmak miatt sokakban felmerült, de a novemberi választások nyomán hamarosan táv",
         "place": "Hungary",
-        "time": "Sat, 12 Dec 2026 11:04:52 +0100",
-        "category": "industrial",
+        "time": "Sat, 12 Dec 2026 22:39:59 +0100",
+        "category": "ground",
         "kind": "local_media",
         "geocode_quality": "country_fallback",
         "force_included": false,
@@ -245,19 +256,288 @@
           "Telex"
         ],
         "urls": [
-          "https://telex.hu/kulfold/2026/12/12/belgrad-robbanoanyaggyar-robbanas-kulugyminiszterium-magyar-segitseg-erintettek"
+          "https://telex.hu/kulfold/2026/12/12/szerbia-robbanas-robbanoanyaggyar"
         ],
         "merged_titles": [
-          "Segítséget ajánlott a magyar kormány Szerbiának a Belgrád közelében történt robbanás után"
+          "Nem ért véget a veszély a szerbiai vegyigyárnál, a kormány szerint újabb robbanások lehetnek"
         ],
-        "incident_family": "industrial",
-        "incident_subcategory": "explosion",
-        "incident_subtype": "industrial_explosion",
+        "incident_family": "ground",
+        "incident_subcategory": "sabotage",
+        "incident_subtype": "sabotage",
         "incident_object": "unknown",
-        "incident_action": "exploded",
+        "incident_action": "sabotaged",
         "incident_actor": "unknown",
-        "incident_target": "government",
-        "classification_confidence": 0.84
+        "incident_target": "transport",
+        "classification_confidence": 0.72
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.5033,
+          47.1625
+        ]
+      },
+      "properties": {
+        "id": "91548e3af0c878776af2",
+        "title": "Lövöldözés volt Berlinben: egy ember meghalt, hajtóvadászatot indított a rendőrség",
+        "summary": "<p>Lövöldözés történt vasárnap hajnalban Berlin nyugati részén, egy férfi életét vesztette, egy másik pedig súlyosan megsebesült. A rendőrök a Charlottenburg kerületben, a számos étteremmel és szórakozóhellyel övezett Kantstrasse járdáján találták meg az áldozat holttestét, miután szemtanúk riasztották őket.</p>",
+        "source": "Portfolio",
+        "url": "https://www.portfolio.hu/gazdasag/20261213/lovoldozes-volt-berlinben-egy-ember-meghalt-hajtovadaszatot-inditott-a-rendorseg-883306",
+        "published": "Sun, 13 Dec 2026 11:05:00 +0100",
+        "country": "Hungary",
+        "city": null,
+        "family": "ground",
+        "subcategory": "armed_incident",
+        "subtype": "shooting",
+        "object": "firearm",
+        "action": "shooting",
+        "actor": "russia",
+        "target": "unknown",
+        "context": [],
+        "consequences": [
+          "fatality",
+          "injury"
+        ],
+        "severity": "critical",
+        "confidence": 0.9,
+        "article_role": "incident",
+        "actual_incident": true,
+        "matched_rule_id": "GROUND.ARMED.SHOOTING",
+        "fingerprint": {
+          "country": "Hungary",
+          "family": "ground",
+          "subcategory": "armed_incident",
+          "subtype": "shooting",
+          "object": "firearm",
+          "action": "shooting",
+          "actor": "russia",
+          "target": "unknown",
+          "place": "Hungary",
+          "event_date": "Sun, 13 De",
+          "hash": "e4facebe6da1ea91bb42e99b"
+        },
+        "classifier_version": "1.1.0",
+        "taxonomy_version": "1.0.1",
+        "matched_terms": {
+          "article_role": [
+            "történt"
+          ],
+          "objects": [
+            "firearm",
+            "inferred:shooting"
+          ],
+          "actions": [
+            "shooting",
+            "lövöldözés"
+          ],
+          "targets": [],
+          "actors": [
+            "russia",
+            "orosz",
+            "unknown",
+            "ismeretlen"
+          ],
+          "consequences": [
+            "fatality",
+            "meghalt",
+            "injury",
+            "megsebesült"
+          ],
+          "extra_context": [
+            "feed_country=Hungary",
+            "geocode_quality=country_fallback"
+          ]
+        },
+        "negative_terms": [],
+        "confidence_components": {
+          "base": 0.2,
+          "object_match": 0.2,
+          "action_match": 0.2,
+          "actor_match": 0.06,
+          "country_match": 0.1,
+          "consequence_match": 0.08,
+          "supporting_evidence": 0.06
+        },
+        "candidate_rules": [
+          {
+            "rule_id": "GROUND.ARMED.SHOOTING",
+            "family": "ground",
+            "subcategory": "armed_incident",
+            "subtype": "shooting",
+            "severity": "high",
+            "priority": 0,
+            "score": 2.26,
+            "matched": true,
+            "missing": [],
+            "matched_context": []
+          },
+          {
+            "rule_id": "GROUND.ARMED.ATTACK",
+            "family": "ground",
+            "subcategory": "armed_incident",
+            "subtype": "armed_attack",
+            "severity": "high",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "actions:all:attacked"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.DETECTION",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_detection",
+            "severity": "low",
+            "priority": 0,
+            "score": 0.0,
+            "matched": false,
+            "missing": [
+              "objects:all:drone",
+              "actions:all:detected"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.INTRUSION",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_intrusion",
+            "severity": "medium",
+            "priority": 0,
+            "score": 0.0,
+            "matched": false,
+            "missing": [
+              "objects:all:drone",
+              "actions:all:entered"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.INTERCEPT",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_interception",
+            "severity": "medium",
+            "priority": 0,
+            "score": 0.0,
+            "matched": false,
+            "missing": [
+              "objects:all:drone",
+              "actions:all:intercepted"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.SHOOTDOWN",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_shootdown",
+            "severity": "high",
+            "priority": 0,
+            "score": 0.0,
+            "matched": false,
+            "missing": [
+              "objects:all:drone",
+              "actions:all:shot_down"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.STRIKE",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_strike",
+            "severity": "high",
+            "priority": 0,
+            "score": 0.0,
+            "matched": false,
+            "missing": [
+              "objects:all:drone",
+              "actions:any:attacked,exploded,impact"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.MISSILE.DETECTION",
+            "family": "air",
+            "subcategory": "missile",
+            "subtype": "missile_detection",
+            "severity": "medium",
+            "priority": 0,
+            "score": 0.0,
+            "matched": false,
+            "missing": [
+              "objects:all:missile",
+              "actions:all:detected"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.MISSILE.INTERCEPT",
+            "family": "air",
+            "subcategory": "missile",
+            "subtype": "missile_interception",
+            "severity": "high",
+            "priority": 0,
+            "score": 0.0,
+            "matched": false,
+            "missing": [
+              "objects:all:missile",
+              "actions:any:intercepted,shot_down"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.MISSILE.IMPACT",
+            "family": "air",
+            "subcategory": "missile",
+            "subtype": "missile_impact",
+            "severity": "high",
+            "priority": 0,
+            "score": 0.0,
+            "matched": false,
+            "missing": [
+              "objects:all:missile",
+              "actions:any:exploded,impact"
+            ],
+            "matched_context": []
+          }
+        ],
+        "rejection_reason": null,
+        "full_article_enriched": true,
+        "article_text_chars": 2954,
+        "article_fetch_source": "network",
+        "article_text_excerpt": "Egy férfi meghalt, egy másik pedig súlyosan megsebesült, amikor vasárnap hajnalban egy ismeretlen elkövető lövéseket adott le Berlin nyugati részén – közölte német rendőrség, amit az MTI írt meg. A tájékoztatás szerint a rendőrök a főváros Charlottenberg kerületének egyik fő közlekedési útvonalán, a Kantstrasse járdáján találták meg a férfi holttestét. A területen számos étterem és szórakozóhely található. A rendőrség keresi a lövöldözőt, az ügyben nyomozás indult: a szóvivő szerint a rendőrök további tanúkat keresnek \"a bűntény helyszínének közelében lévő bárokban és kávézókban is\". \"A világ legnagyobb hatóerejű rakétája.\" A területen számos étterem és szórakozóhely található. A Virág Judit Galéria ügyvezetője szerint most nehéz 100 millió forint felett bármit is eladni. A pedagógusképzés minősége nem áll meg az egyetem falainál. Az eredetileg meghirdetett hálózati kapacitások közel kétharmada kihasználatlan maradhat. Az orosz fél állítása szerint a járművek fegyvereket és egyéb katon",
+        "place": "Hungary",
+        "time": "Sun, 13 Dec 2026 11:05:00 +0100",
+        "category": "ground",
+        "kind": "local_media",
+        "geocode_quality": "country_fallback",
+        "force_included": false,
+        "source_count": 1,
+        "sources": [
+          "Portfolio"
+        ],
+        "urls": [
+          "https://www.portfolio.hu/gazdasag/20261213/lovoldozes-volt-berlinben-egy-ember-meghalt-hajtovadaszatot-inditott-a-rendorseg-883306"
+        ],
+        "merged_titles": [
+          "Lövöldözés volt Berlinben: egy ember meghalt, hajtóvadászatot indított a rendőrség"
+        ],
+        "incident_family": "ground",
+        "incident_subcategory": "armed_incident",
+        "incident_subtype": "shooting",
+        "incident_object": "firearm",
+        "incident_action": "shooting",
+        "incident_actor": "russia",
+        "incident_target": "unknown",
+        "classification_confidence": 0.9
       }
     }
   ]

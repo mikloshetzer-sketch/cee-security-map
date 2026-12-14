@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-13T11:08:09.591829+00:00",
+  "generated_utc": "2026-12-14T03:11:56.953316+00:00",
   "purpose": "Exact validated incident records admitted to cee_country_risk_v2.",
   "model": "cee_country_risk_v2",
   "window_days": 7,
   "totals": {
-    "incident_count": 2,
-    "local_event_count": 2,
+    "incident_count": 1,
+    "local_event_count": 1,
     "crossborder_event_count": 0
   },
   "country_summary": {
@@ -15,19 +15,18 @@
       "source_files": {}
     },
     "Hungary": {
-      "incident_count": 2,
-      "category_counts": {
-        "sabotage": 1,
-        "kinetic_attack": 1
-      },
-      "source_files": {
-        "local_events.geojson": 2
-      }
-    },
-    "Romania": {
       "incident_count": 0,
       "category_counts": {},
       "source_files": {}
+    },
+    "Romania": {
+      "incident_count": 1,
+      "category_counts": {
+        "infrastructure_disruption": 1
+      },
+      "source_files": {
+        "local_events.geojson": 1
+      }
     },
     "Slovakia": {
       "incident_count": 0,
@@ -57,51 +56,30 @@
   },
   "countries": {
     "Czech Republic": [],
-    "Hungary": [
+    "Hungary": [],
+    "Romania": [
       {
-        "id": "91548e3af0c878776af2",
+        "id": "ce285007883372a9ffef",
         "date": "2026-12-13",
-        "time": "2026-12-13T10:05:00+00:00",
-        "category": "kinetic_attack",
-        "severity": "critical",
-        "title": "Lövöldözés volt Berlinben: egy ember meghalt, hajtóvadászatot indított a rendőrség",
-        "source": "Portfolio",
-        "url": "https://www.portfolio.hu/gazdasag/20261213/lovoldozes-volt-berlinben-egy-ember-meghalt-hajtovadaszatot-inditott-a-rendorseg-883306",
+        "time": "2026-12-13T15:28:19+00:00",
+        "category": "infrastructure_disruption",
+        "severity": "medium",
+        "title": "Cartiere întregi din București fără căldură după ce ELCEN a oprit o mare centrală termică / E vorba de o avarie",
+        "source": "G4Media",
+        "url": "https://www.g4media.ro/cartiere-intregi-din-bucuresti-fara-caldura-dupa-ce-elcen-a-oprit-o-mare-centrala-termica.html",
         "source_file": "local_events.geojson",
         "classification_source": "security_classifier_compatible_local",
         "actual_incident": true,
         "risk_eligible": null,
         "article_role": "incident",
-        "incident_family": "ground",
-        "incident_subcategory": "armed_incident",
-        "incident_subtype": "shooting",
-        "classification_confidence": 0.9,
-        "matched_rule_id": "GROUND.ARMED.SHOOTING",
-        "fingerprint_hash": "e4facebe6da1ea91bb42e99b"
-      },
-      {
-        "id": "a841025d3b817e189857",
-        "date": "2026-12-12",
-        "time": "2026-12-12T21:39:59+00:00",
-        "category": "sabotage",
-        "severity": "critical",
-        "title": "Nem ért véget a veszély a szerbiai vegyigyárnál, a kormány szerint újabb robbanások lehetnek",
-        "source": "Telex",
-        "url": "https://telex.hu/kulfold/2026/12/12/szerbia-robbanas-robbanoanyaggyar",
-        "source_file": "local_events.geojson",
-        "classification_source": "security_classifier_compatible_local",
-        "actual_incident": true,
-        "risk_eligible": null,
-        "article_role": "incident",
-        "incident_family": "ground",
-        "incident_subcategory": "sabotage",
-        "incident_subtype": "sabotage",
-        "classification_confidence": 0.72,
-        "matched_rule_id": "GROUND.SABOTAGE",
-        "fingerprint_hash": "0fec75a19459221151cfc49d"
+        "incident_family": "energy",
+        "incident_subcategory": "power_grid",
+        "incident_subtype": "energy_service_outage",
+        "classification_confidence": 0.84,
+        "matched_rule_id": "ENERGY.SERVICE.OUTAGE",
+        "fingerprint_hash": "53302f4620911d0eebe21493"
       }
     ],
-    "Romania": [],
     "Slovakia": [],
     "Poland": [],
     "Lithuania": [],

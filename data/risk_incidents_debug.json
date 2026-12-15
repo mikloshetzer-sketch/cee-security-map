@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-14T03:11:56.953316+00:00",
+  "generated_utc": "2026-12-15T00:11:18.227763+00:00",
   "purpose": "Exact validated incident records admitted to cee_country_risk_v2.",
   "model": "cee_country_risk_v2",
   "window_days": 7,
   "totals": {
-    "incident_count": 1,
-    "local_event_count": 1,
+    "incident_count": 0,
+    "local_event_count": 0,
     "crossborder_event_count": 0
   },
   "country_summary": {
@@ -20,13 +20,9 @@
       "source_files": {}
     },
     "Romania": {
-      "incident_count": 1,
-      "category_counts": {
-        "infrastructure_disruption": 1
-      },
-      "source_files": {
-        "local_events.geojson": 1
-      }
+      "incident_count": 0,
+      "category_counts": {},
+      "source_files": {}
     },
     "Slovakia": {
       "incident_count": 0,
@@ -57,29 +53,7 @@
   "countries": {
     "Czech Republic": [],
     "Hungary": [],
-    "Romania": [
-      {
-        "id": "ce285007883372a9ffef",
-        "date": "2026-12-13",
-        "time": "2026-12-13T15:28:19+00:00",
-        "category": "infrastructure_disruption",
-        "severity": "medium",
-        "title": "Cartiere întregi din București fără căldură după ce ELCEN a oprit o mare centrală termică / E vorba de o avarie",
-        "source": "G4Media",
-        "url": "https://www.g4media.ro/cartiere-intregi-din-bucuresti-fara-caldura-dupa-ce-elcen-a-oprit-o-mare-centrala-termica.html",
-        "source_file": "local_events.geojson",
-        "classification_source": "security_classifier_compatible_local",
-        "actual_incident": true,
-        "risk_eligible": null,
-        "article_role": "incident",
-        "incident_family": "energy",
-        "incident_subcategory": "power_grid",
-        "incident_subtype": "energy_service_outage",
-        "classification_confidence": 0.84,
-        "matched_rule_id": "ENERGY.SERVICE.OUTAGE",
-        "fingerprint_hash": "53302f4620911d0eebe21493"
-      }
-    ],
+    "Romania": [],
     "Slovakia": [],
     "Poland": [],
     "Lithuania": [],

@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-16T08:41:04.811025+00:00",
+  "generated_utc": "2026-12-16T20:53:46.756943+00:00",
   "purpose": "Exact validated incident records admitted to cee_country_risk_v2.",
   "model": "cee_country_risk_v2",
   "window_days": 7,
   "totals": {
-    "incident_count": 0,
-    "local_event_count": 0,
+    "incident_count": 1,
+    "local_event_count": 1,
     "crossborder_event_count": 0
   },
   "country_summary": {
@@ -20,9 +20,13 @@
       "source_files": {}
     },
     "Romania": {
-      "incident_count": 0,
-      "category_counts": {},
-      "source_files": {}
+      "incident_count": 1,
+      "category_counts": {
+        "kinetic_attack": 1
+      },
+      "source_files": {
+        "local_events.geojson": 1
+      }
     },
     "Slovakia": {
       "incident_count": 0,
@@ -53,7 +57,29 @@
   "countries": {
     "Czech Republic": [],
     "Hungary": [],
-    "Romania": [],
+    "Romania": [
+      {
+        "id": "a1dede4e4c6ebdd17b30",
+        "date": "2026-12-16",
+        "time": "2026-12-16T17:21:21+00:00",
+        "category": "kinetic_attack",
+        "severity": "high",
+        "title": "O bucată de rachetă a căzut în curtea unei case din Mehedinți, după intervenția piloților F-16. Ce ipoteză au experții",
+        "source": "Digi24",
+        "url": "https://www.digi24.ro/stiri/o-bucata-de-racheta-a-cazut-in-curtea-unei-case-din-mehedinti-dupa-interventia-pilotilor-f-16-ce-ipoteza-au-expertii-4082805",
+        "source_file": "local_events.geojson",
+        "classification_source": "security_classifier_compatible_local",
+        "actual_incident": true,
+        "risk_eligible": null,
+        "article_role": "incident",
+        "incident_family": "air",
+        "incident_subcategory": "missile",
+        "incident_subtype": "missile_interception",
+        "classification_confidence": 0.76,
+        "matched_rule_id": "AIR.MISSILE.INTERCEPT",
+        "fingerprint_hash": "54f067aa278fa383fc5265be"
+      }
+    ],
     "Slovakia": [],
     "Poland": [],
     "Lithuania": [],

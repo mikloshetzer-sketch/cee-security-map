@@ -1,9 +1,273 @@
 {
   "type": "FeatureCollection",
-  "generated_utc": "2026-12-17T04:16:12.191882+00:00",
+  "generated_utc": "2026-12-17T12:21:25.212327+00:00",
   "classifier_version": "1.1.0",
   "taxonomy_version": "1.0.1",
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.5033,
+          47.1625
+        ]
+      },
+      "properties": {
+        "id": "f71d7d94b0bc2cc6f10e",
+        "title": "The first hacker attack against a Hungarian industrial system with physical consequences",
+        "summary": "A pro-Russian, presumably Serbian activist group hacked into and activated a Hungarian irrigation system in the middle of winter, claiming it did so because of the Hungarian government’s rapprochement with Ukraine.",
+        "source": "Telex",
+        "url": "https://telex.hu/english/2026/12/17/the-first-hacker-attack-against-a-hungarian-industrial-system-with-physical-consequences",
+        "published": "Thu, 17 Dec 2026 11:12:38 +0100",
+        "country": "Hungary",
+        "city": null,
+        "family": "critical_infrastructure",
+        "subcategory": "public_services",
+        "subtype": "critical_infrastructure_disruption",
+        "object": "critical_infrastructure",
+        "action": "closed",
+        "actor": "russia",
+        "target": "unknown",
+        "context": [],
+        "consequences": [
+          "fatality"
+        ],
+        "severity": "critical",
+        "confidence": 0.9,
+        "article_role": "incident",
+        "actual_incident": true,
+        "matched_rule_id": "CRITICAL.INFRASTRUCTURE.DISRUPTION",
+        "fingerprint": {
+          "country": "Hungary",
+          "family": "critical_infrastructure",
+          "subcategory": "public_services",
+          "subtype": "critical_infrastructure_disruption",
+          "object": "critical_infrastructure",
+          "action": "closed",
+          "actor": "russia",
+          "target": "unknown",
+          "place": "Hungary",
+          "event_date": "Thu, 17 De",
+          "hash": "8acaa1931891c17a5cb1d86a"
+        },
+        "classifier_version": "1.1.0",
+        "taxonomy_version": "1.0.1",
+        "matched_terms": {
+          "article_role": [
+            "reported"
+          ],
+          "objects": [
+            "critical_infrastructure",
+            "critical infrastructure",
+            "cyber_system",
+            "network"
+          ],
+          "actions": [
+            "entered",
+            "breached",
+            "compromised",
+            "hacked",
+            "unauthorized access",
+            "jammed",
+            "interfered with",
+            "closed",
+            "shut down"
+          ],
+          "targets": [],
+          "actors": [
+            "russia",
+            "russian",
+            "ukraine"
+          ],
+          "consequences": [
+            "fatality",
+            "dead"
+          ],
+          "extra_context": [
+            "feed_country=Hungary",
+            "geocode_quality=country_fallback"
+          ]
+        },
+        "negative_terms": [],
+        "confidence_components": {
+          "base": 0.2,
+          "object_match": 0.2,
+          "action_match": 0.2,
+          "actor_match": 0.06,
+          "country_match": 0.1,
+          "consequence_match": 0.08,
+          "supporting_evidence": 0.06
+        },
+        "candidate_rules": [
+          {
+            "rule_id": "CRITICAL.INFRASTRUCTURE.DISRUPTION",
+            "family": "critical_infrastructure",
+            "subcategory": "public_services",
+            "subtype": "critical_infrastructure_disruption",
+            "severity": "high",
+            "priority": 0,
+            "score": 2.32,
+            "matched": true,
+            "missing": [],
+            "matched_context": []
+          },
+          {
+            "rule_id": "CYBER.INTRUSION",
+            "family": "cyber",
+            "subcategory": "intrusion",
+            "subtype": "cyber_intrusion",
+            "severity": "high",
+            "priority": 0,
+            "score": 2.26,
+            "matched": true,
+            "missing": [],
+            "matched_context": []
+          },
+          {
+            "rule_id": "CYBER.GPS.INTERFERENCE",
+            "family": "cyber",
+            "subcategory": "gps_interference",
+            "subtype": "gps_jamming_or_spoofing",
+            "severity": "medium",
+            "priority": 0,
+            "score": 1.13,
+            "matched": true,
+            "missing": [],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.INTRUSION",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_intrusion",
+            "severity": "medium",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "objects:all:drone"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.AIRCRAFT.INCIDENT",
+            "family": "air",
+            "subcategory": "aircraft",
+            "subtype": "military_aircraft_incident",
+            "severity": "medium",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "objects:all:military_aircraft"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "MARITIME.PORT.DISRUPTION",
+            "family": "maritime",
+            "subcategory": "port_security",
+            "subtype": "port_disruption",
+            "severity": "medium",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "targets:all:transport"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "CYBER.OPERATIONAL.DISRUPTION",
+            "family": "cyber",
+            "subcategory": "operational_disruption",
+            "subtype": "cyber_operational_disruption",
+            "severity": "medium",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "actions:all:disrupted"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "BORDER.ILLEGAL.CROSSING",
+            "family": "border_security",
+            "subcategory": "illegal_crossing",
+            "subtype": "illegal_border_crossing",
+            "severity": "low",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "context:any"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "TRANSPORT.AVIATION.CLOSURE",
+            "family": "transport",
+            "subcategory": "aviation",
+            "subtype": "airport_closure",
+            "severity": "medium",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "targets:all:transport",
+              "context:any"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.DETECTION",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_detection",
+            "severity": "low",
+            "priority": 0,
+            "score": 0.0,
+            "matched": false,
+            "missing": [
+              "objects:all:drone",
+              "actions:all:detected"
+            ],
+            "matched_context": []
+          }
+        ],
+        "rejection_reason": null,
+        "full_article_enriched": true,
+        "article_text_chars": 4028,
+        "article_fetch_source": "network",
+        "article_text_excerpt": "A pro-Russian hacktivist group called Z-Alliance gained unauthorized access to the controls of a Hungarian irrigation system and interfered with its operation, making this the first attack in Hungary targeting a cyber-physical system (industrial or production system) resulting in concrete physical consequences – cybersecurity expert Tamás Kocsis, author of Kiberblog writes in his blog post. Kocsis regularly discusses threats and attacks against what’s known as OT (operational technology) – that is, cyber-physical systems associated with production tools. In November, for example, following his research, we also reported that nearly two thousand Hungarian solar panel devices are accessible through the internet unprotected. In that case, he had identified numerous vulnerabilities and security risks, but was not aware of any specific incidents. Last year, however, he also reported on a case in which another – presumably Russian – group, SECTOR16, had breached Hungarian industrial control ",
+        "place": "Hungary",
+        "time": "Thu, 17 Dec 2026 11:12:38 +0100",
+        "category": "critical_infrastructure",
+        "kind": "local_media",
+        "geocode_quality": "country_fallback",
+        "force_included": false,
+        "source_count": 1,
+        "sources": [
+          "Telex"
+        ],
+        "urls": [
+          "https://telex.hu/english/2026/12/17/the-first-hacker-attack-against-a-hungarian-industrial-system-with-physical-consequences"
+        ],
+        "merged_titles": [
+          "The first hacker attack against a Hungarian industrial system with physical consequences"
+        ],
+        "incident_family": "critical_infrastructure",
+        "incident_subcategory": "public_services",
+        "incident_subtype": "critical_infrastructure_disruption",
+        "incident_object": "critical_infrastructure",
+        "incident_action": "closed",
+        "incident_actor": "russia",
+        "incident_target": "unknown",
+        "classification_confidence": 0.9
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -14,63 +278,58 @@
         ]
       },
       "properties": {
-        "id": "f80019b43de991672c54",
-        "title": "Ministrul Apărării, despre baloanele care au traversat spațiul aerian al României: „Am găsit o parte din obiectele care au căzut. Vom avea un raport”",
-        "summary": "<p>Primul balon &#8211; presupus balon meteorologic &#8211; a fost doborât de avioanele de luptă ale armatei, însă ministrul Apărării, Radu Oprea, nu are încă răspunsuri deschise privind proveniența și scopul pentru care acest element a intrat în spațiul aerian al României. Într-o intervenție la Antena3 CNN, Radu Oprea a spus că au fost găsite „o [&#8230;]</p>\n<p>&copy; <a href=\"https://www.g4media.ro\">G4Media.ro</a>.</p>",
-        "source": "G4Media",
-        "url": "https://www.g4media.ro/ministrul-apararii-despre-baloanele-care-au-traversat-spatiul-aerian-al-romaniei-am-gasit-o-parte-din-obiectele-care-au-cazut-vom-avea-un-raport.html",
-        "published": "Wed, 16 Dec 2026 21:31:46 +0000",
+        "id": "1494c047e4ec49e9c31e",
+        "title": "Nicușor Dan, despre balonul meteo doborât de un F-16: Lituania are problema asta de ani de zile și nu reușește să le dea pe toate jos",
+        "summary": "În cadrul conferinței de presă de la Bruxelles, președintele Nicușor Dan a fost întrebat despre nivelul de securitate al României, dar și despre balonul meteo doborât de un F-16.  Șeful statului a afirmat că, în zilele noastre, nicio țară nu este 100% apărată împotriva dronelor. În ceea ce privește balonul, acesta consideră că au fost respectate standardele de intervenție și, mai ales, criteriul de a nu pune în pericol populația.",
+        "source": "Digi24",
+        "url": "https://www.digi24.ro/stiri/actualitate/nicusor-dan-despre-balonul-meteo-doborat-de-un-f-16-s-au-respectat-standardele-de-interventie-armata-a-procedat-corect-4084037",
+        "published": "Thu, 17 Dec 2026 12:06:13 +0200",
         "country": "Romania",
         "city": null,
         "family": "air",
-        "subcategory": "drone",
-        "subtype": "drone_strike",
-        "object": "drone",
-        "action": "impact",
-        "actor": "russia",
-        "target": "military",
+        "subcategory": "missile",
+        "subtype": "missile_interception",
+        "object": "missile",
+        "action": "shot_down",
+        "actor": "nato",
+        "target": "unknown",
         "context": [],
         "consequences": [],
         "severity": "high",
-        "confidence": 0.9,
+        "confidence": 0.82,
         "article_role": "incident",
         "actual_incident": true,
-        "matched_rule_id": "AIR.DRONE.STRIKE",
+        "matched_rule_id": "AIR.MISSILE.INTERCEPT",
         "fingerprint": {
           "country": "Romania",
           "family": "air",
-          "subcategory": "drone",
-          "subtype": "drone_strike",
-          "object": "drone",
-          "action": "impact",
-          "actor": "russia",
-          "target": "military",
+          "subcategory": "missile",
+          "subtype": "missile_interception",
+          "object": "missile",
+          "action": "shot_down",
+          "actor": "nato",
+          "target": "unknown",
           "place": "Romania",
-          "event_date": "Wed, 16 De",
-          "hash": "8c41f44a55bdacf3ae13502f"
+          "event_date": "Thu, 17 De",
+          "hash": "ca46ed40bf15923e9e4bd23a"
         },
         "classifier_version": "1.1.0",
         "taxonomy_version": "1.0.1",
         "matched_terms": {
           "article_role": [],
           "objects": [
-            "drone"
+            "drone",
+            "missile",
+            "rachetă"
           ],
           "actions": [
             "entered",
-            "a intrat",
+            "pătruns",
             "shot_down",
-            "doborât",
-            "impact",
-            "căzut"
+            "doborât"
           ],
-          "targets": [
-            "military",
-            "radar"
-          ],
+          "targets": [],
           "actors": [
-            "russia",
-            "rusia",
             "nato"
           ],
           "consequences": [],
@@ -84,20 +343,19 @@
           "base": 0.2,
           "object_match": 0.2,
           "action_match": 0.2,
-          "target_match": 0.08,
           "actor_match": 0.06,
           "country_match": 0.1,
           "supporting_evidence": 0.06
         },
         "candidate_rules": [
           {
-            "rule_id": "AIR.DRONE.STRIKE",
+            "rule_id": "AIR.MISSILE.INTERCEPT",
             "family": "air",
-            "subcategory": "drone",
-            "subtype": "drone_strike",
+            "subcategory": "missile",
+            "subtype": "missile_interception",
             "severity": "high",
             "priority": 0,
-            "score": 2.32,
+            "score": 2.29,
             "matched": true,
             "missing": [],
             "matched_context": []
@@ -124,20 +382,6 @@
             "score": 2.26,
             "matched": true,
             "missing": [],
-            "matched_context": []
-          },
-          {
-            "rule_id": "AIR.AIRCRAFT.INCIDENT",
-            "family": "air",
-            "subcategory": "aircraft",
-            "subtype": "military_aircraft_incident",
-            "severity": "medium",
-            "priority": 0,
-            "score": 1.2,
-            "matched": false,
-            "missing": [
-              "objects:all:military_aircraft"
-            ],
             "matched_context": []
           },
           {
@@ -169,16 +413,30 @@
             "matched_context": []
           },
           {
-            "rule_id": "AIR.MISSILE.INTERCEPT",
+            "rule_id": "AIR.DRONE.STRIKE",
             "family": "air",
-            "subcategory": "missile",
-            "subtype": "missile_interception",
+            "subcategory": "drone",
+            "subtype": "drone_strike",
             "severity": "high",
             "priority": 0,
             "score": 1.1,
             "matched": false,
             "missing": [
-              "objects:all:missile"
+              "actions:any:attacked,exploded,impact"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.MISSILE.DETECTION",
+            "family": "air",
+            "subcategory": "missile",
+            "subtype": "missile_detection",
+            "severity": "medium",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "actions:all:detected"
             ],
             "matched_context": []
           },
@@ -192,7 +450,21 @@
             "score": 1.1,
             "matched": false,
             "missing": [
-              "objects:all:missile"
+              "actions:any:exploded,impact"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.AIRCRAFT.INCIDENT",
+            "family": "air",
+            "subcategory": "aircraft",
+            "subtype": "military_aircraft_incident",
+            "severity": "medium",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "objects:all:military_aircraft"
             ],
             "matched_context": []
           },
@@ -209,53 +481,37 @@
               "context:any"
             ],
             "matched_context": []
-          },
-          {
-            "rule_id": "INTELLIGENCE.ESPIONAGE",
-            "family": "intelligence",
-            "subcategory": "espionage",
-            "subtype": "espionage_case",
-            "severity": "high",
-            "priority": 0,
-            "score": 0.85,
-            "matched": false,
-            "missing": [
-              "actions:all:arrested"
-            ],
-            "matched_context": [
-              "spionaj"
-            ]
           }
         ],
         "rejection_reason": null,
         "full_article_enriched": true,
-        "article_text_chars": 1853,
+        "article_text_chars": 2991,
         "article_fetch_source": "network",
-        "article_text_excerpt": "Funcționăm ca organizație non-profit, iar banii rezultați din contribuțiile cititorilor sunt destinați integral finanțării proiectului G4Media. Primul balon – presupus balon meteorologic – a fost doborât de avioanele de luptă ale armatei, însă ministrul Apărării, Radu Oprea, nu are încă răspunsuri deschise privind proveniența și scopul pentru care acest element a intrat în spațiul aerian al României. Într-o intervenție la Antena3 CNN, Radu Oprea a spus că au fost găsite „o parte dintre obiectele care au căzut” urmând să poată oferi detalii după ce specialiștii se vor pronunța într-un raport. „ Am găsit o parte din obiectele care au căzut. Vom avea raport asupra a tot ce a fot găsit. Când datele vor putea fi făcute publice le voi spune aici”, a comentat Oprea. La insistențele moderatorului, Oprea a repetat că nu poate spune dacă balonul care a traversat România avea vreun scop militar, de spionaj. Acesta a precizat că s-a intervenit și obiectul a fost doborât pentru ca România să transm",
+        "article_text_excerpt": "În cadrul conferinței de presă de la Bruxelles, președintele Nicușor Dan a fost întrebat despre nivelul de securitate al României, dar și despre balonul meteo doborât de un F-16. Șeful statului a afirmat că, în zilele noastre, nicio țară nu este 100% apărată împotriva dronelor. În ceea ce privește balonul, acesta consideră că au fost respectate standardele de intervenție și, mai ales, criteriul de a nu pune în pericol populația. Întrebat despre nivelul de securitate al României și ce echipamente ar mai trebui aduse în zona Mării Negre, președintele a declarat: „Ca să avem o imagine mai clară trebuie să ne raportăm la țările aflate în conflict. Avem un conflict care durează de 5 ani și o tehnologie nouă a dronelor, care este folosită și de unii, și de alții și vedem că, față de atacuri cu drone sau grupuri, roiuri de drone, cum se spune, nu există o apărare 100% în momentul ăsta, inclusiv pentru țări care își duc 30% din bugetul lor pentru apărare. Niciuna din țările noastre nu va fi sa",
         "place": "Romania",
-        "time": "Wed, 16 Dec 2026 21:31:46 +0000",
+        "time": "Thu, 17 Dec 2026 12:06:13 +0200",
         "category": "air",
         "kind": "local_media",
         "geocode_quality": "country_fallback",
         "force_included": false,
         "source_count": 1,
         "sources": [
-          "G4Media"
+          "Digi24"
         ],
         "urls": [
-          "https://www.g4media.ro/ministrul-apararii-despre-baloanele-care-au-traversat-spatiul-aerian-al-romaniei-am-gasit-o-parte-din-obiectele-care-au-cazut-vom-avea-un-raport.html"
+          "https://www.digi24.ro/stiri/actualitate/nicusor-dan-despre-balonul-meteo-doborat-de-un-f-16-s-au-respectat-standardele-de-interventie-armata-a-procedat-corect-4084037"
         ],
         "merged_titles": [
-          "Ministrul Apărării, despre baloanele care au traversat spațiul aerian al României: „Am găsit o parte din obiectele care au căzut. Vom avea un raport”"
+          "Nicușor Dan, despre balonul meteo doborât de un F-16: Lituania are problema asta de ani de zile și nu reușește să le dea pe toate jos"
         ],
         "incident_family": "air",
-        "incident_subcategory": "drone",
-        "incident_subtype": "drone_strike",
-        "incident_object": "drone",
-        "incident_action": "impact",
-        "incident_actor": "russia",
-        "incident_target": "military",
-        "classification_confidence": 0.9
+        "incident_subcategory": "missile",
+        "incident_subtype": "missile_interception",
+        "incident_object": "missile",
+        "incident_action": "shot_down",
+        "incident_actor": "nato",
+        "incident_target": "unknown",
+        "classification_confidence": 0.82
       }
     }
   ]

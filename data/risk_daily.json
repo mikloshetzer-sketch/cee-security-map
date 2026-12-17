@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-17T04:16:18.610052+00:00",
+  "generated_utc": "2026-12-17T12:21:33.705126+00:00",
   "country_scores": {
     "Czech Republic": {
       "normalized": 0.0,
@@ -30,23 +30,26 @@
       }
     },
     "Hungary": {
-      "normalized": 0.0,
-      "overall": "insufficient_data",
+      "normalized": 1.875,
+      "overall": "normal",
       "confidence": "low",
-      "confidence_value": 0.2,
+      "confidence_value": 0.355,
       "dimensions": {
-        "incident_pressure": 0.0,
+        "incident_pressure": 1.667,
         "military_drone": 0.0,
         "cyber": 0.0,
-        "infrastructure": 0.0,
+        "infrastructure": 2.5,
         "crossborder": 0.0,
-        "trend": 0.0
+        "trend": 10.0
       },
-      "drivers": [],
-      "local_event_count": 0,
+      "drivers": [
+        "friss aktivitási trend",
+        "kritikus infrastruktúra-kitettség"
+      ],
+      "local_event_count": 1,
       "infra_proximity_count": 0,
       "high_critical_infra_count": 0,
-      "evidence_status": "no_validated_evidence",
+      "evidence_status": "observed",
       "model": "cee_country_risk_v2",
       "weights": {
         "incident_pressure": 0.3,
@@ -58,13 +61,13 @@
       }
     },
     "Romania": {
-      "normalized": 2.357,
+      "normalized": 2.071,
       "overall": "elevated",
       "confidence": "low",
       "confidence_value": 0.355,
       "dimensions": {
-        "incident_pressure": 2.157,
-        "military_drone": 3.548,
+        "incident_pressure": 1.667,
+        "military_drone": 2.857,
         "cyber": 0.0,
         "infrastructure": 0.0,
         "crossborder": 0.0,
@@ -72,8 +75,7 @@
       },
       "drivers": [
         "friss aktivitási trend",
-        "katonai és drónaktivitás",
-        "biztonsági incidensnyomás"
+        "katonai és drónaktivitás"
       ],
       "local_event_count": 1,
       "infra_proximity_count": 0,
@@ -234,18 +236,17 @@
     {
       "country": "Romania",
       "overall": "elevated",
-      "overall_score": 2.357,
-      "normalized": 2.357,
+      "overall_score": 2.071,
+      "normalized": 2.071,
       "confidence": "low",
       "confidence_value": 0.355,
       "drivers": [
         "friss aktivitási trend",
-        "katonai és drónaktivitás",
-        "biztonsági incidensnyomás"
+        "katonai és drónaktivitás"
       ],
       "dimensions": {
-        "incident_pressure": 2.157,
-        "military_drone": 3.548,
+        "incident_pressure": 1.667,
+        "military_drone": 2.857,
         "cyber": 0.0,
         "infrastructure": 0.0,
         "crossborder": 0.0,
@@ -253,24 +254,27 @@
       }
     },
     {
-      "country": "Czech Republic",
-      "overall": "insufficient_data",
-      "overall_score": 0.0,
-      "normalized": 0.0,
+      "country": "Hungary",
+      "overall": "normal",
+      "overall_score": 1.875,
+      "normalized": 1.875,
       "confidence": "low",
-      "confidence_value": 0.2,
-      "drivers": [],
+      "confidence_value": 0.355,
+      "drivers": [
+        "friss aktivitási trend",
+        "kritikus infrastruktúra-kitettség"
+      ],
       "dimensions": {
-        "incident_pressure": 0.0,
+        "incident_pressure": 1.667,
         "military_drone": 0.0,
         "cyber": 0.0,
-        "infrastructure": 0.0,
+        "infrastructure": 2.5,
         "crossborder": 0.0,
-        "trend": 0.0
+        "trend": 10.0
       }
     },
     {
-      "country": "Hungary",
+      "country": "Czech Republic",
       "overall": "insufficient_data",
       "overall_score": 0.0,
       "normalized": 0.0,
@@ -374,18 +378,18 @@
   ],
   "region": {
     "overall": "normal",
-    "overall_score": 0.295,
+    "overall_score": 0.493,
     "confidence": "low",
-    "confidence_value": 0.219,
+    "confidence_value": 0.239,
     "dimension_scores": {
-      "incident_pressure": 0.27,
-      "military_drone": 0.444,
+      "incident_pressure": 0.417,
+      "military_drone": 0.357,
       "cyber": 0.0,
-      "infrastructure": 0.0,
+      "infrastructure": 0.312,
       "crossborder": 0.0,
-      "trend": 1.25
+      "trend": 2.5
     },
-    "evidence_count": 1,
+    "evidence_count": 2,
     "evidence_status": "observed"
   },
   "model": {

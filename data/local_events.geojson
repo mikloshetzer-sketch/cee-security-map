@@ -1,9 +1,254 @@
 {
   "type": "FeatureCollection",
-  "generated_utc": "2026-12-18T12:04:13.835789+00:00",
+  "generated_utc": "2026-12-18T17:21:07.511079+00:00",
   "classifier_version": "1.1.0",
   "taxonomy_version": "1.0.1",
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.9668,
+          45.9432
+        ]
+      },
+      "properties": {
+        "id": "fa3836ff8566a6285a1c",
+        "title": "Două drone au pătruns în spațiul aerian al României, iar alte două au fost detectate de radare. Avioane F-16, ridicate de la sol",
+        "summary": "Două drone au pătruns, vineri, în spațiul aerian al României, în zona județului Tulcea, iar alte două aparate de zbor au fost detectate ulterior de radarele Armatei Române, în timp ce se îndreptau dinspre Insula Șerpilor către teritoriul național. Avioane de luptă F-16 au fost trimise în misiune, iar populația a fost avertizată prin mesaje RO-ALERT. Este a doua alertă de drone înregistrată în decurs de două ore.",
+        "source": "Digi24",
+        "url": "https://www.digi24.ro/stiri/doua-drone-au-patruns-in-spatiul-aerian-al-romaniei-iar-alte-doua-au-fost-detectate-de-radare-avioane-f-16-ridicate-de-la-sol-4086659",
+        "published": "Fri, 18 Dec 2026 18:14:31 +0200",
+        "country": "Romania",
+        "city": null,
+        "family": "air",
+        "subcategory": "drone",
+        "subtype": "drone_detection",
+        "object": "drone",
+        "action": "detected",
+        "actor": "unknown",
+        "target": "unknown",
+        "context": [],
+        "consequences": [],
+        "severity": "low",
+        "confidence": 0.76,
+        "article_role": "incident",
+        "actual_incident": true,
+        "matched_rule_id": "AIR.DRONE.DETECTION",
+        "fingerprint": {
+          "country": "Romania",
+          "family": "air",
+          "subcategory": "drone",
+          "subtype": "drone_detection",
+          "object": "drone",
+          "action": "detected",
+          "actor": "unknown",
+          "target": "unknown",
+          "place": "Romania",
+          "event_date": "Fri, 18 De",
+          "hash": "3f41efee7ffd8536eb5973b9"
+        },
+        "classifier_version": "1.1.0",
+        "taxonomy_version": "1.0.1",
+        "matched_terms": {
+          "article_role": [],
+          "objects": [
+            "drone"
+          ],
+          "actions": [
+            "detected",
+            "detectat",
+            "entered",
+            "pătruns"
+          ],
+          "targets": [],
+          "actors": [],
+          "consequences": [],
+          "extra_context": [
+            "feed_country=Romania",
+            "geocode_quality=country_fallback"
+          ]
+        },
+        "negative_terms": [],
+        "confidence_components": {
+          "base": 0.2,
+          "object_match": 0.2,
+          "action_match": 0.2,
+          "country_match": 0.1,
+          "supporting_evidence": 0.06
+        },
+        "candidate_rules": [
+          {
+            "rule_id": "AIR.DRONE.DETECTION",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_detection",
+            "severity": "low",
+            "priority": 0,
+            "score": 2.26,
+            "matched": true,
+            "missing": [],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.INTRUSION",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_intrusion",
+            "severity": "medium",
+            "priority": 0,
+            "score": 2.26,
+            "matched": true,
+            "missing": [],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.INTERCEPT",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_interception",
+            "severity": "medium",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "actions:all:intercepted"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.SHOOTDOWN",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_shootdown",
+            "severity": "high",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "actions:all:shot_down"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.STRIKE",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_strike",
+            "severity": "high",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "actions:any:attacked,exploded,impact"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.MISSILE.DETECTION",
+            "family": "air",
+            "subcategory": "missile",
+            "subtype": "missile_detection",
+            "severity": "medium",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "objects:all:missile"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.AIRCRAFT.INCIDENT",
+            "family": "air",
+            "subcategory": "aircraft",
+            "subtype": "military_aircraft_incident",
+            "severity": "medium",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "objects:all:military_aircraft"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "BORDER.ILLEGAL.CROSSING",
+            "family": "border_security",
+            "subcategory": "illegal_crossing",
+            "subtype": "illegal_border_crossing",
+            "severity": "low",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "context:any"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.MISSILE.INTERCEPT",
+            "family": "air",
+            "subcategory": "missile",
+            "subtype": "missile_interception",
+            "severity": "high",
+            "priority": 0,
+            "score": 0.0,
+            "matched": false,
+            "missing": [
+              "objects:all:missile",
+              "actions:any:intercepted,shot_down"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.MISSILE.IMPACT",
+            "family": "air",
+            "subcategory": "missile",
+            "subtype": "missile_impact",
+            "severity": "high",
+            "priority": 0,
+            "score": 0.0,
+            "matched": false,
+            "missing": [
+              "objects:all:missile",
+              "actions:any:exploded,impact"
+            ],
+            "matched_context": []
+          }
+        ],
+        "rejection_reason": null,
+        "full_article_enriched": true,
+        "article_text_chars": 1303,
+        "article_fetch_source": "network",
+        "article_text_excerpt": "Două drone au pătruns, vineri, în spațiul aerian al României, în zona județului Tulcea, iar alte două aparate de zbor au fost detectate ulterior de radarele Armatei Române, în timp ce se îndreptau dinspre Insula Șerpilor către teritoriul național. Avioane de luptă F-16 au fost trimise în misiune, iar populația a fost avertizată prin mesaje RO-ALERT. Este a doua alertă de drone înregistrată în decurs de două ore. Avioanele F-16 survolează zona din apropierea județului Tulcea, după ce radarele Armatei Române au detectat două aparate de zbor care se îndreptau către România dinspre Insula Șerpilor, relatează Digi24. Locuitorii din zona vizată au primit mesaje RO-ALERT, prin care au fost sfătuiți să rămână în locuințe și să stea departe de ferestre. În jurul orei 13:00, alte două drone au pătruns în spațiul aerian național, însă ulterior au dispărut de pe radarele Armatei Române. Printre ipotezele luate în calcul se numără prăbușirea acestora în Marea Neagră sau pe teritoriul Ucrainei. Până",
+        "place": "Romania",
+        "time": "Fri, 18 Dec 2026 18:14:31 +0200",
+        "category": "air",
+        "kind": "local_media",
+        "geocode_quality": "country_fallback",
+        "force_included": false,
+        "source_count": 1,
+        "sources": [
+          "Digi24"
+        ],
+        "urls": [
+          "https://www.digi24.ro/stiri/doua-drone-au-patruns-in-spatiul-aerian-al-romaniei-iar-alte-doua-au-fost-detectate-de-radare-avioane-f-16-ridicate-de-la-sol-4086659"
+        ],
+        "merged_titles": [
+          "Două drone au pătruns în spațiul aerian al României, iar alte două au fost detectate de radare. Avioane F-16, ridicate de la sol"
+        ],
+        "incident_family": "air",
+        "incident_subcategory": "drone",
+        "incident_subtype": "drone_detection",
+        "incident_object": "drone",
+        "incident_action": "detected",
+        "incident_actor": "unknown",
+        "incident_target": "unknown",
+        "classification_confidence": 0.76
+      }
+    },
     {
       "type": "Feature",
       "geometry": {

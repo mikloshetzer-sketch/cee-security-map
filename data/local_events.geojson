@@ -1,9 +1,533 @@
 {
   "type": "FeatureCollection",
-  "generated_utc": "2026-12-18T17:21:07.511079+00:00",
+  "generated_utc": "2026-12-18T21:41:51.826652+00:00",
   "classifier_version": "1.1.0",
   "taxonomy_version": "1.0.1",
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.653,
+          45.156
+        ]
+      },
+      "properties": {
+        "id": "b4b24a1c1071935192f4",
+        "title": "Dróntámadás ért több hajót a Fekete-tenger Romániához tartozó vizein",
+        "summary": "A délután folyamán többször riasztották a légierő vadászgépeit Románia felé közeledő drónok miatt, amelyek két esetben rövid időre beléptek a román légtérbe, majd eltűntek a radarról.",
+        "source": "HVG",
+        "url": "https://hvg.hu/vilag/20261218_drontamadas-hajo-fekete-tenger-romania",
+        "published": "Fri, 18 Dec 2026 20:30:00 Z",
+        "country": "Romania",
+        "city": "Sulina",
+        "family": "air",
+        "subcategory": "drone",
+        "subtype": "drone_strike",
+        "object": "drone",
+        "action": "exploded",
+        "actor": "russia",
+        "target": "transport",
+        "context": [],
+        "consequences": [],
+        "severity": "high",
+        "confidence": 0.98,
+        "article_role": "incident",
+        "actual_incident": true,
+        "matched_rule_id": "AIR.DRONE.STRIKE",
+        "fingerprint": {
+          "country": "Romania",
+          "family": "air",
+          "subcategory": "drone",
+          "subtype": "drone_strike",
+          "object": "drone",
+          "action": "exploded",
+          "actor": "russia",
+          "target": "transport",
+          "place": "Sulina",
+          "event_date": "Fri, 18 De",
+          "hash": "bea95f5fea58e455bafe4aab"
+        },
+        "classifier_version": "1.1.0",
+        "taxonomy_version": "1.0.1",
+        "matched_terms": {
+          "article_role": [],
+          "objects": [
+            "drone",
+            "drón",
+            "ship",
+            "hajó",
+            "tartályhajó",
+            "critical_infrastructure",
+            "kikötő"
+          ],
+          "actions": [
+            "exploded",
+            "felrobbant",
+            "burned",
+            "kigyulladt",
+            "tűz ütött ki"
+          ],
+          "targets": [
+            "transport",
+            "kikötő"
+          ],
+          "actors": [
+            "russia",
+            "orosz",
+            "nato"
+          ],
+          "consequences": [],
+          "extra_context": [
+            "feed_country=Hungary",
+            "geocode_quality=city"
+          ]
+        },
+        "negative_terms": [],
+        "confidence_components": {
+          "base": 0.2,
+          "object_match": 0.2,
+          "action_match": 0.2,
+          "target_match": 0.08,
+          "actor_match": 0.06,
+          "country_match": 0.1,
+          "city_match": 0.08,
+          "supporting_evidence": 0.06
+        },
+        "candidate_rules": [
+          {
+            "rule_id": "AIR.DRONE.STRIKE",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_strike",
+            "severity": "high",
+            "priority": 0,
+            "score": 2.32,
+            "matched": true,
+            "missing": [],
+            "matched_context": []
+          },
+          {
+            "rule_id": "MARITIME.SHIP.ATTACK",
+            "family": "maritime",
+            "subcategory": "ship_incident",
+            "subtype": "ship_attack",
+            "severity": "high",
+            "priority": 0,
+            "score": 2.32,
+            "matched": true,
+            "missing": [],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.DETECTION",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_detection",
+            "severity": "low",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "actions:all:detected"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.INTRUSION",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_intrusion",
+            "severity": "medium",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "actions:all:entered"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.INTERCEPT",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_interception",
+            "severity": "medium",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "actions:all:intercepted"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.SHOOTDOWN",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_shootdown",
+            "severity": "high",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "actions:all:shot_down"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.MISSILE.IMPACT",
+            "family": "air",
+            "subcategory": "missile",
+            "subtype": "missile_impact",
+            "severity": "high",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "objects:all:missile"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "GROUND.EXPLOSIVE.ATTACK",
+            "family": "ground",
+            "subcategory": "explosive_attack",
+            "subtype": "explosive_attack",
+            "severity": "high",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "objects:all:explosive_device"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "GROUND.SABOTAGE",
+            "family": "ground",
+            "subcategory": "sabotage",
+            "subtype": "sabotage",
+            "severity": "high",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "actions:all:sabotaged"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "MARITIME.PORT.DISRUPTION",
+            "family": "maritime",
+            "subcategory": "port_security",
+            "subtype": "port_disruption",
+            "severity": "medium",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "actions:any:closed,damaged,disrupted"
+            ],
+            "matched_context": []
+          }
+        ],
+        "rejection_reason": null,
+        "full_article_enriched": true,
+        "article_text_chars": 2904,
+        "article_fetch_source": "network",
+        "article_text_excerpt": "A délután folyamán többször riasztották a légierő vadászgépeit Románia felé közeledő drónok miatt, amelyek két esetben rövid időre beléptek a román légtérbe, majd eltűntek a radarról. Dróntámadás ért pénteken több kereskedelmi hajót a Fekete-tenger Romániához tartozó parti vizein, a Duna torkolatánál lévő Sulina város közelében – közölte a péntek esti bukaresti kormányzati sajtótájékoztatón a belügyminisztérium katasztrófavédelmi államtitkára. Raed Arafat megerősítette, hogy drónbecsapódás okozott tüzet délután 14 óra előtt az ukrajnai Ismail folyami kikötő felé tartó ORIS SOFI panamai tartályhajón, 13 kilométernyire Sulinától. A hajó kapitánya eltűnt, a legénység többi 13 tagját sikerült megmenteni. A román parti őrség és a Román Tengeri Életmentő Ügynökség (ARSVOM) egy-egy hajója, illetve a belügyminisztérium egy Black Hawk helikoptere is részt vett a mentésben. A bajba jutott tengerészeket partra szállító román SAR Apolo mentőhajó azt jelentette, hogy a közelében egy drón a tengerbe",
+        "place": "Sulina",
+        "time": "Fri, 18 Dec 2026 20:30:00 Z",
+        "category": "air",
+        "kind": "local_media",
+        "geocode_quality": "city",
+        "force_included": false,
+        "source_count": 1,
+        "sources": [
+          "HVG"
+        ],
+        "urls": [
+          "https://hvg.hu/vilag/20261218_drontamadas-hajo-fekete-tenger-romania"
+        ],
+        "merged_titles": [
+          "Dróntámadás ért több hajót a Fekete-tenger Romániához tartozó vizein"
+        ],
+        "incident_family": "air",
+        "incident_subcategory": "drone",
+        "incident_subtype": "drone_strike",
+        "incident_object": "drone",
+        "incident_action": "exploded",
+        "incident_actor": "russia",
+        "incident_target": "transport",
+        "classification_confidence": 0.98
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.833,
+          44.366
+        ]
+      },
+      "properties": {
+        "id": "37472167011af2842f0e",
+        "title": "Újabb drónok hatoltak be Románia légterébe",
+        "summary": "Az incidens miatt F–16-os harci repülőgépeket riasztottak. Pénteken eközben tűz ütött ki egy panamai zászló alatt közlekedő tartályhajó fedélzetén a Fekete-tenger román parti vizein. A kapitány eltűnt, egy tengerész megsérült.",
+        "source": "HVG",
+        "url": "https://hvg.hu/vilag/20261218_romania-dronok-legtersertes",
+        "published": "Fri, 18 Dec 2026 18:39:34 Z",
+        "country": "Romania",
+        "city": "Fetesti",
+        "family": "air",
+        "subcategory": "drone",
+        "subtype": "drone_detection",
+        "object": "drone",
+        "action": "detected",
+        "actor": "russia",
+        "target": "government",
+        "context": [],
+        "consequences": [],
+        "severity": "low",
+        "confidence": 0.98,
+        "article_role": "incident",
+        "actual_incident": true,
+        "matched_rule_id": "AIR.DRONE.DETECTION",
+        "fingerprint": {
+          "country": "Romania",
+          "family": "air",
+          "subcategory": "drone",
+          "subtype": "drone_detection",
+          "object": "drone",
+          "action": "detected",
+          "actor": "russia",
+          "target": "government",
+          "place": "Fetesti",
+          "event_date": "Fri, 18 De",
+          "hash": "d892619968aeea45786e6ff6"
+        },
+        "classifier_version": "1.1.0",
+        "taxonomy_version": "1.0.1",
+        "matched_terms": {
+          "article_role": [
+            "történt"
+          ],
+          "objects": [
+            "drone",
+            "drón",
+            "missile",
+            "rakéta",
+            "lövedék",
+            "ship",
+            "tanker",
+            "hajó",
+            "tartályhajó"
+          ],
+          "actions": [
+            "detected",
+            "észleltek",
+            "entered",
+            "behatolt",
+            "burned",
+            "tűz ütött ki"
+          ],
+          "targets": [
+            "government",
+            "minisztérium"
+          ],
+          "actors": [
+            "russia",
+            "oroszország",
+            "ukraine",
+            "ukrán"
+          ],
+          "consequences": [],
+          "extra_context": [
+            "feed_country=Hungary",
+            "geocode_quality=city"
+          ]
+        },
+        "negative_terms": [],
+        "confidence_components": {
+          "base": 0.2,
+          "object_match": 0.2,
+          "action_match": 0.2,
+          "target_match": 0.08,
+          "actor_match": 0.06,
+          "country_match": 0.1,
+          "city_match": 0.08,
+          "supporting_evidence": 0.06
+        },
+        "candidate_rules": [
+          {
+            "rule_id": "AIR.DRONE.DETECTION",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_detection",
+            "severity": "low",
+            "priority": 0,
+            "score": 2.26,
+            "matched": true,
+            "missing": [],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.INTRUSION",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_intrusion",
+            "severity": "medium",
+            "priority": 0,
+            "score": 2.26,
+            "matched": true,
+            "missing": [],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.MISSILE.DETECTION",
+            "family": "air",
+            "subcategory": "missile",
+            "subtype": "missile_detection",
+            "severity": "medium",
+            "priority": 0,
+            "score": 2.26,
+            "matched": true,
+            "missing": [],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.INTERCEPT",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_interception",
+            "severity": "medium",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "actions:all:intercepted"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.SHOOTDOWN",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_shootdown",
+            "severity": "high",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "actions:all:shot_down"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.STRIKE",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_strike",
+            "severity": "high",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "actions:any:attacked,exploded,impact"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.MISSILE.INTERCEPT",
+            "family": "air",
+            "subcategory": "missile",
+            "subtype": "missile_interception",
+            "severity": "high",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "actions:any:intercepted,shot_down"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.MISSILE.IMPACT",
+            "family": "air",
+            "subcategory": "missile",
+            "subtype": "missile_impact",
+            "severity": "high",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "actions:any:exploded,impact"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.AIRCRAFT.INCIDENT",
+            "family": "air",
+            "subcategory": "aircraft",
+            "subtype": "military_aircraft_incident",
+            "severity": "medium",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "objects:all:military_aircraft"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "GROUND.SABOTAGE",
+            "family": "ground",
+            "subcategory": "sabotage",
+            "subtype": "sabotage",
+            "severity": "high",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "actions:all:sabotaged"
+            ],
+            "matched_context": []
+          }
+        ],
+        "rejection_reason": null,
+        "full_article_enriched": true,
+        "article_text_chars": 4273,
+        "article_fetch_source": "network",
+        "article_text_excerpt": "Az incidens miatt F–16-os harci repülőgépeket riasztottak. Pénteken eközben tűz ütött ki egy panamai zászló alatt közlekedő tartályhajó fedélzetén a Fekete-tenger román parti vizein. A kapitány eltűnt, egy tengerész megsérült. Több, Románia felé közeledő drónt észleltek a radarok péntek délután a fekete-tengeri Kígyó-sziget térségében, kettő közülük behatolt a román légtérbe – közölte a román védelmi minisztérium (MAPN). Az incidens miatti első riadót követően a török légierő Romániában légtérrendészeti szolgálatot teljesítő két F–16-os harci repülőgépét küldték a térségbe a fetesti légitámaszpontról. A két drón helyi idő szerint 13 óra 14-perckor, a román parti vizek felett lépett be az ország légterébe, de nem sokkal később eltűnt a radarokról. A második riasztásra nem sokkal 15 óra után került sor, amikor két újabb légi célpontot észleltek a Kígyó-szigettől mintegy 90 kilométerre. A légtér megfigyelésére a román légierő két F–16-os vadászgépe szállt fel a fetesti légitámaszpontról. ",
+        "place": "Fetesti",
+        "time": "Fri, 18 Dec 2026 18:39:34 Z",
+        "category": "air",
+        "kind": "local_media",
+        "geocode_quality": "city",
+        "force_included": false,
+        "source_count": 1,
+        "sources": [
+          "HVG"
+        ],
+        "urls": [
+          "https://hvg.hu/vilag/20261218_romania-dronok-legtersertes"
+        ],
+        "merged_titles": [
+          "Újabb drónok hatoltak be Románia légterébe"
+        ],
+        "incident_family": "air",
+        "incident_subcategory": "drone",
+        "incident_subtype": "drone_detection",
+        "incident_object": "drone",
+        "incident_action": "detected",
+        "incident_actor": "russia",
+        "incident_target": "government",
+        "classification_confidence": 0.98
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -221,7 +745,7 @@
         "rejection_reason": null,
         "full_article_enriched": true,
         "article_text_chars": 1303,
-        "article_fetch_source": "network",
+        "article_fetch_source": "cache",
         "article_text_excerpt": "Două drone au pătruns, vineri, în spațiul aerian al României, în zona județului Tulcea, iar alte două aparate de zbor au fost detectate ulterior de radarele Armatei Române, în timp ce se îndreptau dinspre Insula Șerpilor către teritoriul național. Avioane de luptă F-16 au fost trimise în misiune, iar populația a fost avertizată prin mesaje RO-ALERT. Este a doua alertă de drone înregistrată în decurs de două ore. Avioanele F-16 survolează zona din apropierea județului Tulcea, după ce radarele Armatei Române au detectat două aparate de zbor care se îndreptau către România dinspre Insula Șerpilor, relatează Digi24. Locuitorii din zona vizată au primit mesaje RO-ALERT, prin care au fost sfătuiți să rămână în locuințe și să stea departe de ferestre. În jurul orei 13:00, alte două drone au pătruns în spațiul aerian național, însă ulterior au dispărut de pe radarele Armatei Române. Printre ipotezele luate în calcul se numără prăbușirea acestora în Marea Neagră sau pe teritoriul Ucrainei. Până",
         "place": "Romania",
         "time": "Fri, 18 Dec 2026 18:14:31 +0200",

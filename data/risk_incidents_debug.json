@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-19T11:32:04.974468+00:00",
+  "generated_utc": "2026-12-19T16:30:36.629380+00:00",
   "purpose": "Exact validated incident records admitted to cee_country_risk_v2.",
   "model": "cee_country_risk_v2",
   "window_days": 7,
@@ -63,6 +63,27 @@
     "Hungary": [],
     "Romania": [
       {
+        "id": "8a39ca11ab1ec02ee2ce",
+        "date": "2026-12-19",
+        "time": "2026-12-19T14:16:51+00:00",
+        "category": "drone",
+        "severity": "high",
+        "title": "BREAKING UPDATE Piloții români de F-16 au mai doborât o dronă / Drona intrase în spațiul aerian al României / E din nou alarmă în nordul județului Tulcea",
+        "source": "G4Media",
+        "url": "https://www.g4media.ro/breaking-pilotii-romani-de-f-16-au-mai-doborat-o-drona.html",
+        "source_file": "local_events.geojson",
+        "classification_source": "security_classifier_compatible_local",
+        "actual_incident": true,
+        "risk_eligible": null,
+        "article_role": "incident",
+        "incident_family": "air",
+        "incident_subcategory": "drone",
+        "incident_subtype": "drone_shootdown",
+        "classification_confidence": 0.9,
+        "matched_rule_id": "AIR.DRONE.SHOOTDOWN",
+        "fingerprint_hash": "0695d60f0a218758dc41653d"
+      },
+      {
         "id": "b4b24a1c1071935192f4",
         "date": "2026-12-18",
         "time": "2026-12-18T20:30:00+00:00",
@@ -82,27 +103,6 @@
         "classification_confidence": 0.98,
         "matched_rule_id": "AIR.DRONE.STRIKE",
         "fingerprint_hash": "bea95f5fea58e455bafe4aab"
-      },
-      {
-        "id": "37472167011af2842f0e",
-        "date": "2026-12-18",
-        "time": "2026-12-18T18:39:34+00:00",
-        "category": "drone",
-        "severity": "low",
-        "title": "Újabb drónok hatoltak be Románia légterébe",
-        "source": "HVG",
-        "url": "https://hvg.hu/vilag/20261218_romania-dronok-legtersertes",
-        "source_file": "local_events.geojson",
-        "classification_source": "security_classifier_compatible_local",
-        "actual_incident": true,
-        "risk_eligible": null,
-        "article_role": "incident",
-        "incident_family": "air",
-        "incident_subcategory": "drone",
-        "incident_subtype": "drone_detection",
-        "classification_confidence": 0.98,
-        "matched_rule_id": "AIR.DRONE.DETECTION",
-        "fingerprint_hash": "d892619968aeea45786e6ff6"
       }
     ],
     "Slovakia": [],

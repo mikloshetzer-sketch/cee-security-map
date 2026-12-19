@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-19T16:30:36.629380+00:00",
+  "generated_utc": "2026-12-19T21:00:24.248809+00:00",
   "purpose": "Exact validated incident records admitted to cee_country_risk_v2.",
   "model": "cee_country_risk_v2",
   "window_days": 7,
   "totals": {
-    "incident_count": 3,
-    "local_event_count": 3,
+    "incident_count": 2,
+    "local_event_count": 2,
     "crossborder_event_count": 0
   },
   "country_summary": {
@@ -20,12 +20,12 @@
       "source_files": {}
     },
     "Romania": {
-      "incident_count": 2,
+      "incident_count": 1,
       "category_counts": {
-        "drone": 2
+        "drone": 1
       },
       "source_files": {
-        "local_events.geojson": 2
+        "local_events.geojson": 1
       }
     },
     "Slovakia": {
@@ -82,27 +82,6 @@
         "classification_confidence": 0.9,
         "matched_rule_id": "AIR.DRONE.SHOOTDOWN",
         "fingerprint_hash": "0695d60f0a218758dc41653d"
-      },
-      {
-        "id": "b4b24a1c1071935192f4",
-        "date": "2026-12-18",
-        "time": "2026-12-18T20:30:00+00:00",
-        "category": "drone",
-        "severity": "high",
-        "title": "Dróntámadás ért több hajót a Fekete-tenger Romániához tartozó vizein",
-        "source": "HVG",
-        "url": "https://hvg.hu/vilag/20261218_drontamadas-hajo-fekete-tenger-romania",
-        "source_file": "local_events.geojson",
-        "classification_source": "security_classifier_compatible_local",
-        "actual_incident": true,
-        "risk_eligible": null,
-        "article_role": "incident",
-        "incident_family": "air",
-        "incident_subcategory": "drone",
-        "incident_subtype": "drone_strike",
-        "classification_confidence": 0.98,
-        "matched_rule_id": "AIR.DRONE.STRIKE",
-        "fingerprint_hash": "bea95f5fea58e455bafe4aab"
       }
     ],
     "Slovakia": [],

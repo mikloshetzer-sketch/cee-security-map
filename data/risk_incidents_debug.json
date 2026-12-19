@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-19T03:28:08.507729+00:00",
+  "generated_utc": "2026-12-19T11:32:04.974468+00:00",
   "purpose": "Exact validated incident records admitted to cee_country_risk_v2.",
   "model": "cee_country_risk_v2",
   "window_days": 7,
   "totals": {
-    "incident_count": 6,
-    "local_event_count": 6,
+    "incident_count": 3,
+    "local_event_count": 3,
     "crossborder_event_count": 0
   },
   "country_summary": {
@@ -20,12 +20,12 @@
       "source_files": {}
     },
     "Romania": {
-      "incident_count": 5,
+      "incident_count": 2,
       "category_counts": {
-        "drone": 5
+        "drone": 2
       },
       "source_files": {
-        "local_events.geojson": 5
+        "local_events.geojson": 2
       }
     },
     "Slovakia": {
@@ -65,7 +65,7 @@
       {
         "id": "b4b24a1c1071935192f4",
         "date": "2026-12-18",
-        "time": "2026-12-18T19:03:27+00:00",
+        "time": "2026-12-18T20:30:00+00:00",
         "category": "drone",
         "severity": "high",
         "title": "Dróntámadás ért több hajót a Fekete-tenger Romániához tartozó vizein",
@@ -103,69 +103,6 @@
         "classification_confidence": 0.98,
         "matched_rule_id": "AIR.DRONE.DETECTION",
         "fingerprint_hash": "d892619968aeea45786e6ff6"
-      },
-      {
-        "id": "ec0170a8946de21764b0",
-        "date": "2026-12-18",
-        "time": "2026-12-18T18:27:14+00:00",
-        "category": "drone",
-        "severity": "high",
-        "title": "VIDEO | Raed Arafat confirmă că toate cele trei nave care au semnalat pericol în Marea Neagră au fost lovite de drone / În timpul intervenției de urgență la prima navă, o dronă a căzut în mare și a explodat",
-        "source": "G4Media",
-        "url": "https://www.g4media.ro/raed-arafat-confirma-ca-nava-oris-sofi-sub-pavilion-panamez-a-fost-lovita-de-o-drona.html",
-        "source_file": "local_events.geojson",
-        "classification_source": "security_classifier_compatible_local",
-        "actual_incident": true,
-        "risk_eligible": null,
-        "article_role": "incident",
-        "incident_family": "air",
-        "incident_subcategory": "drone",
-        "incident_subtype": "drone_strike",
-        "classification_confidence": 0.9,
-        "matched_rule_id": "AIR.DRONE.STRIKE",
-        "fingerprint_hash": "b582a316818c514d7c6c5a09"
-      },
-      {
-        "id": "1da18d41d9ba729813d7",
-        "date": "2026-12-18",
-        "time": "2026-12-18T17:53:33+00:00",
-        "category": "drone",
-        "severity": "medium",
-        "title": "Sabotaje rusești dejucate în România. Ce s-a întâmplat în alte trei state din estul Europei unde Rusia a fost acuzată de acțiuni similare. „Aceste acțiuni nu sunt haotice. E o strategie pe termen lung a Moscovei”",
-        "source": "HotNews",
-        "url": "https://hotnews.ro/sabotaje-rusesti-dejucate-in-romania-ce-s-a-intamplat-in-alte-trei-state-din-estul-europei-unde-rusia-a-fost-acuzata-de-actiuni-similare-aceste-actiuni-nu-sunt-haotice-e-o-strategie-pe-ter-2436446",
-        "source_file": "local_events.geojson",
-        "classification_source": "security_classifier_compatible_local",
-        "actual_incident": true,
-        "risk_eligible": null,
-        "article_role": "incident",
-        "incident_family": "air",
-        "incident_subcategory": "drone",
-        "incident_subtype": "drone_intrusion",
-        "classification_confidence": 0.82,
-        "matched_rule_id": "AIR.DRONE.INTRUSION",
-        "fingerprint_hash": "c95d51cc5454b642feb4402d"
-      },
-      {
-        "id": "fa3836ff8566a6285a1c",
-        "date": "2026-12-18",
-        "time": "2026-12-18T16:14:31+00:00",
-        "category": "drone",
-        "severity": "low",
-        "title": "Două drone au pătruns în spațiul aerian al României, iar alte două au fost detectate de radare. Avioane F-16, ridicate de la sol",
-        "source": "Digi24",
-        "url": "https://www.digi24.ro/stiri/doua-drone-au-patruns-in-spatiul-aerian-al-romaniei-iar-alte-doua-au-fost-detectate-de-radare-avioane-f-16-ridicate-de-la-sol-4086659",
-        "source_file": "local_events.geojson",
-        "classification_source": "security_classifier_compatible_local",
-        "actual_incident": true,
-        "risk_eligible": null,
-        "article_role": "incident",
-        "incident_family": "air",
-        "incident_subcategory": "drone",
-        "incident_subtype": "drone_detection",
-        "classification_confidence": 0.76,
-        "matched_rule_id": "AIR.DRONE.DETECTION",
-        "fingerprint_hash": "3f41efee7ffd8536eb5973b9"
       }
     ],
     "Slovakia": [],

@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-20T11:37:35.149290+00:00",
+  "generated_utc": "2026-12-20T16:49:32.882461+00:00",
   "purpose": "Exact validated incident records admitted to cee_country_risk_v2.",
   "model": "cee_country_risk_v2",
   "window_days": 7,
   "totals": {
-    "incident_count": 2,
-    "local_event_count": 2,
+    "incident_count": 3,
+    "local_event_count": 3,
     "crossborder_event_count": 0
   },
   "country_summary": {
@@ -20,12 +20,12 @@
       "source_files": {}
     },
     "Romania": {
-      "incident_count": 1,
+      "incident_count": 2,
       "category_counts": {
-        "drone": 1
+        "drone": 2
       },
       "source_files": {
-        "local_events.geojson": 1
+        "local_events.geojson": 2
       }
     },
     "Slovakia": {
@@ -63,9 +63,30 @@
     "Hungary": [],
     "Romania": [
       {
+        "id": "7a7c92085a1dce664f1d",
+        "date": "2026-12-20",
+        "time": "2026-12-20T15:06:57+00:00",
+        "category": "drone",
+        "severity": "high",
+        "title": "Prima reacție a șefului Comisiei de Apărare din Senat, Mircia Chelaru, după două zile în care rușii au atacat la Marea Neagră. „Vouă, celor de-o măsură cu mine în Credință și Cauză! Salve, de trezire! Un an al metamorfozei. Să fiți pregătiți!”. Urmează un text de meditație",
+        "source": "G4Media",
+        "url": "https://www.g4media.ro/prima-reactie-a-sefului-comisiei-de-aparare-din-senat-mircia-chelaru-dupa-doua-zile-in-care-rusii-au-atacat-la-marea-neagra-voua-celor-de-o-masura-cu-mine-in-credinta-si-cauza-salve-de.html",
+        "source_file": "local_events.geojson",
+        "classification_source": "security_classifier_compatible_local",
+        "actual_incident": true,
+        "risk_eligible": null,
+        "article_role": "incident",
+        "incident_family": "air",
+        "incident_subcategory": "drone",
+        "incident_subtype": "drone_strike",
+        "classification_confidence": 0.76,
+        "matched_rule_id": "AIR.DRONE.STRIKE",
+        "fingerprint_hash": "59e51d91ce6577974321fc05"
+      },
+      {
         "id": "bbc641030892f4a1c119",
         "date": "2026-12-20",
-        "time": "2026-12-20T11:32:05+00:00",
+        "time": "2026-12-20T11:33:35+00:00",
         "category": "drone",
         "severity": "high",
         "title": "Raport al MApN: Piloții de F-16 au fost trimiși anul acesta în misiune de 117 ori pentru a urmări drone și au doborât șapte dintre ele",

@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-20T03:11:24.614406+00:00",
+  "generated_utc": "2026-12-20T11:37:35.149290+00:00",
   "purpose": "Exact validated incident records admitted to cee_country_risk_v2.",
   "model": "cee_country_risk_v2",
   "window_days": 7,
   "totals": {
-    "incident_count": 3,
-    "local_event_count": 3,
+    "incident_count": 2,
+    "local_event_count": 2,
     "crossborder_event_count": 0
   },
   "country_summary": {
@@ -20,12 +20,12 @@
       "source_files": {}
     },
     "Romania": {
-      "incident_count": 2,
+      "incident_count": 1,
       "category_counts": {
-        "drone": 2
+        "drone": 1
       },
       "source_files": {
-        "local_events.geojson": 2
+        "local_events.geojson": 1
       }
     },
     "Slovakia": {
@@ -63,14 +63,14 @@
     "Hungary": [],
     "Romania": [
       {
-        "id": "8a39ca11ab1ec02ee2ce",
-        "date": "2026-12-19",
-        "time": "2026-12-19T14:16:51+00:00",
+        "id": "bbc641030892f4a1c119",
+        "date": "2026-12-20",
+        "time": "2026-12-20T11:32:05+00:00",
         "category": "drone",
         "severity": "high",
-        "title": "BREAKING UPDATE Piloții români de F-16 au mai doborât o dronă / Drona intrase în spațiul aerian al României / E din nou alarmă în nordul județului Tulcea",
-        "source": "G4Media",
-        "url": "https://www.g4media.ro/breaking-pilotii-romani-de-f-16-au-mai-doborat-o-drona.html",
+        "title": "Raport al MApN: Piloții de F-16 au fost trimiși anul acesta în misiune de 117 ori pentru a urmări drone și au doborât șapte dintre ele",
+        "source": "Digi24",
+        "url": "https://www.digi24.ro/stiri/actualitate/raport-al-mapn-pilotii-de-f-16-au-fost-trimisi-anul-acesta-in-misiune-de-117-ori-pentru-a-urmari-drone-si-au-doborat-sapte-dintre-ele-4088401",
         "source_file": "local_events.geojson",
         "classification_source": "security_classifier_compatible_local",
         "actual_incident": true,
@@ -79,30 +79,9 @@
         "incident_family": "air",
         "incident_subcategory": "drone",
         "incident_subtype": "drone_shootdown",
-        "classification_confidence": 0.98,
+        "classification_confidence": 0.9,
         "matched_rule_id": "AIR.DRONE.SHOOTDOWN",
-        "fingerprint_hash": "8bdf96d45c820fed71d3e14d"
-      },
-      {
-        "id": "8732cf0c19f31fc4691c",
-        "date": "2026-12-19",
-        "time": "2026-12-19T11:40:51+00:00",
-        "category": "drone",
-        "severity": "low",
-        "title": "UPDATE Din nou RoAlert în județul Tulcea / Două drone detectate de MApN în apropierea Insulei Șerpilor / Două avioane F-16 au fost din nou ridicate de la sol / E a doua alarmă de acest fel de astăzi",
-        "source": "G4Media",
-        "url": "https://www.g4media.ro/ro-alert-in-tulcea-dupa-ce-mapn-a-detectat-trei-drone-in-apropierea-insulei-serpilor-doua-avioane-f-16-ridicate-de-la-sol.html",
-        "source_file": "local_events.geojson",
-        "classification_source": "security_classifier_compatible_local",
-        "actual_incident": true,
-        "risk_eligible": null,
-        "article_role": "incident",
-        "incident_family": "air",
-        "incident_subcategory": "drone",
-        "incident_subtype": "drone_detection",
-        "classification_confidence": 0.98,
-        "matched_rule_id": "AIR.DRONE.DETECTION",
-        "fingerprint_hash": "ae9b622d8df4271874475ba7"
+        "fingerprint_hash": "52c6ce8bf7b487137c37f735"
       }
     ],
     "Slovakia": [],

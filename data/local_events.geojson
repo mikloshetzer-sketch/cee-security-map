@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "generated_utc": "2026-12-20T03:11:18.838430+00:00",
+  "generated_utc": "2026-12-20T11:37:28.382716+00:00",
   "classifier_version": "1.1.0",
   "taxonomy_version": "1.0.1",
   "features": [
@@ -9,30 +9,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.833,
-          44.366
+          29.653,
+          45.156
         ]
       },
       "properties": {
-        "id": "8a39ca11ab1ec02ee2ce",
-        "title": "BREAKING UPDATE Piloții români de F-16 au mai doborât o dronă / Drona intrase în spațiul aerian al României / E din nou alarmă în nordul județului Tulcea",
-        "summary": "<p>Piloții români de F-16 au doborât astăzi o dronă intrată în spațiul aerian românesc, anunță MApN. Două noi contacte radar au fost detectate, unul la sud-est de Insula Șerpilor, iar celălalt la nord de localitatea Vâlcove, Ucraina. La ora 16.39 a fost transmis un nou mesaj RO-Alert pentru populația din zona de nord a județului [&#8230;]</p>\n<p>&copy; <a href=\"https://www.g4media.ro\">G4Media.ro</a>.</p>",
-        "source": "G4Media",
-        "url": "https://www.g4media.ro/breaking-pilotii-romani-de-f-16-au-mai-doborat-o-drona.html",
-        "published": "Sat, 19 Dec 2026 14:16:51 +0000",
+        "id": "bbc641030892f4a1c119",
+        "title": "Raport al MApN: Piloții de F-16 au fost trimiși anul acesta în misiune de 117 ori pentru a urmări drone și au doborât șapte dintre ele",
+        "summary": "România se află sub cea mai mare presiune de la începutul războiului: față de 2025, armata țării noastre a avut de cinci ori mai multe alerte și atacuri de gestionat. Au fost misiuni costisitoare, cu un total de milioane de dolari, dar în urma cărora Ministerul Apărării a arătat că poate să răspundă amenințărilor lui Putin. Ultimul exemplu a venit chiar ieri, când o dronă a fost distrusă deasupra Mării Negre.",
+        "source": "Digi24",
+        "url": "https://www.digi24.ro/stiri/actualitate/raport-al-mapn-pilotii-de-f-16-au-fost-trimisi-anul-acesta-in-misiune-de-117-ori-pentru-a-urmari-drone-si-au-doborat-sapte-dintre-ele-4088401",
+        "published": "Sun, 20 Dec 2026 13:32:05 +0200",
         "country": "Romania",
-        "city": "Fetesti",
+        "city": "Sulina",
         "family": "air",
         "subcategory": "drone",
         "subtype": "drone_shootdown",
         "object": "drone",
         "action": "shot_down",
-        "actor": "ukraine",
-        "target": "military",
+        "actor": "russia",
+        "target": "unknown",
         "context": [],
         "consequences": [],
         "severity": "high",
-        "confidence": 0.98,
+        "confidence": 0.9,
         "article_role": "incident",
         "actual_incident": true,
         "matched_rule_id": "AIR.DRONE.SHOOTDOWN",
@@ -43,11 +43,11 @@
           "subtype": "drone_shootdown",
           "object": "drone",
           "action": "shot_down",
-          "actor": "ukraine",
-          "target": "military",
-          "place": "Fetesti",
-          "event_date": "Sat, 19 De",
-          "hash": "8bdf96d45c820fed71d3e14d"
+          "actor": "russia",
+          "target": "unknown",
+          "place": "Sulina",
+          "event_date": "Sun, 20 De",
+          "hash": "52c6ce8bf7b487137c37f735"
         },
         "classifier_version": "1.1.0",
         "taxonomy_version": "1.0.1",
@@ -55,279 +55,18 @@
           "article_role": [],
           "objects": [
             "drone",
-            "dronă",
-            "drona"
+            "dronă"
           ],
           "actions": [
             "shot_down",
             "doborât"
           ],
-          "targets": [
-            "military",
-            "radar"
-          ],
-          "actors": [
-            "ukraine",
-            "ucraina"
-          ],
-          "consequences": [],
-          "extra_context": [
-            "feed_country=Romania",
-            "geocode_quality=city"
-          ]
-        },
-        "negative_terms": [],
-        "confidence_components": {
-          "base": 0.2,
-          "object_match": 0.2,
-          "action_match": 0.2,
-          "target_match": 0.08,
-          "actor_match": 0.06,
-          "country_match": 0.1,
-          "city_match": 0.08,
-          "supporting_evidence": 0.06
-        },
-        "candidate_rules": [
-          {
-            "rule_id": "AIR.DRONE.SHOOTDOWN",
-            "family": "air",
-            "subcategory": "drone",
-            "subtype": "drone_shootdown",
-            "severity": "high",
-            "priority": 0,
-            "score": 2.26,
-            "matched": true,
-            "missing": [],
-            "matched_context": []
-          },
-          {
-            "rule_id": "AIR.DRONE.DETECTION",
-            "family": "air",
-            "subcategory": "drone",
-            "subtype": "drone_detection",
-            "severity": "low",
-            "priority": 0,
-            "score": 1.1,
-            "matched": false,
-            "missing": [
-              "actions:all:detected"
-            ],
-            "matched_context": []
-          },
-          {
-            "rule_id": "AIR.DRONE.INTRUSION",
-            "family": "air",
-            "subcategory": "drone",
-            "subtype": "drone_intrusion",
-            "severity": "medium",
-            "priority": 0,
-            "score": 1.1,
-            "matched": false,
-            "missing": [
-              "actions:all:entered"
-            ],
-            "matched_context": []
-          },
-          {
-            "rule_id": "AIR.DRONE.INTERCEPT",
-            "family": "air",
-            "subcategory": "drone",
-            "subtype": "drone_interception",
-            "severity": "medium",
-            "priority": 0,
-            "score": 1.1,
-            "matched": false,
-            "missing": [
-              "actions:all:intercepted"
-            ],
-            "matched_context": []
-          },
-          {
-            "rule_id": "AIR.DRONE.STRIKE",
-            "family": "air",
-            "subcategory": "drone",
-            "subtype": "drone_strike",
-            "severity": "high",
-            "priority": 0,
-            "score": 1.1,
-            "matched": false,
-            "missing": [
-              "actions:any:attacked,exploded,impact"
-            ],
-            "matched_context": []
-          },
-          {
-            "rule_id": "AIR.MISSILE.INTERCEPT",
-            "family": "air",
-            "subcategory": "missile",
-            "subtype": "missile_interception",
-            "severity": "high",
-            "priority": 0,
-            "score": 1.1,
-            "matched": false,
-            "missing": [
-              "objects:all:missile"
-            ],
-            "matched_context": []
-          },
-          {
-            "rule_id": "AIR.MISSILE.DETECTION",
-            "family": "air",
-            "subcategory": "missile",
-            "subtype": "missile_detection",
-            "severity": "medium",
-            "priority": 0,
-            "score": 0.0,
-            "matched": false,
-            "missing": [
-              "objects:all:missile",
-              "actions:all:detected"
-            ],
-            "matched_context": []
-          },
-          {
-            "rule_id": "AIR.MISSILE.IMPACT",
-            "family": "air",
-            "subcategory": "missile",
-            "subtype": "missile_impact",
-            "severity": "high",
-            "priority": 0,
-            "score": 0.0,
-            "matched": false,
-            "missing": [
-              "objects:all:missile",
-              "actions:any:exploded,impact"
-            ],
-            "matched_context": []
-          },
-          {
-            "rule_id": "AIR.AIRCRAFT.INCIDENT",
-            "family": "air",
-            "subcategory": "aircraft",
-            "subtype": "military_aircraft_incident",
-            "severity": "medium",
-            "priority": 0,
-            "score": 0.0,
-            "matched": false,
-            "missing": [
-              "objects:all:military_aircraft",
-              "actions:any:damaged,entered,impact"
-            ],
-            "matched_context": []
-          },
-          {
-            "rule_id": "GROUND.EXPLOSIVE.ATTACK",
-            "family": "ground",
-            "subcategory": "explosive_attack",
-            "subtype": "explosive_attack",
-            "severity": "high",
-            "priority": 0,
-            "score": 0.0,
-            "matched": false,
-            "missing": [
-              "objects:all:explosive_device",
-              "actions:any:attacked,exploded"
-            ],
-            "matched_context": []
-          }
-        ],
-        "rejection_reason": null,
-        "full_article_enriched": true,
-        "article_text_chars": 2163,
-        "article_fetch_source": "network",
-        "article_text_excerpt": "Funcționăm ca organizație non-profit, iar banii rezultați din contribuțiile cititorilor sunt destinați integral finanțării proiectului G4Media. Piloții români de F-16 au doborât astăzi o dronă intrată în spațiul aerian românesc, anunță MApN. Două noi contacte radar au fost detectate, unul la sud-est de Insula Șerpilor, iar celălalt la nord de localitatea Vâlcove, Ucraina. La ora 16.39 a fost transmis un nou mesaj RO-Alert pentru populația din zona de nord a județului Tulcea. „Astăzi, în jurul orei 16:00, piloții români, aflați la manșele unor aeronave de luptă F-16 ale Forțelor Aeriene Române, au doborât o dronă intrată în spațiul aerian al României. Drona a fost doborâtă deasupra Mării Negre”, a comunicat ministerul. Dronele au apărut pe site-urile de monitorizare ucrainene. Anunțul vine la doar câteva minute după ce se anunțase prezența unor drone la nord-est de Insula Șerpilor. Două aeronave F-16 ale Forțelor Aeriene Române, aflate în serviciul de luptă Poliție Aeriană, au decolat d",
-        "place": "Fetesti",
-        "time": "Sat, 19 Dec 2026 14:16:51 +0000",
-        "category": "air",
-        "kind": "local_media",
-        "geocode_quality": "city",
-        "force_included": false,
-        "source_count": 2,
-        "sources": [
-          "G4Media",
-          "Aktuality"
-        ],
-        "urls": [
-          "https://www.g4media.ro/breaking-pilotii-romani-de-f-16-au-mai-doborat-o-drona.html",
-          "https://www.aktuality.sk/clanok/PfQ4R8s/rumunska-stihacka-f-16-zostrelila-nad-ciernym-morom-dron-podla-medii-islo-o-stroj-typu-sahid/"
-        ],
-        "merged_titles": [
-          "BREAKING UPDATE Piloții români de F-16 au mai doborât o dronă / Drona intrase în spațiul aerian al României / E din nou alarmă în nordul județului Tulcea",
-          "Rumunská stíhačka F-16 zostrelila nad Čiernym morom dron, podľa médií išlo o stroj typu Šáhid"
-        ],
-        "incident_family": "air",
-        "incident_subcategory": "drone",
-        "incident_subtype": "drone_shootdown",
-        "incident_object": "drone",
-        "incident_action": "shot_down",
-        "incident_actor": "ukraine",
-        "incident_target": "military",
-        "classification_confidence": 0.98
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          27.833,
-          44.366
-        ]
-      },
-      "properties": {
-        "id": "8732cf0c19f31fc4691c",
-        "title": "UPDATE Din nou RoAlert în județul Tulcea / Două drone detectate de MApN în apropierea Insulei Șerpilor / Două avioane F-16 au fost din nou ridicate de la sol / E a doua alarmă de acest fel de astăzi",
-        "summary": "<p>Update ora 16:10 MApN anunță că două noi contacte radar au fost detectate la nord-est de Insula Șerpilor. Două aeronave F-16 ale Forțelor Aeriene Române, aflate în serviciul de luptă Poliție Aeriană, au decolat de la Baza 86 Aeriană Fetești. La ora 15.55 a fost transmis un nou mesaj RO-Alert pentru estul județului Tulcea. Știrea [&#8230;]</p>\n<p>&copy; <a href=\"https://www.g4media.ro\">G4Media.ro</a>.</p>",
-        "source": "G4Media",
-        "url": "https://www.g4media.ro/ro-alert-in-tulcea-dupa-ce-mapn-a-detectat-trei-drone-in-apropierea-insulei-serpilor-doua-avioane-f-16-ridicate-de-la-sol.html",
-        "published": "Sat, 19 Dec 2026 11:40:51 +0000",
-        "country": "Romania",
-        "city": "Fetesti",
-        "family": "air",
-        "subcategory": "drone",
-        "subtype": "drone_detection",
-        "object": "drone",
-        "action": "detected",
-        "actor": "russia",
-        "target": "military",
-        "context": [],
-        "consequences": [],
-        "severity": "low",
-        "confidence": 0.98,
-        "article_role": "incident",
-        "actual_incident": true,
-        "matched_rule_id": "AIR.DRONE.DETECTION",
-        "fingerprint": {
-          "country": "Romania",
-          "family": "air",
-          "subcategory": "drone",
-          "subtype": "drone_detection",
-          "object": "drone",
-          "action": "detected",
-          "actor": "russia",
-          "target": "military",
-          "place": "Fetesti",
-          "event_date": "Sat, 19 De",
-          "hash": "ae9b622d8df4271874475ba7"
-        },
-        "classifier_version": "1.1.0",
-        "taxonomy_version": "1.0.1",
-        "matched_terms": {
-          "article_role": [],
-          "objects": [
-            "drone"
-          ],
-          "actions": [
-            "detected",
-            "detectat"
-          ],
-          "targets": [
-            "military",
-            "radar"
-          ],
+          "targets": [],
           "actors": [
             "russia",
-            "rusiei"
+            "rusia",
+            "rusiei",
+            "nato"
           ],
           "consequences": [],
           "extra_context": [
@@ -340,7 +79,6 @@
           "base": 0.2,
           "object_match": 0.2,
           "action_match": 0.2,
-          "target_match": 0.08,
           "actor_match": 0.06,
           "country_match": 0.1,
           "city_match": 0.08,
@@ -348,15 +86,29 @@
         },
         "candidate_rules": [
           {
+            "rule_id": "AIR.DRONE.SHOOTDOWN",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_shootdown",
+            "severity": "high",
+            "priority": 0,
+            "score": 2.26,
+            "matched": true,
+            "missing": [],
+            "matched_context": []
+          },
+          {
             "rule_id": "AIR.DRONE.DETECTION",
             "family": "air",
             "subcategory": "drone",
             "subtype": "drone_detection",
             "severity": "low",
             "priority": 0,
-            "score": 2.26,
-            "matched": true,
-            "missing": [],
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "actions:all:detected"
+            ],
             "matched_context": []
           },
           {
@@ -388,20 +140,6 @@
             "matched_context": []
           },
           {
-            "rule_id": "AIR.DRONE.SHOOTDOWN",
-            "family": "air",
-            "subcategory": "drone",
-            "subtype": "drone_shootdown",
-            "severity": "high",
-            "priority": 0,
-            "score": 1.1,
-            "matched": false,
-            "missing": [
-              "actions:all:shot_down"
-            ],
-            "matched_context": []
-          },
-          {
             "rule_id": "AIR.DRONE.STRIKE",
             "family": "air",
             "subcategory": "drone",
@@ -416,11 +154,11 @@
             "matched_context": []
           },
           {
-            "rule_id": "AIR.MISSILE.DETECTION",
+            "rule_id": "AIR.MISSILE.INTERCEPT",
             "family": "air",
             "subcategory": "missile",
-            "subtype": "missile_detection",
-            "severity": "medium",
+            "subtype": "missile_interception",
+            "severity": "high",
             "priority": 0,
             "score": 1.1,
             "matched": false,
@@ -430,17 +168,33 @@
             "matched_context": []
           },
           {
-            "rule_id": "AIR.MISSILE.INTERCEPT",
+            "rule_id": "INTELLIGENCE.ESPIONAGE",
+            "family": "intelligence",
+            "subcategory": "espionage",
+            "subtype": "espionage_case",
+            "severity": "high",
+            "priority": 0,
+            "score": 0.85,
+            "matched": false,
+            "missing": [
+              "actions:all:arrested"
+            ],
+            "matched_context": [
+              "spionaj"
+            ]
+          },
+          {
+            "rule_id": "AIR.MISSILE.DETECTION",
             "family": "air",
             "subcategory": "missile",
-            "subtype": "missile_interception",
-            "severity": "high",
+            "subtype": "missile_detection",
+            "severity": "medium",
             "priority": 0,
             "score": 0.0,
             "matched": false,
             "missing": [
               "objects:all:missile",
-              "actions:any:intercepted,shot_down"
+              "actions:all:detected"
             ],
             "matched_context": []
           },
@@ -473,52 +227,37 @@
               "actions:any:damaged,entered,impact"
             ],
             "matched_context": []
-          },
-          {
-            "rule_id": "GROUND.EXPLOSIVE.ATTACK",
-            "family": "ground",
-            "subcategory": "explosive_attack",
-            "subtype": "explosive_attack",
-            "severity": "high",
-            "priority": 0,
-            "score": 0.0,
-            "matched": false,
-            "missing": [
-              "objects:all:explosive_device",
-              "actions:any:attacked,exploded"
-            ],
-            "matched_context": []
           }
         ],
         "rejection_reason": null,
         "full_article_enriched": true,
-        "article_text_chars": 2019,
+        "article_text_chars": 3176,
         "article_fetch_source": "network",
-        "article_text_excerpt": "Funcționăm ca organizație non-profit, iar banii rezultați din contribuțiile cititorilor sunt destinați integral finanțării proiectului G4Media. Update ora 16:10 MApN anunță că două noi contacte radar au fost detectate la nord-est de Insula Șerpilor. Două aeronave F-16 ale Forțelor Aeriene Române, aflate în serviciul de luptă Poliție Aeriană, au decolat de la Baza 86 Aeriană Fetești. La ora 15.55 a fost transmis un nou mesaj RO-Alert pentru estul județului Tulcea. MApN anunță că trei drone au fost identificate în apropiera Insulei Șerpilor, iar locuitorii județului Tulcea au primit RO-Alert. UPDATE Alerta aeriană a încetat la ora 13:55. „În cursul zilei de astăzi, 19 decembrie, sistemul de supraveghere radar al Ministerului Apărării Naționale a detectat trei ținte aeriene în apropierea Insulei Șerpilor”, transmite MApN. Două aeronave F-16 ale Forțelor Aeriene Turce, aflate în serviciul de luptă Poliție Aeriană, au decolat de la Baza 86 Aeriană Fetești, mai precizează sursa citată. „Cent",
-        "place": "Fetesti",
-        "time": "Sat, 19 Dec 2026 11:40:51 +0000",
+        "article_text_excerpt": "România se află sub cea mai mare presiune de la începutul războiului: față de 2025, armata țării noastre a avut de cinci ori mai multe alerte și atacuri de gestionat. Au fost misiuni costisitoare, cu un total de milioane de dolari, dar în urma cărora Ministerul Apărării a arătat că poate să răspundă amenințărilor lui Putin. Ultimul exemplu a venit chiar ieri, când o dronă a fost distrusă deasupra Mării Negre. Piloții români de F-16 au fost trimiși în misiuni de 117 ori anul acesta, un număr record. În 2025, militarii au plecat în misiuni de poliție aeriană de doar 25 de ori. Cu o astfel de frecvență a atacurilor în apropierea României, era normal ca numărul dronelor intrate în spațiul aerian al țării noastre să crească: 43 de aparate de zbor au intrat ilegal și au provocat zeci de mesaje RO-Alert în județele din Dobrogea și Moldova. Anul trecut, doar nouă drone au intrat în spațiul aerian al României. 2026 este și anul în care Armata României a început să răspundă Rusiei cu foc. Piloți",
+        "place": "Sulina",
+        "time": "Sun, 20 Dec 2026 13:32:05 +0200",
         "category": "air",
         "kind": "local_media",
         "geocode_quality": "city",
         "force_included": false,
         "source_count": 1,
         "sources": [
-          "G4Media"
+          "Digi24"
         ],
         "urls": [
-          "https://www.g4media.ro/ro-alert-in-tulcea-dupa-ce-mapn-a-detectat-trei-drone-in-apropierea-insulei-serpilor-doua-avioane-f-16-ridicate-de-la-sol.html"
+          "https://www.digi24.ro/stiri/actualitate/raport-al-mapn-pilotii-de-f-16-au-fost-trimisi-anul-acesta-in-misiune-de-117-ori-pentru-a-urmari-drone-si-au-doborat-sapte-dintre-ele-4088401"
         ],
         "merged_titles": [
-          "UPDATE Din nou RoAlert în județul Tulcea / Două drone detectate de MApN în apropierea Insulei Șerpilor / Două avioane F-16 au fost din nou ridicate de la sol / E a doua alarmă de acest fel de astăzi"
+          "Raport al MApN: Piloții de F-16 au fost trimiși anul acesta în misiune de 117 ori pentru a urmări drone și au doborât șapte dintre ele"
         ],
         "incident_family": "air",
         "incident_subcategory": "drone",
-        "incident_subtype": "drone_detection",
+        "incident_subtype": "drone_shootdown",
         "incident_object": "drone",
-        "incident_action": "detected",
+        "incident_action": "shot_down",
         "incident_actor": "russia",
-        "incident_target": "military",
-        "classification_confidence": 0.98
+        "incident_target": "unknown",
+        "classification_confidence": 0.9
       }
     },
     {

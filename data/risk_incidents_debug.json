@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-21T03:27:13.600804+00:00",
+  "generated_utc": "2026-12-21T14:08:03.173992+00:00",
   "purpose": "Exact validated incident records admitted to cee_country_risk_v2.",
   "model": "cee_country_risk_v2",
   "window_days": 7,
@@ -10,9 +10,13 @@
   },
   "country_summary": {
     "Czech Republic": {
-      "incident_count": 0,
-      "category_counts": {},
-      "source_files": {}
+      "incident_count": 1,
+      "category_counts": {
+        "kinetic_attack": 1
+      },
+      "source_files": {
+        "local_events.geojson": 1
+      }
     },
     "Hungary": {
       "incident_count": 0,
@@ -20,13 +24,9 @@
       "source_files": {}
     },
     "Romania": {
-      "incident_count": 1,
-      "category_counts": {
-        "drone": 1
-      },
-      "source_files": {
-        "local_events.geojson": 1
-      }
+      "incident_count": 0,
+      "category_counts": {},
+      "source_files": {}
     },
     "Slovakia": {
       "incident_count": 0,
@@ -59,31 +59,31 @@
     }
   },
   "countries": {
-    "Czech Republic": [],
-    "Hungary": [],
-    "Romania": [
+    "Czech Republic": [
       {
-        "id": "bbc641030892f4a1c119",
-        "date": "2026-12-20",
-        "time": "2026-12-20T11:33:35+00:00",
-        "category": "drone",
+        "id": "1e955e1a2f24adc50c09",
+        "date": "2026-12-21",
+        "time": "2026-12-21T08:30:00+00:00",
+        "category": "kinetic_attack",
         "severity": "high",
-        "title": "Raport al MApN: Piloții de F-16 au fost trimiși anul acesta în misiune de 117 ori pentru a urmări drone și au doborât șapte dintre ele",
-        "source": "Digi24",
-        "url": "https://www.digi24.ro/stiri/actualitate/raport-al-mapn-pilotii-de-f-16-au-fost-trimisi-anul-acesta-in-misiune-de-117-ori-pentru-a-urmari-drone-si-au-doborat-sapte-dintre-ele-4088401",
+        "title": "Střelba na fakultě byla šok. Ne každý to uměl zpracovat, ale společnost to zocelilo",
+        "source": "SeznamZpravy",
+        "url": "https://www.seznamzpravy.cz/clanek/magazin-zivotni-styl-to-jak-jsme-zvladli-situaci-po-strelbe-na-univerzite-posililo-nasi-odolnost-323280",
         "source_file": "local_events.geojson",
         "classification_source": "security_classifier_compatible_local",
         "actual_incident": true,
         "risk_eligible": null,
         "article_role": "incident",
-        "incident_family": "air",
-        "incident_subcategory": "drone",
-        "incident_subtype": "drone_shootdown",
-        "classification_confidence": 0.9,
-        "matched_rule_id": "AIR.DRONE.SHOOTDOWN",
-        "fingerprint_hash": "52c6ce8bf7b487137c37f735"
+        "incident_family": "ground",
+        "incident_subcategory": "armed_incident",
+        "incident_subtype": "shooting",
+        "classification_confidence": 0.76,
+        "matched_rule_id": "GROUND.ARMED.SHOOTING",
+        "fingerprint_hash": "ec61b03b4466e0ffcd8828e8"
       }
     ],
+    "Hungary": [],
+    "Romania": [],
     "Slovakia": [],
     "Poland": [
       {

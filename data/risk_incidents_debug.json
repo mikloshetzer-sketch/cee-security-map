@@ -1,22 +1,18 @@
 {
-  "generated_utc": "2026-12-22T05:10:37.234309+00:00",
+  "generated_utc": "2026-12-22T13:26:44.704180+00:00",
   "purpose": "Exact validated incident records admitted to cee_country_risk_v2.",
   "model": "cee_country_risk_v2",
   "window_days": 7,
   "totals": {
-    "incident_count": 6,
-    "local_event_count": 6,
+    "incident_count": 1,
+    "local_event_count": 1,
     "crossborder_event_count": 0
   },
   "country_summary": {
     "Czech Republic": {
-      "incident_count": 1,
-      "category_counts": {
-        "kinetic_attack": 1
-      },
-      "source_files": {
-        "local_events.geojson": 1
-      }
+      "incident_count": 0,
+      "category_counts": {},
+      "source_files": {}
     },
     "Hungary": {
       "incident_count": 0,
@@ -24,14 +20,9 @@
       "source_files": {}
     },
     "Romania": {
-      "incident_count": 4,
-      "category_counts": {
-        "drone": 3,
-        "infrastructure_disruption": 1
-      },
-      "source_files": {
-        "local_events.geojson": 4
-      }
+      "incident_count": 0,
+      "category_counts": {},
+      "source_files": {}
     },
     "Slovakia": {
       "incident_count": 0,
@@ -64,116 +55,9 @@
     }
   },
   "countries": {
-    "Czech Republic": [
-      {
-        "id": "7c5965528ffe2bf05b59",
-        "date": "2026-12-21",
-        "time": "2026-12-21T16:58:52+00:00",
-        "category": "kinetic_attack",
-        "severity": "high",
-        "title": "FOTO: Tři roky od tragédie na fakultě. Čtrnáct životů, na které Česko nezapomíná",
-        "source": "Novinky",
-        "url": "https://www.novinky.cz/clanek/domaci-foto-tri-roky-od-tragedie-na-fakulte-ctrnact-zivotu-na-ktere-cesko-nezapomina-40615023",
-        "source_file": "local_events.geojson",
-        "classification_source": "security_classifier_compatible_local",
-        "actual_incident": true,
-        "risk_eligible": null,
-        "article_role": "incident",
-        "incident_family": "ground",
-        "incident_subcategory": "armed_incident",
-        "incident_subtype": "shooting",
-        "classification_confidence": 0.84,
-        "matched_rule_id": "GROUND.ARMED.SHOOTING",
-        "fingerprint_hash": "99f6d86831771b518e1ae6e3"
-      }
-    ],
+    "Czech Republic": [],
     "Hungary": [],
-    "Romania": [
-      {
-        "id": "5ac250501888efccdbd4",
-        "date": "2026-12-21",
-        "time": "2026-12-21T19:10:20+00:00",
-        "category": "infrastructure_disruption",
-        "severity": "medium",
-        "title": "Peste 250 de mașini BYD au fost cuprinse de flăcări într-un port din Spania, în timpul unei furtuni puternice",
-        "source": "G4Media",
-        "url": "https://www.g4media.ro/peste-250-de-masini-byd-au-fost-cuprinse-de-flacari-intr-un-port-din-spania-in-timpul-unei-furtuni-puternice.html",
-        "source_file": "local_events.geojson",
-        "classification_source": "security_classifier_compatible_local",
-        "actual_incident": true,
-        "risk_eligible": null,
-        "article_role": "incident",
-        "incident_family": "maritime",
-        "incident_subcategory": "port_security",
-        "incident_subtype": "port_disruption",
-        "classification_confidence": 0.84,
-        "matched_rule_id": "MARITIME.PORT.DISRUPTION",
-        "fingerprint_hash": "67ccd7bd2dffdfc046e0f066"
-      },
-      {
-        "id": "61254860b3c21f2c25c0",
-        "date": "2026-12-21",
-        "time": "2026-12-21T18:44:51+00:00",
-        "category": "drone",
-        "severity": "medium",
-        "title": "Decizia NATO după atacurile asupra navelor comerciale în Marea Neagră: Ce sisteme de luptă a desfășurat în România",
-        "source": "HotNews",
-        "url": "https://hotnews.ro/echipamente-nato-anti-drone-desfasurate-in-romania-dupa-atacurile-asupra-navelor-comerciale-in-marea-neagra-2439186",
-        "source_file": "local_events.geojson",
-        "classification_source": "security_classifier_compatible_local",
-        "actual_incident": true,
-        "risk_eligible": null,
-        "article_role": "incident",
-        "incident_family": "air",
-        "incident_subcategory": "drone",
-        "incident_subtype": "drone_intrusion",
-        "classification_confidence": 0.9,
-        "matched_rule_id": "AIR.DRONE.INTRUSION",
-        "fingerprint_hash": "5ac8d07e5828bf649bce6b5a"
-      },
-      {
-        "id": "1f53ad3e946ccab141da",
-        "date": "2026-12-21",
-        "time": "2026-12-21T18:26:59+00:00",
-        "category": "drone",
-        "severity": "medium",
-        "title": "BREAKING | Reuters: Aliații NATO au trimis echipamente anti-dronă în România, pe fondul intensificării atacurilor din Marea Neagră",
-        "source": "G4Media",
-        "url": "https://www.g4media.ro/breaking-reuters-aliatii-nato-au-trimis-echipamente-anti-drona-in-romania-pe-fondul-intensificarii-atacurilor-din-marea-neagra.html",
-        "source_file": "local_events.geojson",
-        "classification_source": "security_classifier_compatible_local",
-        "actual_incident": true,
-        "risk_eligible": null,
-        "article_role": "incident",
-        "incident_family": "air",
-        "incident_subcategory": "drone",
-        "incident_subtype": "drone_intrusion",
-        "classification_confidence": 0.82,
-        "matched_rule_id": "AIR.DRONE.INTRUSION",
-        "fingerprint_hash": "7e3d326afafda8c08abcc3e9"
-      },
-      {
-        "id": "8b54dfbe5cb7a3be554a",
-        "date": "2026-12-21",
-        "time": "2026-12-21T18:18:32+00:00",
-        "category": "drone",
-        "severity": "high",
-        "title": "CNN scrie despre războiul hibrid al Rusiei în România: Neptun Deep, posibilă vulnerabilitate. Marius Lazurcă: „Nu intrăm în panică”",
-        "source": "Digi24",
-        "url": "https://www.digi24.ro/stiri/actualitate/cnn-scrie-despre-razboiul-hibrid-al-rusiei-in-romania-neptun-deep-posibila-vulnerabilitate-marius-lazurca-nu-intram-in-panica-4090215",
-        "source_file": "local_events.geojson",
-        "classification_source": "security_classifier_compatible_local",
-        "actual_incident": true,
-        "risk_eligible": null,
-        "article_role": "incident",
-        "incident_family": "air",
-        "incident_subcategory": "drone",
-        "incident_subtype": "drone_strike",
-        "classification_confidence": 0.9,
-        "matched_rule_id": "AIR.DRONE.STRIKE",
-        "fingerprint_hash": "e60bee3026d517089f59c775"
-      }
-    ],
+    "Romania": [],
     "Slovakia": [],
     "Poland": [
       {

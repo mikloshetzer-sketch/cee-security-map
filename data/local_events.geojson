@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "generated_utc": "2026-12-21T14:07:54.291239+00:00",
+  "generated_utc": "2026-12-22T00:12:14.830690+00:00",
   "classifier_version": "1.1.0",
   "taxonomy_version": "1.0.1",
   "features": [
@@ -239,7 +239,7 @@
         "rejection_reason": null,
         "full_article_enriched": true,
         "article_text_chars": 5029,
-        "article_fetch_source": "network",
+        "article_fetch_source": "cache",
         "article_text_excerpt": "A csoport vezetője a gyanú szerint egy olasz közvetítőn keresztül, online kapott utasításokat a GRU-tól. Oroszországnak tulajdonított szabotázsakciót hiúsított meg a Lengyel Belbiztonsági Ügynökség (ABW), az ügyben négy lengyel állampolgár ellen vádat emeltek – jelentette be Tomasz Siemoniak lengyel belügyminiszter (képünkön). A politikus szerint a gyanúsítottak egy gdanski raktárat akartak felgyújtani az orosz katonai hírszerzés (GRU) megrendelésére, ahol az ukrán hadseregnek szánt gumiabroncsokat tárolták. A négy, 30 és 42 év közötti embert november 19-én vették őrizetbe, majd – egyebek mellett kémkedés miatt – vádat emeltek ellenük, a bíróság pedig elrendelte letartóztatásukat. Funkcjonariusze @ABW_GOV_PL zapobiegli zleconej przez rosyjskie GRU próbie podpalenia obiektu w Gdańsku, zatrzymując dwóch mężczyzn w specjalnie przygotowanej zasadzce. Ich celem miał być magazyn, w którym przechowywano opony przeznaczone dla ukraińskiej armii.▶️ Łącznie zatrzymano czterech Polaków w wieku od",
         "place": "Gdańsk",
         "time": "Mon, 21 Dec 2026 13:34:58 Z",
@@ -272,19 +272,276 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.473,
-          49.8175
+          29.653,
+          45.156
         ]
       },
       "properties": {
-        "id": "1e955e1a2f24adc50c09",
-        "title": "Střelba na fakultě byla šok. Ne každý to uměl zpracovat, ale společnost to zocelilo",
-        "summary": "Filozofka Alice Koubová tři roky po střelbě připomíná, jak se česká společnost zachovala tváří v tvář mimořádnému šoku. A co si z tragédie můžeme odnést.",
-        "source": "SeznamZpravy",
-        "url": "https://www.seznamzpravy.cz/clanek/magazin-zivotni-styl-to-jak-jsme-zvladli-situaci-po-strelbe-na-univerzite-posililo-nasi-odolnost-323280",
-        "published": "Mon, 21 Dec 2026 09:30:00 +0100",
+        "id": "8b54dfbe5cb7a3be554a",
+        "title": "CNN scrie despre războiul hibrid al Rusiei în România: Neptun Deep, posibilă vulnerabilitate. Marius Lazurcă: „Nu intrăm în panică”",
+        "summary": "România se află în vizorul unei campanii ruseşti de război hibrid în plină expansiune, confruntându-se cu atacuri frecvente cu drone în largul coastei sale de la Marea Neagră şi cu incidente de sabotaj pe teritoriul său. Campania rusă depăşeşte însă cu mult atacurile cu drone, potrivit consilierului pentru securitate naţională al preşedintelui României, Marius Lazurca, citat într-o analiză CNN, preluată de News.ro. Analiştii se aşteaptă ca Rusia să-şi intensifice campania în Marea Neagră în lunile următoare, iar o posibilă vulnerabilitate o reprezintă noul zăcământ de gaze Neptun Deep, scrie sursa citată.",
+        "source": "Digi24",
+        "url": "https://www.digi24.ro/stiri/actualitate/cnn-scrie-despre-razboiul-hibrid-al-rusiei-in-romania-neptun-deep-posibila-vulnerabilitate-marius-lazurca-nu-intram-in-panica-4090215",
+        "published": "Mon, 21 Dec 2026 20:18:32 +0200",
+        "country": "Romania",
+        "city": "Sulina",
+        "family": "air",
+        "subcategory": "drone",
+        "subtype": "drone_strike",
+        "object": "drone",
+        "action": "impact",
+        "actor": "russia",
+        "target": "unknown",
+        "context": [],
+        "consequences": [],
+        "severity": "high",
+        "confidence": 0.9,
+        "article_role": "incident",
+        "actual_incident": true,
+        "matched_rule_id": "AIR.DRONE.STRIKE",
+        "fingerprint": {
+          "country": "Romania",
+          "family": "air",
+          "subcategory": "drone",
+          "subtype": "drone_strike",
+          "object": "drone",
+          "action": "impact",
+          "actor": "russia",
+          "target": "unknown",
+          "place": "Sulina",
+          "event_date": "Mon, 21 De",
+          "hash": "e60bee3026d517089f59c775"
+        },
+        "classifier_version": "1.1.0",
+        "taxonomy_version": "1.0.1",
+        "matched_terms": {
+          "article_role": [],
+          "objects": [
+            "drone",
+            "dronă",
+            "missile",
+            "rachetă",
+            "ship",
+            "navă"
+          ],
+          "actions": [
+            "shot_down",
+            "doborât",
+            "impact",
+            "căzut",
+            "exploded",
+            "a explodat",
+            "burned",
+            "incendiu",
+            "sabotaged",
+            "sabotaj"
+          ],
+          "targets": [],
+          "actors": [
+            "russia",
+            "rusia",
+            "rusiei",
+            "ukraine",
+            "ucraina",
+            "nato"
+          ],
+          "consequences": [],
+          "extra_context": [
+            "feed_country=Romania",
+            "geocode_quality=city"
+          ]
+        },
+        "negative_terms": [],
+        "confidence_components": {
+          "base": 0.2,
+          "object_match": 0.2,
+          "action_match": 0.2,
+          "actor_match": 0.06,
+          "country_match": 0.1,
+          "city_match": 0.08,
+          "supporting_evidence": 0.06
+        },
+        "candidate_rules": [
+          {
+            "rule_id": "AIR.DRONE.STRIKE",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_strike",
+            "severity": "high",
+            "priority": 0,
+            "score": 2.42,
+            "matched": true,
+            "missing": [],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.MISSILE.IMPACT",
+            "family": "air",
+            "subcategory": "missile",
+            "subtype": "missile_impact",
+            "severity": "high",
+            "priority": 0,
+            "score": 2.39,
+            "matched": true,
+            "missing": [],
+            "matched_context": []
+          },
+          {
+            "rule_id": "MARITIME.SHIP.ATTACK",
+            "family": "maritime",
+            "subcategory": "ship_incident",
+            "subtype": "ship_attack",
+            "severity": "high",
+            "priority": 0,
+            "score": 2.32,
+            "matched": true,
+            "missing": [],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.MISSILE.INTERCEPT",
+            "family": "air",
+            "subcategory": "missile",
+            "subtype": "missile_interception",
+            "severity": "high",
+            "priority": 0,
+            "score": 2.29,
+            "matched": true,
+            "missing": [],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.SHOOTDOWN",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_shootdown",
+            "severity": "high",
+            "priority": 0,
+            "score": 2.26,
+            "matched": true,
+            "missing": [],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.DETECTION",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_detection",
+            "severity": "low",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "actions:all:detected"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.INTRUSION",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_intrusion",
+            "severity": "medium",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "actions:all:entered"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.INTERCEPT",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_interception",
+            "severity": "medium",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "actions:all:intercepted"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.MISSILE.DETECTION",
+            "family": "air",
+            "subcategory": "missile",
+            "subtype": "missile_detection",
+            "severity": "medium",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "actions:all:detected"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.AIRCRAFT.INCIDENT",
+            "family": "air",
+            "subcategory": "aircraft",
+            "subtype": "military_aircraft_incident",
+            "severity": "medium",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "objects:all:military_aircraft"
+            ],
+            "matched_context": []
+          }
+        ],
+        "rejection_reason": null,
+        "full_article_enriched": true,
+        "article_text_chars": 8470,
+        "article_fetch_source": "network",
+        "article_text_excerpt": "România se află în vizorul unei campanii ruseşti de război hibrid în plină expansiune, confruntându-se cu atacuri frecvente cu drone în largul coastei sale de la Marea Neagră şi cu incidente de sabotaj pe teritoriul său. Campania rusă depăşeşte însă cu mult atacurile cu drone, potrivit consilierului pentru securitate naţională al preşedintelui României, Marius Lazurca, citat într-o analiză CNN , preluată de News.ro. Analiştii se aşteaptă ca Rusia să-şi intensifice campania în Marea Neagră în lunile următoare, iar o posibilă vulnerabilitate o reprezintă noul zăcământ de gaze Neptun Deep, scrie sursa citată. În ultimele zile, trei nave comerciale au fost lovite de drone în apropierea sau în perimetrul apelor teritoriale româneşti. Căpitanul uneia dintre nave este dat dispărut. Atacurile cu drone maritime şi aeriene au ucis aproximativ 30 de marinari în Marea Neagră în ultimele luni. „Ne confruntăm cu întreg spectrul războiului hibrid al Rusiei, inclusiv sabotaj şi atacuri cibernetice, ce",
+        "place": "Sulina",
+        "time": "Mon, 21 Dec 2026 20:18:32 +0200",
+        "category": "air",
+        "kind": "local_media",
+        "geocode_quality": "city",
+        "force_included": false,
+        "source_count": 1,
+        "sources": [
+          "Digi24"
+        ],
+        "urls": [
+          "https://www.digi24.ro/stiri/actualitate/cnn-scrie-despre-razboiul-hibrid-al-rusiei-in-romania-neptun-deep-posibila-vulnerabilitate-marius-lazurca-nu-intram-in-panica-4090215"
+        ],
+        "merged_titles": [
+          "CNN scrie despre războiul hibrid al Rusiei în România: Neptun Deep, posibilă vulnerabilitate. Marius Lazurcă: „Nu intrăm în panică”"
+        ],
+        "incident_family": "air",
+        "incident_subcategory": "drone",
+        "incident_subtype": "drone_strike",
+        "incident_object": "drone",
+        "incident_action": "impact",
+        "incident_actor": "russia",
+        "incident_target": "unknown",
+        "classification_confidence": 0.9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.438,
+          50.075
+        ]
+      },
+      "properties": {
+        "id": "7c5965528ffe2bf05b59",
+        "title": "FOTO: Tři roky od tragédie na fakultě. Čtrnáct životů, na které Česko nezapomíná",
+        "summary": "Tři roky uplynuly od tragédie, která otřásla celým Českem. Ve čtvrtek 21. prosince 2023 zastřelil útočník v budově Filozofické fakulty Univerzity Karlovy v centru Prahy čtrnáct lidí a dalších pětadvacet zranil. Nejtragičtější masová střelba v novodobé české historii zanechala hluboké rány v životech pozůstalých, přeživších i celé akademické obce. Přesně tři roky poté se Praha k tragickým událostem vrací. Památku obětí připomíná tichá pieta u pomníku na náměstí Jana Palacha, kde lidé pokládají květiny a zapalují svíčky. Čas od tragédie pokročil, vzpomínky na čtrnáct zmařených životů však zůstávají.",
+        "source": "Novinky",
+        "url": "https://www.novinky.cz/clanek/domaci-foto-tri-roky-od-tragedie-na-fakulte-ctrnact-zivotu-na-ktere-cesko-nezapomina-40615023",
+        "published": "Mon, 21 Dec 2026 17:58:52 +0100",
         "country": "Czechia",
-        "city": null,
+        "city": "Prague",
         "family": "ground",
         "subcategory": "armed_incident",
         "subtype": "shooting",
@@ -295,7 +552,7 @@
         "context": [],
         "consequences": [],
         "severity": "high",
-        "confidence": 0.76,
+        "confidence": 0.84,
         "article_role": "incident",
         "actual_incident": true,
         "matched_rule_id": "GROUND.ARMED.SHOOTING",
@@ -308,9 +565,9 @@
           "action": "shooting",
           "actor": "unknown",
           "target": "unknown",
-          "place": "Czechia",
+          "place": "Prague",
           "event_date": "Mon, 21 De",
-          "hash": "ec61b03b4466e0ffcd8828e8"
+          "hash": "99f6d86831771b518e1ae6e3"
         },
         "classifier_version": "1.1.0",
         "taxonomy_version": "1.0.1",
@@ -329,7 +586,7 @@
           "consequences": [],
           "extra_context": [
             "feed_country=Czechia",
-            "geocode_quality=country_fallback"
+            "geocode_quality=city"
           ]
         },
         "negative_terms": [],
@@ -338,6 +595,7 @@
           "object_match": 0.2,
           "action_match": 0.2,
           "country_match": 0.1,
+          "city_match": 0.08,
           "supporting_evidence": 0.06
         },
         "candidate_rules": [
@@ -493,21 +751,21 @@
         "article_text_chars": 0,
         "article_fetch_source": "fetch_limit",
         "article_text_excerpt": "",
-        "place": "Czechia",
-        "time": "Mon, 21 Dec 2026 09:30:00 +0100",
+        "place": "Prague",
+        "time": "Mon, 21 Dec 2026 17:58:52 +0100",
         "category": "ground",
         "kind": "local_media",
-        "geocode_quality": "country_fallback",
+        "geocode_quality": "city",
         "force_included": false,
         "source_count": 1,
         "sources": [
-          "SeznamZpravy"
+          "Novinky"
         ],
         "urls": [
-          "https://www.seznamzpravy.cz/clanek/magazin-zivotni-styl-to-jak-jsme-zvladli-situaci-po-strelbe-na-univerzite-posililo-nasi-odolnost-323280"
+          "https://www.novinky.cz/clanek/domaci-foto-tri-roky-od-tragedie-na-fakulte-ctrnact-zivotu-na-ktere-cesko-nezapomina-40615023"
         ],
         "merged_titles": [
-          "Střelba na fakultě byla šok. Ne každý to uměl zpracovat, ale společnost to zocelilo"
+          "FOTO: Tři roky od tragédie na fakultě. Čtrnáct životů, na které Česko nezapomíná"
         ],
         "incident_family": "ground",
         "incident_subcategory": "armed_incident",
@@ -516,7 +774,7 @@
         "incident_action": "shooting",
         "incident_actor": "unknown",
         "incident_target": "unknown",
-        "classification_confidence": 0.76
+        "classification_confidence": 0.84
       }
     },
     {

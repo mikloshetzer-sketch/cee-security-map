@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-21T14:08:03.173992+00:00",
+  "generated_utc": "2026-12-22T00:12:21.680313+00:00",
   "purpose": "Exact validated incident records admitted to cee_country_risk_v2.",
   "model": "cee_country_risk_v2",
   "window_days": 7,
   "totals": {
-    "incident_count": 2,
-    "local_event_count": 2,
+    "incident_count": 3,
+    "local_event_count": 3,
     "crossborder_event_count": 0
   },
   "country_summary": {
@@ -24,9 +24,13 @@
       "source_files": {}
     },
     "Romania": {
-      "incident_count": 0,
-      "category_counts": {},
-      "source_files": {}
+      "incident_count": 1,
+      "category_counts": {
+        "drone": 1
+      },
+      "source_files": {
+        "local_events.geojson": 1
+      }
     },
     "Slovakia": {
       "incident_count": 0,
@@ -61,14 +65,14 @@
   "countries": {
     "Czech Republic": [
       {
-        "id": "1e955e1a2f24adc50c09",
+        "id": "7c5965528ffe2bf05b59",
         "date": "2026-12-21",
-        "time": "2026-12-21T08:30:00+00:00",
+        "time": "2026-12-21T16:58:52+00:00",
         "category": "kinetic_attack",
         "severity": "high",
-        "title": "Střelba na fakultě byla šok. Ne každý to uměl zpracovat, ale společnost to zocelilo",
-        "source": "SeznamZpravy",
-        "url": "https://www.seznamzpravy.cz/clanek/magazin-zivotni-styl-to-jak-jsme-zvladli-situaci-po-strelbe-na-univerzite-posililo-nasi-odolnost-323280",
+        "title": "FOTO: Tři roky od tragédie na fakultě. Čtrnáct životů, na které Česko nezapomíná",
+        "source": "Novinky",
+        "url": "https://www.novinky.cz/clanek/domaci-foto-tri-roky-od-tragedie-na-fakulte-ctrnact-zivotu-na-ktere-cesko-nezapomina-40615023",
         "source_file": "local_events.geojson",
         "classification_source": "security_classifier_compatible_local",
         "actual_incident": true,
@@ -77,13 +81,35 @@
         "incident_family": "ground",
         "incident_subcategory": "armed_incident",
         "incident_subtype": "shooting",
-        "classification_confidence": 0.76,
+        "classification_confidence": 0.84,
         "matched_rule_id": "GROUND.ARMED.SHOOTING",
-        "fingerprint_hash": "ec61b03b4466e0ffcd8828e8"
+        "fingerprint_hash": "99f6d86831771b518e1ae6e3"
       }
     ],
     "Hungary": [],
-    "Romania": [],
+    "Romania": [
+      {
+        "id": "8b54dfbe5cb7a3be554a",
+        "date": "2026-12-21",
+        "time": "2026-12-21T18:18:32+00:00",
+        "category": "drone",
+        "severity": "high",
+        "title": "CNN scrie despre războiul hibrid al Rusiei în România: Neptun Deep, posibilă vulnerabilitate. Marius Lazurcă: „Nu intrăm în panică”",
+        "source": "Digi24",
+        "url": "https://www.digi24.ro/stiri/actualitate/cnn-scrie-despre-razboiul-hibrid-al-rusiei-in-romania-neptun-deep-posibila-vulnerabilitate-marius-lazurca-nu-intram-in-panica-4090215",
+        "source_file": "local_events.geojson",
+        "classification_source": "security_classifier_compatible_local",
+        "actual_incident": true,
+        "risk_eligible": null,
+        "article_role": "incident",
+        "incident_family": "air",
+        "incident_subcategory": "drone",
+        "incident_subtype": "drone_strike",
+        "classification_confidence": 0.9,
+        "matched_rule_id": "AIR.DRONE.STRIKE",
+        "fingerprint_hash": "e60bee3026d517089f59c775"
+      }
+    ],
     "Slovakia": [],
     "Poland": [
       {

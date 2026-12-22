@@ -1,9 +1,258 @@
 {
   "type": "FeatureCollection",
-  "generated_utc": "2026-12-22T13:26:37.614591+00:00",
+  "generated_utc": "2026-12-22T22:53:20.614211+00:00",
   "classifier_version": "1.1.0",
   "taxonomy_version": "1.0.1",
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.9668,
+          45.9432
+        ]
+      },
+      "properties": {
+        "id": "dff6a07be1852e8e2d76",
+        "title": "Eforturile lui JD Vance de a ieși din umbra lui Donald Trump se lovesc de scepticismul tinerilor de dreapta",
+        "summary": "Vicepreședintele american JD Vance și-a petrecut săptămânile de după alegerile intermediare din noiembrie ținând o serie de discursuri menite să-și contureze propria identitate politică în perspectiva unei posibile candidaturi în 2028. Însă acest efort s-a lovit, în weekendul 19-20 decembrie, de rezistența mișcării conservatoare pe care speră să o conducă, scrie Reuters.",
+        "source": "Digi24",
+        "url": "https://www.digi24.ro/stiri/externe/sua/eforturile-lui-jd-vance-de-a-iesi-din-umbra-lui-donald-trump-se-lovesc-de-scepticismul-tinerilor-de-dreapta-reuters-4090005",
+        "published": "Tue, 22 Dec 2026 19:07:49 +0200",
+        "country": "Romania",
+        "city": null,
+        "family": "ground",
+        "subcategory": "explosive_attack",
+        "subtype": "explosive_attack",
+        "object": "explosive_device",
+        "action": "attacked",
+        "actor": "unknown",
+        "target": "unknown",
+        "context": [
+          "protest"
+        ],
+        "consequences": [],
+        "severity": "high",
+        "confidence": 0.76,
+        "article_role": "incident",
+        "actual_incident": true,
+        "matched_rule_id": "GROUND.EXPLOSIVE.ATTACK",
+        "fingerprint": {
+          "country": "Romania",
+          "family": "ground",
+          "subcategory": "explosive_attack",
+          "subtype": "explosive_attack",
+          "object": "explosive_device",
+          "action": "attacked",
+          "actor": "unknown",
+          "target": "unknown",
+          "place": "Romania",
+          "event_date": "Tue, 22 De",
+          "hash": "1245ca8dc03c3f2247eb1208"
+        },
+        "classifier_version": "1.1.0",
+        "taxonomy_version": "1.0.1",
+        "matched_terms": {
+          "article_role": [],
+          "objects": [
+            "explosive_device",
+            "mine"
+          ],
+          "actions": [
+            "impact",
+            "a lovit",
+            "attacked",
+            "atacat"
+          ],
+          "targets": [],
+          "actors": [],
+          "consequences": [],
+          "extra_context": [
+            "feed_country=Romania",
+            "geocode_quality=country_fallback"
+          ]
+        },
+        "negative_terms": [],
+        "confidence_components": {
+          "base": 0.2,
+          "object_match": 0.2,
+          "action_match": 0.2,
+          "country_match": 0.1,
+          "supporting_evidence": 0.06
+        },
+        "candidate_rules": [
+          {
+            "rule_id": "GROUND.EXPLOSIVE.ATTACK",
+            "family": "ground",
+            "subcategory": "explosive_attack",
+            "subtype": "explosive_attack",
+            "severity": "high",
+            "priority": 0,
+            "score": 2.29,
+            "matched": true,
+            "missing": [],
+            "matched_context": []
+          },
+          {
+            "rule_id": "PUBLIC.ORDER.VIOLENCE",
+            "family": "public_order",
+            "subcategory": "violent_protest",
+            "subtype": "violent_public_disorder",
+            "severity": "medium",
+            "priority": 0,
+            "score": 2.19,
+            "matched": true,
+            "missing": [],
+            "matched_context": [
+              "protest"
+            ]
+          },
+          {
+            "rule_id": "AIR.DRONE.STRIKE",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_strike",
+            "severity": "high",
+            "priority": 0,
+            "score": 1.2,
+            "matched": false,
+            "missing": [
+              "objects:all:drone"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.MISSILE.IMPACT",
+            "family": "air",
+            "subcategory": "missile",
+            "subtype": "missile_impact",
+            "severity": "high",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "objects:all:missile"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.AIRCRAFT.INCIDENT",
+            "family": "air",
+            "subcategory": "aircraft",
+            "subtype": "military_aircraft_incident",
+            "severity": "medium",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "objects:all:military_aircraft"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "MARITIME.SHIP.ATTACK",
+            "family": "maritime",
+            "subcategory": "ship_incident",
+            "subtype": "ship_attack",
+            "severity": "high",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "objects:all:ship"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "BORDER.VIOLENCE",
+            "family": "border_security",
+            "subcategory": "border_violence",
+            "subtype": "border_violence",
+            "severity": "high",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "context:any"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "TERRORISM.ATTACK",
+            "family": "terrorism",
+            "subcategory": "attack",
+            "subtype": "terrorist_attack",
+            "severity": "critical",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "context:any"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "GROUND.ARMED.ATTACK",
+            "family": "ground",
+            "subcategory": "armed_incident",
+            "subtype": "armed_attack",
+            "severity": "high",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "objects:all:firearm"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.DETECTION",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_detection",
+            "severity": "low",
+            "priority": 0,
+            "score": 0.0,
+            "matched": false,
+            "missing": [
+              "objects:all:drone",
+              "actions:all:detected"
+            ],
+            "matched_context": []
+          }
+        ],
+        "rejection_reason": null,
+        "full_article_enriched": true,
+        "article_text_chars": 7328,
+        "article_fetch_source": "network",
+        "article_text_excerpt": "Vicepreședintele american JD Vance și-a petrecut săptămânile de după alegerile intermediare din noiembrie ținând o serie de discursuri menite să-și contureze propria identitate politică în perspectiva unei posibile candidaturi în 2028. Însă acest efort s-a lovit, în weekendul 19-20 decembrie, de rezistența mișcării conservatoare pe care speră să o conducă, scrie Reuters . Vance s-a confruntat cu huiduieli și întreruperi în timpul discursului său adresat tinerilor conservatori la evenimentul anual AmericaFest al organizației Turning Point USA, desfășurat la Phoenix, un semn al diviziunilor din cadrul mișcării MAGA și al dificultăților cu care se va confrunta în încercarea de a se distanța de politicile nepopulare ale președintelui Donald Trump. Evenimentul a marcat primul test semnificativ al eforturilor lui Vance de a-și consolida sprijinul pentru propria sa viziune de populism economic, în perspectiva unei posibile candidaturi la președinție în 2028. Reacțiile mixte au subliniat o dil",
+        "place": "Romania",
+        "time": "Tue, 22 Dec 2026 19:07:49 +0200",
+        "category": "ground",
+        "kind": "local_media",
+        "geocode_quality": "country_fallback",
+        "force_included": false,
+        "source_count": 1,
+        "sources": [
+          "Digi24"
+        ],
+        "urls": [
+          "https://www.digi24.ro/stiri/externe/sua/eforturile-lui-jd-vance-de-a-iesi-din-umbra-lui-donald-trump-se-lovesc-de-scepticismul-tinerilor-de-dreapta-reuters-4090005"
+        ],
+        "merged_titles": [
+          "Eforturile lui JD Vance de a ieși din umbra lui Donald Trump se lovesc de scepticismul tinerilor de dreapta"
+        ],
+        "incident_family": "ground",
+        "incident_subcategory": "explosive_attack",
+        "incident_subtype": "explosive_attack",
+        "incident_object": "explosive_device",
+        "incident_action": "attacked",
+        "incident_actor": "unknown",
+        "incident_target": "unknown",
+        "classification_confidence": 0.76
+      }
+    },
     {
       "type": "Feature",
       "geometry": {

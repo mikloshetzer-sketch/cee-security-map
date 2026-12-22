@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-22T13:26:44.704180+00:00",
+  "generated_utc": "2026-12-22T22:53:27.458869+00:00",
   "purpose": "Exact validated incident records admitted to cee_country_risk_v2.",
   "model": "cee_country_risk_v2",
   "window_days": 7,
   "totals": {
-    "incident_count": 1,
-    "local_event_count": 1,
+    "incident_count": 2,
+    "local_event_count": 2,
     "crossborder_event_count": 0
   },
   "country_summary": {
@@ -20,9 +20,13 @@
       "source_files": {}
     },
     "Romania": {
-      "incident_count": 0,
-      "category_counts": {},
-      "source_files": {}
+      "incident_count": 1,
+      "category_counts": {
+        "kinetic_attack": 1
+      },
+      "source_files": {
+        "local_events.geojson": 1
+      }
     },
     "Slovakia": {
       "incident_count": 0,
@@ -57,7 +61,29 @@
   "countries": {
     "Czech Republic": [],
     "Hungary": [],
-    "Romania": [],
+    "Romania": [
+      {
+        "id": "dff6a07be1852e8e2d76",
+        "date": "2026-12-22",
+        "time": "2026-12-22T17:07:49+00:00",
+        "category": "kinetic_attack",
+        "severity": "high",
+        "title": "Eforturile lui JD Vance de a ieși din umbra lui Donald Trump se lovesc de scepticismul tinerilor de dreapta",
+        "source": "Digi24",
+        "url": "https://www.digi24.ro/stiri/externe/sua/eforturile-lui-jd-vance-de-a-iesi-din-umbra-lui-donald-trump-se-lovesc-de-scepticismul-tinerilor-de-dreapta-reuters-4090005",
+        "source_file": "local_events.geojson",
+        "classification_source": "security_classifier_compatible_local",
+        "actual_incident": true,
+        "risk_eligible": null,
+        "article_role": "incident",
+        "incident_family": "ground",
+        "incident_subcategory": "explosive_attack",
+        "incident_subtype": "explosive_attack",
+        "classification_confidence": 0.76,
+        "matched_rule_id": "GROUND.EXPLOSIVE.ATTACK",
+        "fingerprint_hash": "1245ca8dc03c3f2247eb1208"
+      }
+    ],
     "Slovakia": [],
     "Poland": [
       {

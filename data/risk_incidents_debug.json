@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-23T04:21:22.410010+00:00",
+  "generated_utc": "2026-12-23T13:09:25.329738+00:00",
   "purpose": "Exact validated incident records admitted to cee_country_risk_v2.",
   "model": "cee_country_risk_v2",
   "window_days": 7,
@@ -22,7 +22,7 @@
     "Romania": {
       "incident_count": 1,
       "category_counts": {
-        "kinetic_attack": 1
+        "drone": 1
       },
       "source_files": {
         "local_events.geojson": 1
@@ -63,25 +63,25 @@
     "Hungary": [],
     "Romania": [
       {
-        "id": "dff6a07be1852e8e2d76",
-        "date": "2026-12-22",
-        "time": "2026-12-22T17:07:49+00:00",
-        "category": "kinetic_attack",
-        "severity": "high",
-        "title": "Eforturile lui JD Vance de a ieși din umbra lui Donald Trump se lovesc de scepticismul tinerilor de dreapta",
-        "source": "Digi24",
-        "url": "https://www.digi24.ro/stiri/externe/sua/eforturile-lui-jd-vance-de-a-iesi-din-umbra-lui-donald-trump-se-lovesc-de-scepticismul-tinerilor-de-dreapta-reuters-4090005",
+        "id": "8bc5624288e9cd92282d",
+        "date": "2026-12-23",
+        "time": "2026-12-23T12:02:25+00:00",
+        "category": "drone",
+        "severity": "low",
+        "title": "Două avioane F-16 ridicate după ce o dronă a fost detectată de radar lângă Insula Șerpilor",
+        "source": "G4Media",
+        "url": "https://www.g4media.ro/doua-avioane-f-16-ridicate-dupa-ce-o-drona-a-fost-detectata-de-radar-langa-insula-serpilor.html",
         "source_file": "local_events.geojson",
         "classification_source": "security_classifier_compatible_local",
         "actual_incident": true,
         "risk_eligible": null,
         "article_role": "incident",
-        "incident_family": "ground",
-        "incident_subcategory": "explosive_attack",
-        "incident_subtype": "explosive_attack",
-        "classification_confidence": 0.76,
-        "matched_rule_id": "GROUND.EXPLOSIVE.ATTACK",
-        "fingerprint_hash": "1245ca8dc03c3f2247eb1208"
+        "incident_family": "air",
+        "incident_subcategory": "drone",
+        "incident_subtype": "drone_detection",
+        "classification_confidence": 0.92,
+        "matched_rule_id": "AIR.DRONE.DETECTION",
+        "fingerprint_hash": "32c12d9286a3661924f6a973"
       }
     ],
     "Slovakia": [],

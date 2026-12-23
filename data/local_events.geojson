@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "generated_utc": "2026-12-23T04:21:16.145260+00:00",
+  "generated_utc": "2026-12-23T13:09:18.955536+00:00",
   "classifier_version": "1.1.0",
   "taxonomy_version": "1.0.1",
   "features": [
@@ -9,68 +9,67 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.9668,
-          45.9432
+          27.833,
+          44.366
         ]
       },
       "properties": {
-        "id": "dff6a07be1852e8e2d76",
-        "title": "Eforturile lui JD Vance de a ieși din umbra lui Donald Trump se lovesc de scepticismul tinerilor de dreapta",
-        "summary": "Vicepreședintele american JD Vance și-a petrecut săptămânile de după alegerile intermediare din noiembrie ținând o serie de discursuri menite să-și contureze propria identitate politică în perspectiva unei posibile candidaturi în 2028. Însă acest efort s-a lovit, în weekendul 19-20 decembrie, de rezistența mișcării conservatoare pe care speră să o conducă, scrie Reuters.",
-        "source": "Digi24",
-        "url": "https://www.digi24.ro/stiri/externe/sua/eforturile-lui-jd-vance-de-a-iesi-din-umbra-lui-donald-trump-se-lovesc-de-scepticismul-tinerilor-de-dreapta-reuters-4090005",
-        "published": "Tue, 22 Dec 2026 19:07:49 +0200",
+        "id": "8bc5624288e9cd92282d",
+        "title": "Două avioane F-16 ridicate după ce o dronă a fost detectată de radar lângă Insula Șerpilor",
+        "summary": "<p>Miercuri după-amiază, sistemul de supraveghere radar al Ministerului Apărării Naționale a detectat o țintă aeriană în vecinătatea Insulei Șerpilor, potrivit unui comunicat al ministerului. Două aeronave F-16 ale Forțelor Aeriene Turce, aflate în serviciul de luptă Poliție Aeriană, au decolat de la Baza 86 Aeriană Fetești. Centrul Național Militar de Comandă (nucleu) a notificat Inspectoratul [&#8230;]</p>\n<p>&copy; <a href=\"https://www.g4media.ro\">G4Media.ro</a>.</p>",
+        "source": "G4Media",
+        "url": "https://www.g4media.ro/doua-avioane-f-16-ridicate-dupa-ce-o-drona-a-fost-detectata-de-radar-langa-insula-serpilor.html",
+        "published": "Wed, 23 Dec 2026 12:02:25 +0000",
         "country": "Romania",
-        "city": null,
-        "family": "ground",
-        "subcategory": "explosive_attack",
-        "subtype": "explosive_attack",
-        "object": "explosive_device",
-        "action": "attacked",
+        "city": "Fetesti",
+        "family": "air",
+        "subcategory": "drone",
+        "subtype": "drone_detection",
+        "object": "drone",
+        "action": "detected",
         "actor": "unknown",
-        "target": "unknown",
-        "context": [
-          "protest"
-        ],
+        "target": "military",
+        "context": [],
         "consequences": [],
-        "severity": "high",
-        "confidence": 0.76,
+        "severity": "low",
+        "confidence": 0.92,
         "article_role": "incident",
         "actual_incident": true,
-        "matched_rule_id": "GROUND.EXPLOSIVE.ATTACK",
+        "matched_rule_id": "AIR.DRONE.DETECTION",
         "fingerprint": {
           "country": "Romania",
-          "family": "ground",
-          "subcategory": "explosive_attack",
-          "subtype": "explosive_attack",
-          "object": "explosive_device",
-          "action": "attacked",
+          "family": "air",
+          "subcategory": "drone",
+          "subtype": "drone_detection",
+          "object": "drone",
+          "action": "detected",
           "actor": "unknown",
-          "target": "unknown",
-          "place": "Romania",
-          "event_date": "Tue, 22 De",
-          "hash": "1245ca8dc03c3f2247eb1208"
+          "target": "military",
+          "place": "Fetesti",
+          "event_date": "Wed, 23 De",
+          "hash": "32c12d9286a3661924f6a973"
         },
         "classifier_version": "1.1.0",
         "taxonomy_version": "1.0.1",
         "matched_terms": {
           "article_role": [],
           "objects": [
-            "explosive_device",
-            "mine"
+            "drone",
+            "dronă"
           ],
           "actions": [
-            "impact",
-            "a lovit",
-            "attacked",
-            "atacat"
+            "detected",
+            "detectat"
           ],
-          "targets": [],
+          "targets": [
+            "military",
+            "radar"
+          ],
           "actors": [],
           "consequences": [],
           "extra_context": [
             "feed_country=Romania",
-            "geocode_quality=country_fallback"
+            "geocode_quality=city"
           ]
         },
         "negative_terms": [],
@@ -78,35 +77,65 @@
           "base": 0.2,
           "object_match": 0.2,
           "action_match": 0.2,
+          "target_match": 0.08,
           "country_match": 0.1,
+          "city_match": 0.08,
           "supporting_evidence": 0.06
         },
         "candidate_rules": [
           {
-            "rule_id": "GROUND.EXPLOSIVE.ATTACK",
-            "family": "ground",
-            "subcategory": "explosive_attack",
-            "subtype": "explosive_attack",
-            "severity": "high",
+            "rule_id": "AIR.DRONE.DETECTION",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_detection",
+            "severity": "low",
             "priority": 0,
-            "score": 2.29,
+            "score": 2.26,
             "matched": true,
             "missing": [],
             "matched_context": []
           },
           {
-            "rule_id": "PUBLIC.ORDER.VIOLENCE",
-            "family": "public_order",
-            "subcategory": "violent_protest",
-            "subtype": "violent_public_disorder",
+            "rule_id": "AIR.DRONE.INTRUSION",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_intrusion",
             "severity": "medium",
             "priority": 0,
-            "score": 2.19,
-            "matched": true,
-            "missing": [],
-            "matched_context": [
-              "protest"
-            ]
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "actions:all:entered"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.INTERCEPT",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_interception",
+            "severity": "medium",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "actions:all:intercepted"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.SHOOTDOWN",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_shootdown",
+            "severity": "high",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "actions:all:shot_down"
+            ],
+            "matched_context": []
           },
           {
             "rule_id": "AIR.DRONE.STRIKE",
@@ -115,10 +144,39 @@
             "subtype": "drone_strike",
             "severity": "high",
             "priority": 0,
-            "score": 1.2,
+            "score": 1.1,
             "matched": false,
             "missing": [
-              "objects:all:drone"
+              "actions:any:attacked,exploded,impact"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.MISSILE.DETECTION",
+            "family": "air",
+            "subcategory": "missile",
+            "subtype": "missile_detection",
+            "severity": "medium",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "objects:all:missile"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.MISSILE.INTERCEPT",
+            "family": "air",
+            "subcategory": "missile",
+            "subtype": "missile_interception",
+            "severity": "high",
+            "priority": 0,
+            "score": 0.0,
+            "matched": false,
+            "missing": [
+              "objects:all:missile",
+              "actions:any:intercepted,shot_down"
             ],
             "matched_context": []
           },
@@ -129,10 +187,11 @@
             "subtype": "missile_impact",
             "severity": "high",
             "priority": 0,
-            "score": 1.1,
+            "score": 0.0,
             "matched": false,
             "missing": [
-              "objects:all:missile"
+              "objects:all:missile",
+              "actions:any:exploded,impact"
             ],
             "matched_context": []
           },
@@ -143,114 +202,59 @@
             "subtype": "military_aircraft_incident",
             "severity": "medium",
             "priority": 0,
-            "score": 1.1,
+            "score": 0.0,
             "matched": false,
             "missing": [
-              "objects:all:military_aircraft"
+              "objects:all:military_aircraft",
+              "actions:any:damaged,entered,impact"
             ],
             "matched_context": []
           },
           {
-            "rule_id": "MARITIME.SHIP.ATTACK",
-            "family": "maritime",
-            "subcategory": "ship_incident",
-            "subtype": "ship_attack",
-            "severity": "high",
-            "priority": 0,
-            "score": 1.1,
-            "matched": false,
-            "missing": [
-              "objects:all:ship"
-            ],
-            "matched_context": []
-          },
-          {
-            "rule_id": "BORDER.VIOLENCE",
-            "family": "border_security",
-            "subcategory": "border_violence",
-            "subtype": "border_violence",
-            "severity": "high",
-            "priority": 0,
-            "score": 1.1,
-            "matched": false,
-            "missing": [
-              "context:any"
-            ],
-            "matched_context": []
-          },
-          {
-            "rule_id": "TERRORISM.ATTACK",
-            "family": "terrorism",
-            "subcategory": "attack",
-            "subtype": "terrorist_attack",
-            "severity": "critical",
-            "priority": 0,
-            "score": 1.1,
-            "matched": false,
-            "missing": [
-              "context:any"
-            ],
-            "matched_context": []
-          },
-          {
-            "rule_id": "GROUND.ARMED.ATTACK",
+            "rule_id": "GROUND.EXPLOSIVE.ATTACK",
             "family": "ground",
-            "subcategory": "armed_incident",
-            "subtype": "armed_attack",
+            "subcategory": "explosive_attack",
+            "subtype": "explosive_attack",
             "severity": "high",
-            "priority": 0,
-            "score": 1.1,
-            "matched": false,
-            "missing": [
-              "objects:all:firearm"
-            ],
-            "matched_context": []
-          },
-          {
-            "rule_id": "AIR.DRONE.DETECTION",
-            "family": "air",
-            "subcategory": "drone",
-            "subtype": "drone_detection",
-            "severity": "low",
             "priority": 0,
             "score": 0.0,
             "matched": false,
             "missing": [
-              "objects:all:drone",
-              "actions:all:detected"
+              "objects:all:explosive_device",
+              "actions:any:attacked,exploded"
             ],
             "matched_context": []
           }
         ],
         "rejection_reason": null,
-        "full_article_enriched": true,
-        "article_text_chars": 7328,
-        "article_fetch_source": "cache",
-        "article_text_excerpt": "Vicepreședintele american JD Vance și-a petrecut săptămânile de după alegerile intermediare din noiembrie ținând o serie de discursuri menite să-și contureze propria identitate politică în perspectiva unei posibile candidaturi în 2028. Însă acest efort s-a lovit, în weekendul 19-20 decembrie, de rezistența mișcării conservatoare pe care speră să o conducă, scrie Reuters . Vance s-a confruntat cu huiduieli și întreruperi în timpul discursului său adresat tinerilor conservatori la evenimentul anual AmericaFest al organizației Turning Point USA, desfășurat la Phoenix, un semn al diviziunilor din cadrul mișcării MAGA și al dificultăților cu care se va confrunta în încercarea de a se distanța de politicile nepopulare ale președintelui Donald Trump. Evenimentul a marcat primul test semnificativ al eforturilor lui Vance de a-și consolida sprijinul pentru propria sa viziune de populism economic, în perspectiva unei posibile candidaturi la președinție în 2028. Reacțiile mixte au subliniat o dil",
-        "place": "Romania",
-        "time": "Tue, 22 Dec 2026 19:07:49 +0200",
-        "category": "ground",
+        "full_article_enriched": false,
+        "article_text_chars": 0,
+        "article_fetch_source": "fetch_limit",
+        "article_text_excerpt": "",
+        "place": "Fetesti",
+        "time": "Wed, 23 Dec 2026 12:02:25 +0000",
+        "category": "air",
         "kind": "local_media",
-        "geocode_quality": "country_fallback",
+        "geocode_quality": "city",
         "force_included": false,
         "source_count": 1,
         "sources": [
-          "Digi24"
+          "G4Media"
         ],
         "urls": [
-          "https://www.digi24.ro/stiri/externe/sua/eforturile-lui-jd-vance-de-a-iesi-din-umbra-lui-donald-trump-se-lovesc-de-scepticismul-tinerilor-de-dreapta-reuters-4090005"
+          "https://www.g4media.ro/doua-avioane-f-16-ridicate-dupa-ce-o-drona-a-fost-detectata-de-radar-langa-insula-serpilor.html"
         ],
         "merged_titles": [
-          "Eforturile lui JD Vance de a ieși din umbra lui Donald Trump se lovesc de scepticismul tinerilor de dreapta"
+          "Două avioane F-16 ridicate după ce o dronă a fost detectată de radar lângă Insula Șerpilor"
         ],
-        "incident_family": "ground",
-        "incident_subcategory": "explosive_attack",
-        "incident_subtype": "explosive_attack",
-        "incident_object": "explosive_device",
-        "incident_action": "attacked",
+        "incident_family": "air",
+        "incident_subcategory": "drone",
+        "incident_subtype": "drone_detection",
+        "incident_object": "drone",
+        "incident_action": "detected",
         "incident_actor": "unknown",
-        "incident_target": "unknown",
-        "classification_confidence": 0.76
+        "incident_target": "military",
+        "classification_confidence": 0.92
       }
     },
     {

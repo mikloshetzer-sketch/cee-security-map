@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-24T04:28:15.869504+00:00",
+  "generated_utc": "2026-12-24T13:12:03.141289+00:00",
   "purpose": "Exact validated incident records admitted to cee_country_risk_v2.",
   "model": "cee_country_risk_v2",
   "window_days": 7,
   "totals": {
-    "incident_count": 1,
-    "local_event_count": 1,
+    "incident_count": 2,
+    "local_event_count": 2,
     "crossborder_event_count": 0
   },
   "country_summary": {
@@ -20,9 +20,13 @@
       "source_files": {}
     },
     "Romania": {
-      "incident_count": 0,
-      "category_counts": {},
-      "source_files": {}
+      "incident_count": 1,
+      "category_counts": {
+        "cyber": 1
+      },
+      "source_files": {
+        "local_events.geojson": 1
+      }
     },
     "Slovakia": {
       "incident_count": 0,
@@ -57,7 +61,29 @@
   "countries": {
     "Czech Republic": [],
     "Hungary": [],
-    "Romania": [],
+    "Romania": [
+      {
+        "id": "e5e355eb45017902d637",
+        "date": "2026-12-24",
+        "time": "2026-12-24T13:04:18+00:00",
+        "category": "cyber",
+        "severity": "high",
+        "title": "„Înapoi în viitor” în lupta cu dușmanii interni și externi. Europa și lecția anilor ’20 pentru apărarea energetică pe „noul front rece”",
+        "source": "Digi24",
+        "url": "https://www.digi24.ro/stiri/externe/ue/inapoi-in-viitor-in-lupta-cu-dusmanii-interni-si-externi-europa-si-lectia-anilor-20-pentru-apararea-retelelor-electrice-4093309",
+        "source_file": "local_events.geojson",
+        "classification_source": "security_classifier_compatible_local",
+        "actual_incident": true,
+        "risk_eligible": null,
+        "article_role": "incident",
+        "incident_family": "cyber",
+        "incident_subcategory": "intrusion",
+        "incident_subtype": "cyber_intrusion",
+        "classification_confidence": 0.98,
+        "matched_rule_id": "CYBER.INTRUSION",
+        "fingerprint_hash": "0df1dcbec939ad9723e9eda5"
+      }
+    ],
     "Slovakia": [],
     "Poland": [
       {

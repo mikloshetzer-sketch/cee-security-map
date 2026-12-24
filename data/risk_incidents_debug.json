@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-24T13:12:03.141289+00:00",
+  "generated_utc": "2026-12-24T22:34:06.822409+00:00",
   "purpose": "Exact validated incident records admitted to cee_country_risk_v2.",
   "model": "cee_country_risk_v2",
   "window_days": 7,
   "totals": {
-    "incident_count": 2,
-    "local_event_count": 2,
+    "incident_count": 3,
+    "local_event_count": 3,
     "crossborder_event_count": 0
   },
   "country_summary": {
@@ -20,12 +20,13 @@
       "source_files": {}
     },
     "Romania": {
-      "incident_count": 1,
+      "incident_count": 3,
       "category_counts": {
+        "drone": 2,
         "cyber": 1
       },
       "source_files": {
-        "local_events.geojson": 1
+        "local_events.geojson": 3
       }
     },
     "Slovakia": {
@@ -34,13 +35,9 @@
       "source_files": {}
     },
     "Poland": {
-      "incident_count": 1,
-      "category_counts": {
-        "kinetic_attack": 1
-      },
-      "source_files": {
-        "local_events.geojson": 1
-      }
+      "incident_count": 0,
+      "category_counts": {},
+      "source_files": {}
     },
     "Lithuania": {
       "incident_count": 0,
@@ -62,6 +59,48 @@
     "Czech Republic": [],
     "Hungary": [],
     "Romania": [
+      {
+        "id": "63a13fc27f79fc45d11e",
+        "date": "2026-12-24",
+        "time": "2026-12-24T16:29:20+00:00",
+        "category": "drone",
+        "severity": "low",
+        "title": "Mesaj RO-Alert în Tulcea, în Ajunul Crăciunului: două ținte detectate de radarele MApN lângă Insula Șerpilor",
+        "source": "HotNews",
+        "url": "https://hotnews.ro/mesaj-ro-alert-in-tulcea-in-ajunul-craciunului-doua-tinte-detectate-de-radarele-mapn-langa-insula-serpilor-2441625",
+        "source_file": "local_events.geojson",
+        "classification_source": "security_classifier_compatible_local",
+        "actual_incident": true,
+        "risk_eligible": null,
+        "article_role": "incident",
+        "incident_family": "air",
+        "incident_subcategory": "drone",
+        "incident_subtype": "drone_detection",
+        "classification_confidence": 0.98,
+        "matched_rule_id": "AIR.DRONE.DETECTION",
+        "fingerprint_hash": "b7736184930868cca982602f"
+      },
+      {
+        "id": "36d40f703a25a52aee24",
+        "date": "2026-12-24",
+        "time": "2026-12-24T16:25:44+00:00",
+        "category": "drone",
+        "severity": "low",
+        "title": "Mesaj RO-Alert emis în nordul județului Tulcea, după o posibilă incursiune a unor drone. Precizările MApN",
+        "source": "Digi24",
+        "url": "https://www.digi24.ro/stiri/actualitate/social/mesaj-ro-alert-emis-in-nordul-judetului-tulcea-dupa-o-posibila-incursiune-a-unor-drone-recomandarile-autoritatilor-4093913",
+        "source_file": "local_events.geojson",
+        "classification_source": "security_classifier_compatible_local",
+        "actual_incident": true,
+        "risk_eligible": null,
+        "article_role": "incident",
+        "incident_family": "air",
+        "incident_subcategory": "drone",
+        "incident_subtype": "drone_detection",
+        "classification_confidence": 0.84,
+        "matched_rule_id": "AIR.DRONE.DETECTION",
+        "fingerprint_hash": "116b092c9c436eff92b5793b"
+      },
       {
         "id": "e5e355eb45017902d637",
         "date": "2026-12-24",
@@ -85,29 +124,7 @@
       }
     ],
     "Slovakia": [],
-    "Poland": [
-      {
-        "id": "cc87c252abc76ac37e9d",
-        "date": "2026-12-17",
-        "time": "2026-12-17T15:05:32+00:00",
-        "category": "kinetic_attack",
-        "severity": "high",
-        "title": "British survivor of Kraków terror shooting seeks heroic Polish man who saved his life",
-        "source": "NotesFromPoland",
-        "url": "https://notesfrompoland.com/2026/12/17/british-survivor-of-krakow-terror-shooting-seeks-heroic-polish-man-who-saved-his-life/",
-        "source_file": "local_events.geojson",
-        "classification_source": "security_classifier_compatible_local",
-        "actual_incident": true,
-        "risk_eligible": null,
-        "article_role": "incident",
-        "incident_family": "ground",
-        "incident_subcategory": "armed_incident",
-        "incident_subtype": "shooting",
-        "classification_confidence": 0.84,
-        "matched_rule_id": "GROUND.ARMED.SHOOTING",
-        "fingerprint_hash": "022542440ee2393b91f9c753"
-      }
-    ],
+    "Poland": [],
     "Lithuania": [],
     "Latvia": [],
     "Estonia": []

@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-25T13:07:37.322681+00:00",
+  "generated_utc": "2026-12-25T22:34:15.227158+00:00",
   "purpose": "Exact validated incident records admitted to cee_country_risk_v2.",
   "model": "cee_country_risk_v2",
   "window_days": 7,
   "totals": {
-    "incident_count": 1,
-    "local_event_count": 1,
+    "incident_count": 0,
+    "local_event_count": 0,
     "crossborder_event_count": 0
   },
   "country_summary": {
@@ -20,13 +20,9 @@
       "source_files": {}
     },
     "Romania": {
-      "incident_count": 1,
-      "category_counts": {
-        "infrastructure_disruption": 1
-      },
-      "source_files": {
-        "local_events.geojson": 1
-      }
+      "incident_count": 0,
+      "category_counts": {},
+      "source_files": {}
     },
     "Slovakia": {
       "incident_count": 0,
@@ -57,29 +53,7 @@
   "countries": {
     "Czech Republic": [],
     "Hungary": [],
-    "Romania": [
-      {
-        "id": "7fdf4f376ab56b87ffa5",
-        "date": "2026-12-25",
-        "time": "2026-12-25T12:00:22+00:00",
-        "category": "infrastructure_disruption",
-        "severity": "medium",
-        "title": "Adevăratul test energetic vine în 2027, cand va fi oprit și gazul rusesc pe conductă. Cum s-a pregătit zona noastră și ce rol are România",
-        "source": "Economica.net",
-        "url": "https://www.economica.net/adevaratul-test-energetic-vine-in-2027-cand-va-fi-oprit-si-gazul-rusesc-pe-conducta-cum-s-a-pregatit-zona-noastra-si-ce-rol-are-romania_1008230.html",
-        "source_file": "local_events.geojson",
-        "classification_source": "security_classifier_compatible_local",
-        "actual_incident": true,
-        "risk_eligible": null,
-        "article_role": "incident",
-        "incident_family": "energy",
-        "incident_subcategory": "power_grid",
-        "incident_subtype": "energy_service_outage",
-        "classification_confidence": 0.82,
-        "matched_rule_id": "ENERGY.SERVICE.OUTAGE",
-        "fingerprint_hash": "580f292dde05d09690bb0984"
-      }
-    ],
+    "Romania": [],
     "Slovakia": [],
     "Poland": [],
     "Lithuania": [],

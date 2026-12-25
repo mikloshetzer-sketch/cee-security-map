@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-25T04:10:09.125854+00:00",
+  "generated_utc": "2026-12-25T13:07:37.322681+00:00",
   "purpose": "Exact validated incident records admitted to cee_country_risk_v2.",
   "model": "cee_country_risk_v2",
   "window_days": 7,
   "totals": {
-    "incident_count": 3,
-    "local_event_count": 3,
+    "incident_count": 1,
+    "local_event_count": 1,
     "crossborder_event_count": 0
   },
   "country_summary": {
@@ -20,13 +20,12 @@
       "source_files": {}
     },
     "Romania": {
-      "incident_count": 3,
+      "incident_count": 1,
       "category_counts": {
-        "drone": 2,
-        "cyber": 1
+        "infrastructure_disruption": 1
       },
       "source_files": {
-        "local_events.geojson": 3
+        "local_events.geojson": 1
       }
     },
     "Slovakia": {
@@ -60,67 +59,25 @@
     "Hungary": [],
     "Romania": [
       {
-        "id": "63a13fc27f79fc45d11e",
-        "date": "2026-12-24",
-        "time": "2026-12-24T16:29:20+00:00",
-        "category": "drone",
-        "severity": "low",
-        "title": "Mesaj RO-Alert în Tulcea, în Ajunul Crăciunului: două ținte detectate de radarele MApN lângă Insula Șerpilor",
-        "source": "HotNews",
-        "url": "https://hotnews.ro/mesaj-ro-alert-in-tulcea-in-ajunul-craciunului-doua-tinte-detectate-de-radarele-mapn-langa-insula-serpilor-2441625",
+        "id": "7fdf4f376ab56b87ffa5",
+        "date": "2026-12-25",
+        "time": "2026-12-25T12:00:22+00:00",
+        "category": "infrastructure_disruption",
+        "severity": "medium",
+        "title": "Adevăratul test energetic vine în 2027, cand va fi oprit și gazul rusesc pe conductă. Cum s-a pregătit zona noastră și ce rol are România",
+        "source": "Economica.net",
+        "url": "https://www.economica.net/adevaratul-test-energetic-vine-in-2027-cand-va-fi-oprit-si-gazul-rusesc-pe-conducta-cum-s-a-pregatit-zona-noastra-si-ce-rol-are-romania_1008230.html",
         "source_file": "local_events.geojson",
         "classification_source": "security_classifier_compatible_local",
         "actual_incident": true,
         "risk_eligible": null,
         "article_role": "incident",
-        "incident_family": "air",
-        "incident_subcategory": "drone",
-        "incident_subtype": "drone_detection",
-        "classification_confidence": 0.98,
-        "matched_rule_id": "AIR.DRONE.DETECTION",
-        "fingerprint_hash": "b7736184930868cca982602f"
-      },
-      {
-        "id": "36d40f703a25a52aee24",
-        "date": "2026-12-24",
-        "time": "2026-12-24T16:25:44+00:00",
-        "category": "drone",
-        "severity": "low",
-        "title": "Mesaj RO-Alert emis în nordul județului Tulcea, după o posibilă incursiune a unor drone. Precizările MApN",
-        "source": "Digi24",
-        "url": "https://www.digi24.ro/stiri/actualitate/social/mesaj-ro-alert-emis-in-nordul-judetului-tulcea-dupa-o-posibila-incursiune-a-unor-drone-recomandarile-autoritatilor-4093913",
-        "source_file": "local_events.geojson",
-        "classification_source": "security_classifier_compatible_local",
-        "actual_incident": true,
-        "risk_eligible": null,
-        "article_role": "incident",
-        "incident_family": "air",
-        "incident_subcategory": "drone",
-        "incident_subtype": "drone_detection",
-        "classification_confidence": 0.84,
-        "matched_rule_id": "AIR.DRONE.DETECTION",
-        "fingerprint_hash": "116b092c9c436eff92b5793b"
-      },
-      {
-        "id": "e5e355eb45017902d637",
-        "date": "2026-12-24",
-        "time": "2026-12-24T13:04:18+00:00",
-        "category": "cyber",
-        "severity": "high",
-        "title": "„Înapoi în viitor” în lupta cu dușmanii interni și externi. Europa și lecția anilor ’20 pentru apărarea energetică pe „noul front rece”",
-        "source": "Digi24",
-        "url": "https://www.digi24.ro/stiri/externe/ue/inapoi-in-viitor-in-lupta-cu-dusmanii-interni-si-externi-europa-si-lectia-anilor-20-pentru-apararea-retelelor-electrice-4093309",
-        "source_file": "local_events.geojson",
-        "classification_source": "security_classifier_compatible_local",
-        "actual_incident": true,
-        "risk_eligible": null,
-        "article_role": "incident",
-        "incident_family": "cyber",
-        "incident_subcategory": "intrusion",
-        "incident_subtype": "cyber_intrusion",
-        "classification_confidence": 0.98,
-        "matched_rule_id": "CYBER.INTRUSION",
-        "fingerprint_hash": "0df1dcbec939ad9723e9eda5"
+        "incident_family": "energy",
+        "incident_subcategory": "power_grid",
+        "incident_subtype": "energy_service_outage",
+        "classification_confidence": 0.82,
+        "matched_rule_id": "ENERGY.SERVICE.OUTAGE",
+        "fingerprint_hash": "580f292dde05d09690bb0984"
       }
     ],
     "Slovakia": [],

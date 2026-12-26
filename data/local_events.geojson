@@ -1,9 +1,265 @@
 {
   "type": "FeatureCollection",
-  "generated_utc": "2026-12-25T22:34:06.880644+00:00",
+  "generated_utc": "2026-12-26T04:04:54.144466+00:00",
   "classifier_version": "1.1.0",
   "taxonomy_version": "1.0.1",
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.9668,
+          45.9432
+        ]
+      },
+      "properties": {
+        "id": "e87a50f0b1a2b78b61ff",
+        "title": "Reacția României după încălcarea spațiului aerian finlandez de o rachetă rusă. Ce spune MAE",
+        "summary": "Ministrul de Externe, Dan Neculăescu, îşi exprimă vineri solidaritatea deplină cu Finlanda, în urma încălcării spaţiului aerian de către ceea ce Finlanda a identificat ca fiind o rachetă rusă. De la Extremul Nord, trecând prin Marea Baltică, până la Marea Neagră, unitatea şi hotărârea aliaţilor rămân esenţiale pentru apărarea securităţii noastre colective, mai spune ministrul.",
+        "source": "Digi24",
+        "url": "https://www.digi24.ro/stiri/reactia-romaniei-dupa-incalcarea-spatiului-aerian-finlandez-de-o-racheta-rusa-ce-spune-mae-4094863",
+        "published": "Fri, 25 Dec 2026 18:00:11 +0200",
+        "country": "Romania",
+        "city": null,
+        "family": "air",
+        "subcategory": "missile",
+        "subtype": "missile_interception",
+        "object": "missile",
+        "action": "intercepted",
+        "actor": "russia",
+        "target": "unknown",
+        "context": [],
+        "consequences": [],
+        "severity": "high",
+        "confidence": 0.82,
+        "article_role": "incident",
+        "actual_incident": true,
+        "matched_rule_id": "AIR.MISSILE.INTERCEPT",
+        "fingerprint": {
+          "country": "Romania",
+          "family": "air",
+          "subcategory": "missile",
+          "subtype": "missile_interception",
+          "object": "missile",
+          "action": "intercepted",
+          "actor": "russia",
+          "target": "unknown",
+          "place": "Romania",
+          "event_date": "Fri, 25 De",
+          "hash": "331c345628f3c9149c8bc455"
+        },
+        "classifier_version": "1.1.0",
+        "taxonomy_version": "1.0.1",
+        "matched_terms": {
+          "article_role": [],
+          "objects": [
+            "missile",
+            "rachetă"
+          ],
+          "actions": [
+            "intercepted",
+            "interceptat",
+            "shot_down",
+            "doborât"
+          ],
+          "targets": [],
+          "actors": [
+            "russia",
+            "rusia",
+            "nato"
+          ],
+          "consequences": [],
+          "extra_context": [
+            "feed_country=Romania",
+            "geocode_quality=country_fallback"
+          ]
+        },
+        "negative_terms": [],
+        "confidence_components": {
+          "base": 0.2,
+          "object_match": 0.2,
+          "action_match": 0.2,
+          "actor_match": 0.06,
+          "country_match": 0.1,
+          "supporting_evidence": 0.06
+        },
+        "candidate_rules": [
+          {
+            "rule_id": "AIR.MISSILE.INTERCEPT",
+            "family": "air",
+            "subcategory": "missile",
+            "subtype": "missile_interception",
+            "severity": "high",
+            "priority": 0,
+            "score": 2.39,
+            "matched": true,
+            "missing": [],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.INTERCEPT",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_interception",
+            "severity": "medium",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "objects:all:drone"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.SHOOTDOWN",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_shootdown",
+            "severity": "high",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "objects:all:drone"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.MISSILE.DETECTION",
+            "family": "air",
+            "subcategory": "missile",
+            "subtype": "missile_detection",
+            "severity": "medium",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "actions:all:detected"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.MISSILE.IMPACT",
+            "family": "air",
+            "subcategory": "missile",
+            "subtype": "missile_impact",
+            "severity": "high",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "actions:any:exploded,impact"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.DETECTION",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_detection",
+            "severity": "low",
+            "priority": 0,
+            "score": 0.0,
+            "matched": false,
+            "missing": [
+              "objects:all:drone",
+              "actions:all:detected"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.INTRUSION",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_intrusion",
+            "severity": "medium",
+            "priority": 0,
+            "score": 0.0,
+            "matched": false,
+            "missing": [
+              "objects:all:drone",
+              "actions:all:entered"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.STRIKE",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_strike",
+            "severity": "high",
+            "priority": 0,
+            "score": 0.0,
+            "matched": false,
+            "missing": [
+              "objects:all:drone",
+              "actions:any:attacked,exploded,impact"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.AIRCRAFT.INCIDENT",
+            "family": "air",
+            "subcategory": "aircraft",
+            "subtype": "military_aircraft_incident",
+            "severity": "medium",
+            "priority": 0,
+            "score": 0.0,
+            "matched": false,
+            "missing": [
+              "objects:all:military_aircraft",
+              "actions:any:damaged,entered,impact"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "GROUND.EXPLOSIVE.ATTACK",
+            "family": "ground",
+            "subcategory": "explosive_attack",
+            "subtype": "explosive_attack",
+            "severity": "high",
+            "priority": 0,
+            "score": 0.0,
+            "matched": false,
+            "missing": [
+              "objects:all:explosive_device",
+              "actions:any:attacked,exploded"
+            ],
+            "matched_context": []
+          }
+        ],
+        "rejection_reason": null,
+        "full_article_enriched": true,
+        "article_text_chars": 1683,
+        "article_fetch_source": "network",
+        "article_text_excerpt": "Ministrul de Externe, Dan Neculăescu, îşi exprimă vineri solidaritatea deplină cu Finlanda, în urma încălcării spaţiului aerian de către ceea ce Finlanda a identificat ca fiind o rachetă rusă. De la Extremul Nord, trecând prin Marea Baltică, până la Marea Neagră, unitatea şi hotărârea aliaţilor rămân esenţiale pentru apărarea securităţii noastre colective, mai spune ministrul. „Îmi exprim solidaritatea deplină cu Finlanda şi cu colega mea, Elina Valtonen, în urma încălcării spaţiului aerian finlandez de către ceea ce Finlanda a identificat ca fiind o rachetă rusă”, scrie ministrul de Externe pe Facebook. Dan Neculăescu reafirmă angajamentul ferm al României faţă de securitatea şi integritatea teritorială a tuturor aliaţilor din NATO. „De la Extremul Nord, trecând prin Marea Baltică, până la Marea Neagră, unitatea şi hotărârea aliaţilor rămân esenţiale pentru apărarea securităţii noastre colective, în special în faţa acestor acţiuni nesăbuite”, mai spune ministrul Neculăescu. Dispozitiv",
+        "place": "Romania",
+        "time": "Fri, 25 Dec 2026 18:00:11 +0200",
+        "category": "air",
+        "kind": "local_media",
+        "geocode_quality": "country_fallback",
+        "force_included": false,
+        "source_count": 1,
+        "sources": [
+          "Digi24"
+        ],
+        "urls": [
+          "https://www.digi24.ro/stiri/reactia-romaniei-dupa-incalcarea-spatiului-aerian-finlandez-de-o-racheta-rusa-ce-spune-mae-4094863"
+        ],
+        "merged_titles": [
+          "Reacția României după încălcarea spațiului aerian finlandez de o rachetă rusă. Ce spune MAE"
+        ],
+        "incident_family": "air",
+        "incident_subcategory": "missile",
+        "incident_subtype": "missile_interception",
+        "incident_object": "missile",
+        "incident_action": "intercepted",
+        "incident_actor": "russia",
+        "incident_target": "unknown",
+        "classification_confidence": 0.82
+      }
+    },
     {
       "type": "Feature",
       "geometry": {

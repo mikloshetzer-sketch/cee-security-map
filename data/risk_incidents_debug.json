@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-25T22:34:15.227158+00:00",
+  "generated_utc": "2026-12-26T04:04:58.913070+00:00",
   "purpose": "Exact validated incident records admitted to cee_country_risk_v2.",
   "model": "cee_country_risk_v2",
   "window_days": 7,
   "totals": {
-    "incident_count": 0,
-    "local_event_count": 0,
+    "incident_count": 1,
+    "local_event_count": 1,
     "crossborder_event_count": 0
   },
   "country_summary": {
@@ -20,9 +20,13 @@
       "source_files": {}
     },
     "Romania": {
-      "incident_count": 0,
-      "category_counts": {},
-      "source_files": {}
+      "incident_count": 1,
+      "category_counts": {
+        "kinetic_attack": 1
+      },
+      "source_files": {
+        "local_events.geojson": 1
+      }
     },
     "Slovakia": {
       "incident_count": 0,
@@ -53,7 +57,29 @@
   "countries": {
     "Czech Republic": [],
     "Hungary": [],
-    "Romania": [],
+    "Romania": [
+      {
+        "id": "e87a50f0b1a2b78b61ff",
+        "date": "2026-12-25",
+        "time": "2026-12-25T16:00:11+00:00",
+        "category": "kinetic_attack",
+        "severity": "high",
+        "title": "Reacția României după încălcarea spațiului aerian finlandez de o rachetă rusă. Ce spune MAE",
+        "source": "Digi24",
+        "url": "https://www.digi24.ro/stiri/reactia-romaniei-dupa-incalcarea-spatiului-aerian-finlandez-de-o-racheta-rusa-ce-spune-mae-4094863",
+        "source_file": "local_events.geojson",
+        "classification_source": "security_classifier_compatible_local",
+        "actual_incident": true,
+        "risk_eligible": null,
+        "article_role": "incident",
+        "incident_family": "air",
+        "incident_subcategory": "missile",
+        "incident_subtype": "missile_interception",
+        "classification_confidence": 0.82,
+        "matched_rule_id": "AIR.MISSILE.INTERCEPT",
+        "fingerprint_hash": "331c345628f3c9149c8bc455"
+      }
+    ],
     "Slovakia": [],
     "Poland": [],
     "Lithuania": [],

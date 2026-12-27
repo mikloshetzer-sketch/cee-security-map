@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-27T03:47:41.263710+00:00",
+  "generated_utc": "2026-12-27T12:38:40.120217+00:00",
   "purpose": "Exact validated incident records admitted to cee_country_risk_v2.",
   "model": "cee_country_risk_v2",
   "window_days": 7,
   "totals": {
-    "incident_count": 3,
-    "local_event_count": 3,
+    "incident_count": 6,
+    "local_event_count": 6,
     "crossborder_event_count": 0
   },
   "country_summary": {
@@ -20,9 +20,13 @@
       "source_files": {}
     },
     "Romania": {
-      "incident_count": 0,
-      "category_counts": {},
-      "source_files": {}
+      "incident_count": 2,
+      "category_counts": {
+        "drone": 2
+      },
+      "source_files": {
+        "local_events.geojson": 2
+      }
     },
     "Slovakia": {
       "incident_count": 0,
@@ -30,12 +34,12 @@
       "source_files": {}
     },
     "Poland": {
-      "incident_count": 2,
+      "incident_count": 3,
       "category_counts": {
-        "drone": 2
+        "drone": 3
       },
       "source_files": {
-        "local_events.geojson": 2
+        "local_events.geojson": 3
       }
     },
     "Lithuania": {
@@ -61,9 +65,73 @@
   "countries": {
     "Czech Republic": [],
     "Hungary": [],
-    "Romania": [],
+    "Romania": [
+      {
+        "id": "e8785377963f51d7fb89",
+        "date": "2026-12-27",
+        "time": "2026-12-27T11:40:39+00:00",
+        "category": "drone",
+        "severity": "low",
+        "title": "UPDATE Drone detectate de radar în spațiul aerian al Republicii Moldova și în cel ucrainean / Avioane F-16 au decolat de la Baza 86 Aeriană Fetești / Aeronavele au trecut în regim de zbor supersonic deasupra Focșaniului / Apeluri la 112 în urma zgomotelor puternice",
+        "source": "G4Media",
+        "url": "https://www.g4media.ro/drona-detectata-de-radar-in-spatiul-aerian-al-republicii-moldova-avioane-f-16-ale-fortelor-aeriene-turce-au-decolat-de-la-baza-86-aeriana-fetesti-aeronavele-au-trecut-in-regim-de-zbor-supersonic-d.html",
+        "source_file": "local_events.geojson",
+        "classification_source": "security_classifier_compatible_local",
+        "actual_incident": true,
+        "risk_eligible": null,
+        "article_role": "incident",
+        "incident_family": "air",
+        "incident_subcategory": "drone",
+        "incident_subtype": "drone_detection",
+        "classification_confidence": 0.92,
+        "matched_rule_id": "AIR.DRONE.DETECTION",
+        "fingerprint_hash": "f3f00b2c25b00f987b95c7f8"
+      },
+      {
+        "id": "2987c8472c0d58a5da32",
+        "date": "2026-12-27",
+        "time": "2026-12-27T08:32:03+00:00",
+        "category": "drone",
+        "severity": "high",
+        "title": "Alertă la granița României. Trei drone au pătruns în spațiul aerian al Republicii Moldova. Fragmente au fost găsite pe un câmp",
+        "source": "Digi24",
+        "url": "https://www.digi24.ro/stiri/externe/alerta-la-granita-romaniei-trei-drone-au-patruns-in-spatiul-aerian-al-republicii-moldova-fragmente-au-fost-gasite-pe-un-camp-4095975",
+        "source_file": "local_events.geojson",
+        "classification_source": "security_classifier_compatible_local",
+        "actual_incident": true,
+        "risk_eligible": null,
+        "article_role": "incident",
+        "incident_family": "air",
+        "incident_subcategory": "drone",
+        "incident_subtype": "drone_strike",
+        "classification_confidence": 0.82,
+        "matched_rule_id": "AIR.DRONE.STRIKE",
+        "fingerprint_hash": "2582fb70ef4b82efcb0fbd47"
+      }
+    ],
     "Slovakia": [],
     "Poland": [
+      {
+        "id": "e059e02f06b7d9af7dd0",
+        "date": "2026-12-27",
+        "time": "2026-12-27T05:29:07+00:00",
+        "category": "drone",
+        "severity": "medium",
+        "title": "Pięć rzeczy, które warto dziś wiedzieć",
+        "source": "TVN24",
+        "url": "https://tvn24.pl/polska/piec-rzeczy-ktore-warto-dzis-wiedziec-najwazniejsze-informacje-27-grudnia-2026-roku-st9406488",
+        "source_file": "local_events.geojson",
+        "classification_source": "security_classifier_compatible_local",
+        "actual_incident": true,
+        "risk_eligible": null,
+        "article_role": "incident",
+        "incident_family": "air",
+        "incident_subcategory": "drone",
+        "incident_subtype": "drone_intrusion",
+        "classification_confidence": 0.82,
+        "matched_rule_id": "AIR.DRONE.INTRUSION",
+        "fingerprint_hash": "60b98bb72089c68db1ef4b95"
+      },
       {
         "id": "9774ccfc7d0db618e2c0",
         "date": "2026-12-26",
@@ -86,14 +154,14 @@
         "fingerprint_hash": "a5f1a51170284336cc638b66"
       },
       {
-        "id": "2fbc769c316ff270995f",
+        "id": "2ee853786ec305abbe49",
         "date": "2026-12-26",
         "time": "2026-12-26T19:21:31+00:00",
         "category": "drone",
         "severity": "high",
-        "title": "Orosz drón sértette meg a lengyel légteret",
-        "source": "24.hu",
-        "url": "https://24.hu/kulfold/2026/12/26/lengyelorszag-orosz-dron-legtersertes/",
+        "title": "Rosyjski bezzałogowiec naruszył polską przestrzeń powietrzną. Władysław Kosiniak-Kamysz: został znaleziony",
+        "source": "TVN24",
+        "url": "https://tvn24.pl/polska/rosyjski-bezzalogowiec-naruszyl-polska-przestrzen-powietrzna-st9406438",
         "source_file": "local_events.geojson",
         "classification_source": "security_classifier_compatible_local",
         "actual_incident": true,

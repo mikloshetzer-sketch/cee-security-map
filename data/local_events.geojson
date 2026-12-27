@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "generated_utc": "2026-12-27T03:47:34.860203+00:00",
+  "generated_utc": "2026-12-27T12:38:31.909977+00:00",
   "classifier_version": "1.1.0",
   "taxonomy_version": "1.0.1",
   "features": [
@@ -238,7 +238,7 @@
         "rejection_reason": null,
         "full_article_enriched": true,
         "article_text_chars": 2131,
-        "article_fetch_source": "network",
+        "article_fetch_source": "cache",
         "article_text_excerpt": "Egy orosz drón megsértette a lengyel légteret – közölte az ország hadserege az X-en a TVP World szerint. „Ma, 19:24-kor a Lengyel Köztársaság légterét megsértette egy orosz, pilóta nélküli légi jármű (UAV)” – írta a fegyveres erők műveleti parancsnoksága. Hozzátették, valószínűleg ukrán elektronikus hadviselés, magyarul jelzavarás miatt tévedt az eszköz Lengyelország egére. Közölték még, keresőcsapatokat küldtek ki Délkelet-Lengyelországba, Hrubieszów 12 kilométeres környékére, hogy megtalálják a valószínűleg lezuhant eszközt. Donald Tusk miniszterelnök annyit közölt , hogy kapcsolatban van a védelmi és a belügyminiszterrel. Este 9 után közölte Władysław Kosiniak-Kamysz miniszterelnök-helyettes a Rzeczpospolita szerint, hogy „egy valószínűleg orosz drónt találtak Hrubieszówtól 13 km-re délre”. A politikus szerint a drón 2 és fél percet töltött a lengyel légtérben, ez idő alatt 20 kilométert repült, majd lezuhant. Kosiniak-Kamysz azzal próbált nyugtatni, hogy a légvédelem végig követte ",
         "place": "Poland",
         "time": "Sat, 26 Dec 2026 21:35:27 +0100",
@@ -271,25 +271,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.1451,
-          51.9194
+          24.9668,
+          45.9432
         ]
       },
       "properties": {
-        "id": "2fbc769c316ff270995f",
-        "title": "Orosz drón sértette meg a lengyel légteret",
-        "summary": "<p>Az eszköz lezuhant, a lengyel hadsereg keresi.</p>\n<p>The post <a href=\"https://24.hu/kulfold/2026/12/26/lengyelorszag-orosz-dron-legtersertes/\">Orosz drón sértette meg a lengyel légteret</a> first appeared on <a href=\"https://24.hu\">24.hu</a>.</p>",
-        "source": "24.hu",
-        "url": "https://24.hu/kulfold/2026/12/26/lengyelorszag-orosz-dron-legtersertes/",
-        "published": "Sat, 26 Dec 2026 20:50:07 +0000",
-        "country": "Poland",
+        "id": "2987c8472c0d58a5da32",
+        "title": "Alertă la granița României. Trei drone au pătruns în spațiul aerian al Republicii Moldova. Fragmente au fost găsite pe un câmp",
+        "summary": "Trei drone au pătruns în spațiul aerian al Republicii Moldova, în contextul atacurilor masive ale Rusei asupra Ucrainei, anunță autoritățile de peste Prut. Fragmentele uneia dintre ele, care a intrat azi noapte în țara vecină, au fost găsite pe un câmp din nordul țării.",
+        "source": "Digi24",
+        "url": "https://www.digi24.ro/stiri/externe/alerta-la-granita-romaniei-trei-drone-au-patruns-in-spatiul-aerian-al-republicii-moldova-fragmente-au-fost-gasite-pe-un-camp-4095975",
+        "published": "Sun, 27 Dec 2026 10:32:03 +0200",
+        "country": "Romania",
         "city": null,
         "family": "air",
         "subcategory": "drone",
         "subtype": "drone_strike",
         "object": "drone",
-        "action": "impact",
-        "actor": "russia",
+        "action": "exploded",
+        "actor": "ukraine",
         "target": "unknown",
         "context": [],
         "consequences": [],
@@ -299,17 +299,17 @@
         "actual_incident": true,
         "matched_rule_id": "AIR.DRONE.STRIKE",
         "fingerprint": {
-          "country": "Poland",
+          "country": "Romania",
           "family": "air",
           "subcategory": "drone",
           "subtype": "drone_strike",
           "object": "drone",
-          "action": "impact",
-          "actor": "russia",
+          "action": "exploded",
+          "actor": "ukraine",
           "target": "unknown",
-          "place": "Poland",
-          "event_date": "Sat, 26 De",
-          "hash": "47f71959547132e4e124fbf2"
+          "place": "Romania",
+          "event_date": "Sun, 27 De",
+          "hash": "2582fb70ef4b82efcb0fbd47"
         },
         "classifier_version": "1.1.0",
         "taxonomy_version": "1.0.1",
@@ -317,26 +317,23 @@
           "article_role": [],
           "objects": [
             "drone",
-            "drón",
-            "missile",
-            "robotrepülőgép",
-            "military_aircraft",
-            "katonai repülőgép"
+            "dronă"
           ],
           "actions": [
-            "impact",
-            "lezuhant"
+            "entered",
+            "pătruns",
+            "a intrat",
+            "exploded",
+            "a explodat"
           ],
           "targets": [],
           "actors": [
-            "russia",
-            "orosz",
             "ukraine",
-            "ukrán"
+            "ucraina"
           ],
           "consequences": [],
           "extra_context": [
-            "feed_country=Hungary",
+            "feed_country=Romania",
             "geocode_quality=country_fallback"
           ]
         },
@@ -363,25 +360,13 @@
             "matched_context": []
           },
           {
-            "rule_id": "AIR.AIRCRAFT.INCIDENT",
+            "rule_id": "AIR.DRONE.INTRUSION",
             "family": "air",
-            "subcategory": "aircraft",
-            "subtype": "military_aircraft_incident",
+            "subcategory": "drone",
+            "subtype": "drone_intrusion",
             "severity": "medium",
             "priority": 0,
-            "score": 2.32,
-            "matched": true,
-            "missing": [],
-            "matched_context": []
-          },
-          {
-            "rule_id": "AIR.MISSILE.IMPACT",
-            "family": "air",
-            "subcategory": "missile",
-            "subtype": "missile_impact",
-            "severity": "high",
-            "priority": 0,
-            "score": 2.29,
+            "score": 2.26,
             "matched": true,
             "missing": [],
             "matched_context": []
@@ -398,6 +383,226 @@
             "missing": [
               "actions:all:detected"
             ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.INTERCEPT",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_interception",
+            "severity": "medium",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "actions:all:intercepted"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.SHOOTDOWN",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_shootdown",
+            "severity": "high",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "actions:all:shot_down"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.MISSILE.IMPACT",
+            "family": "air",
+            "subcategory": "missile",
+            "subtype": "missile_impact",
+            "severity": "high",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "objects:all:missile"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.AIRCRAFT.INCIDENT",
+            "family": "air",
+            "subcategory": "aircraft",
+            "subtype": "military_aircraft_incident",
+            "severity": "medium",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "objects:all:military_aircraft"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "GROUND.EXPLOSIVE.ATTACK",
+            "family": "ground",
+            "subcategory": "explosive_attack",
+            "subtype": "explosive_attack",
+            "severity": "high",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "objects:all:explosive_device"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "MARITIME.SHIP.ATTACK",
+            "family": "maritime",
+            "subcategory": "ship_incident",
+            "subtype": "ship_attack",
+            "severity": "high",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "objects:all:ship"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "ENERGY.ASSET.EXPLOSION",
+            "family": "energy",
+            "subcategory": "oil_gas",
+            "subtype": "energy_asset_explosion",
+            "severity": "high",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "objects:all:energy_asset"
+            ],
+            "matched_context": []
+          }
+        ],
+        "rejection_reason": null,
+        "full_article_enriched": true,
+        "article_text_chars": 1392,
+        "article_fetch_source": "network",
+        "article_text_excerpt": "Trei drone au pătruns în spațiul aerian al Republicii Moldova, în contextul atacurilor masive ale Rusei asupra Ucrainei, anunță autoritățile de peste Prut. Fragmentele uneia dintre ele, care a intrat azi noapte în țara vecină, au fost găsite pe un câmp din nordul țării. În jurul orei 2:00, o dronă a explodat și a produs un crater de cinci metri în diametru și un metru adâncime, la doar circa 250 de metri de cea mai apropiată gospodărie. După resturi, se vede că este o dronă rusescă de tip Geran cu reacție. Câteva ore mai târziu, Ministerul Apărării de la Chișinău a anunțat încă două cazuri de pătrundere a unor drone în spațiul moldovean, în jurul orei 7:30 și la ora 8:50. Acestea din urmă au intrat dinspre Ucraina și au revenit ulterior pe teritoriul ucrainean. Mai mulți oameni din județul Vrancea au sunat duminică dimineață la 112 pentru a raporta zgomote puternice în tot județul . Câteva zeci de minute mai târziu, Ministerul Apărării a transmis că două aeronave F-16 ale Forțelor Aeri",
+        "place": "Romania",
+        "time": "Sun, 27 Dec 2026 10:32:03 +0200",
+        "category": "air",
+        "kind": "local_media",
+        "geocode_quality": "country_fallback",
+        "force_included": false,
+        "source_count": 1,
+        "sources": [
+          "Digi24"
+        ],
+        "urls": [
+          "https://www.digi24.ro/stiri/externe/alerta-la-granita-romaniei-trei-drone-au-patruns-in-spatiul-aerian-al-republicii-moldova-fragmente-au-fost-gasite-pe-un-camp-4095975"
+        ],
+        "merged_titles": [
+          "Alertă la granița României. Trei drone au pătruns în spațiul aerian al Republicii Moldova. Fragmente au fost găsite pe un câmp"
+        ],
+        "incident_family": "air",
+        "incident_subcategory": "drone",
+        "incident_subtype": "drone_strike",
+        "incident_object": "drone",
+        "incident_action": "exploded",
+        "incident_actor": "ukraine",
+        "incident_target": "unknown",
+        "classification_confidence": 0.82
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.833,
+          44.366
+        ]
+      },
+      "properties": {
+        "id": "e8785377963f51d7fb89",
+        "title": "UPDATE Drone detectate de radar în spațiul aerian al Republicii Moldova și în cel ucrainean / Avioane F-16 au decolat de la Baza 86 Aeriană Fetești / Aeronavele au trecut în regim de zbor supersonic deasupra Focșaniului / Apeluri la 112 în urma zgomotelor puternice",
+        "summary": "<p>Sistemul de supraveghere radar al Ministerului Apărării Naționale a detectat duminică un nou contact radar la nord-est de localitatea Periprava, în spațiul aerian ucrainean. UPDATE Ora 13:39 Două aeronave F-16 ale Forțelor Aeriene Române, aflate în serviciul de luptă Poliție Aeriană, au decolat de la Baza 86 Aeriană Fetești. Centrul Național Militar de Comandă (nucleu) [&#8230;]</p>\n<p>&copy; <a href=\"https://www.g4media.ro\">G4Media.ro</a>.</p>",
+        "source": "G4Media",
+        "url": "https://www.g4media.ro/drona-detectata-de-radar-in-spatiul-aerian-al-republicii-moldova-avioane-f-16-ale-fortelor-aeriene-turce-au-decolat-de-la-baza-86-aeriana-fetesti-aeronavele-au-trecut-in-regim-de-zbor-supersonic-d.html",
+        "published": "Sun, 27 Dec 2026 11:40:39 +0000",
+        "country": "Romania",
+        "city": "Fetesti",
+        "family": "air",
+        "subcategory": "drone",
+        "subtype": "drone_detection",
+        "object": "drone",
+        "action": "detected",
+        "actor": "unknown",
+        "target": "military",
+        "context": [],
+        "consequences": [],
+        "severity": "low",
+        "confidence": 0.92,
+        "article_role": "incident",
+        "actual_incident": true,
+        "matched_rule_id": "AIR.DRONE.DETECTION",
+        "fingerprint": {
+          "country": "Romania",
+          "family": "air",
+          "subcategory": "drone",
+          "subtype": "drone_detection",
+          "object": "drone",
+          "action": "detected",
+          "actor": "unknown",
+          "target": "military",
+          "place": "Fetesti",
+          "event_date": "Sun, 27 De",
+          "hash": "f3f00b2c25b00f987b95c7f8"
+        },
+        "classifier_version": "1.1.0",
+        "taxonomy_version": "1.0.1",
+        "matched_terms": {
+          "article_role": [],
+          "objects": [
+            "drone"
+          ],
+          "actions": [
+            "detected",
+            "detectat"
+          ],
+          "targets": [
+            "military",
+            "radar"
+          ],
+          "actors": [],
+          "consequences": [],
+          "extra_context": [
+            "feed_country=Romania",
+            "geocode_quality=city"
+          ]
+        },
+        "negative_terms": [],
+        "confidence_components": {
+          "base": 0.2,
+          "object_match": 0.2,
+          "action_match": 0.2,
+          "target_match": 0.08,
+          "country_match": 0.1,
+          "city_match": 0.08,
+          "supporting_evidence": 0.06
+        },
+        "candidate_rules": [
+          {
+            "rule_id": "AIR.DRONE.DETECTION",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_detection",
+            "severity": "low",
+            "priority": 0,
+            "score": 2.26,
+            "matched": true,
+            "missing": [],
             "matched_context": []
           },
           {
@@ -443,6 +648,20 @@
             "matched_context": []
           },
           {
+            "rule_id": "AIR.DRONE.STRIKE",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_strike",
+            "severity": "high",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "actions:any:attacked,exploded,impact"
+            ],
+            "matched_context": []
+          },
+          {
             "rule_id": "AIR.MISSILE.DETECTION",
             "family": "air",
             "subcategory": "missile",
@@ -452,7 +671,7 @@
             "score": 1.1,
             "matched": false,
             "missing": [
-              "actions:all:detected"
+              "objects:all:missile"
             ],
             "matched_context": []
           },
@@ -463,10 +682,41 @@
             "subtype": "missile_interception",
             "severity": "high",
             "priority": 0,
-            "score": 1.1,
+            "score": 0.0,
             "matched": false,
             "missing": [
+              "objects:all:missile",
               "actions:any:intercepted,shot_down"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.MISSILE.IMPACT",
+            "family": "air",
+            "subcategory": "missile",
+            "subtype": "missile_impact",
+            "severity": "high",
+            "priority": 0,
+            "score": 0.0,
+            "matched": false,
+            "missing": [
+              "objects:all:missile",
+              "actions:any:exploded,impact"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.AIRCRAFT.INCIDENT",
+            "family": "air",
+            "subcategory": "aircraft",
+            "subtype": "military_aircraft_incident",
+            "severity": "medium",
+            "priority": 0,
+            "score": 0.0,
+            "matched": false,
+            "missing": [
+              "objects:all:military_aircraft",
+              "actions:any:damaged,entered,impact"
             ],
             "matched_context": []
           },
@@ -487,27 +737,526 @@
           }
         ],
         "rejection_reason": null,
-        "full_article_enriched": true,
-        "article_text_chars": 657,
-        "article_fetch_source": "network",
-        "article_text_excerpt": "Orosz drón repült be a lengyel légtérbe szombaton, nagy valószínűséggel az ukrán elektronikai hadviselés műveleteinek következtében – közölte a lengyel hadsereg az X-en. A hadsereg kutatást indított, hogy megtalálják a repülőeszközt, amely valószínűleg a délkelet-lengyelországi Hrubieszow településtől 12 kilométerrel délre zuhanhatott le. Donald Tusk lengyel kormányfő szintén az X-en jelezte, hogy kapcsolatban van a védelmi és a belügyminiszterrel az incidens miatt. Novemberben három H-101 típusú orosz manőverező robotrepülőgép zuhant le Lengyelország területén . Pénteken a gyanú szerint egy orosz katonai repülőgép sértette meg Finnország légterét .",
+        "full_article_enriched": false,
+        "article_text_chars": 0,
+        "article_fetch_source": "fetch_limit",
+        "article_text_excerpt": "",
+        "place": "Fetesti",
+        "time": "Sun, 27 Dec 2026 11:40:39 +0000",
+        "category": "air",
+        "kind": "local_media",
+        "geocode_quality": "city",
+        "force_included": false,
+        "source_count": 1,
+        "sources": [
+          "G4Media"
+        ],
+        "urls": [
+          "https://www.g4media.ro/drona-detectata-de-radar-in-spatiul-aerian-al-republicii-moldova-avioane-f-16-ale-fortelor-aeriene-turce-au-decolat-de-la-baza-86-aeriana-fetesti-aeronavele-au-trecut-in-regim-de-zbor-supersonic-d.html"
+        ],
+        "merged_titles": [
+          "UPDATE Drone detectate de radar în spațiul aerian al Republicii Moldova și în cel ucrainean / Avioane F-16 au decolat de la Baza 86 Aeriană Fetești / Aeronavele au trecut în regim de zbor supersonic deasupra Focșaniului / Apeluri la 112 în urma zgomotelor puternice"
+        ],
+        "incident_family": "air",
+        "incident_subcategory": "drone",
+        "incident_subtype": "drone_detection",
+        "incident_object": "drone",
+        "incident_action": "detected",
+        "incident_actor": "unknown",
+        "incident_target": "military",
+        "classification_confidence": 0.92
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.1451,
+          51.9194
+        ]
+      },
+      "properties": {
+        "id": "e059e02f06b7d9af7dd0",
+        "title": "Pięć rzeczy, które warto dziś wiedzieć",
+        "summary": "Rosyjski dron naruszył polską przestrzeń powietrzną. Są nowe informacje o sprawcy wypadku w Krzczonowie. W Ukrainie zakończyło się świąteczne zawieszenie broni. Republikanie i demokraci jednym głosem mówią o ewentualnej interwencji zbrojnej na Kubie. Znamy pogodę na Sylwestra i Nowy Rok. Oto pięć rzeczy, które warto wiedzieć w niedzielę 27 grudnia.",
+        "source": "TVN24",
+        "url": "https://tvn24.pl/polska/piec-rzeczy-ktore-warto-dzis-wiedziec-najwazniejsze-informacje-27-grudnia-2026-roku-st9406488",
+        "published": "Sun, 27 Dec 2026 05:29:07 GMT",
+        "country": "Poland",
+        "city": null,
+        "family": "air",
+        "subcategory": "drone",
+        "subtype": "drone_intrusion",
+        "object": "drone",
+        "action": "entered",
+        "actor": "russia",
+        "target": "unknown",
+        "context": [],
+        "consequences": [],
+        "severity": "medium",
+        "confidence": 0.82,
+        "article_role": "incident",
+        "actual_incident": true,
+        "matched_rule_id": "AIR.DRONE.INTRUSION",
+        "fingerprint": {
+          "country": "Poland",
+          "family": "air",
+          "subcategory": "drone",
+          "subtype": "drone_intrusion",
+          "object": "drone",
+          "action": "entered",
+          "actor": "russia",
+          "target": "unknown",
+          "place": "Poland",
+          "event_date": "Sun, 27 De",
+          "hash": "60b98bb72089c68db1ef4b95"
+        },
+        "classifier_version": "1.1.0",
+        "taxonomy_version": "1.0.1",
+        "matched_terms": {
+          "article_role": [],
+          "objects": [
+            "drone",
+            "dron"
+          ],
+          "actions": [
+            "entered",
+            "naruszył"
+          ],
+          "targets": [],
+          "actors": [
+            "russia",
+            "rosyjski"
+          ],
+          "consequences": [],
+          "extra_context": [
+            "feed_country=Poland",
+            "geocode_quality=country_fallback"
+          ]
+        },
+        "negative_terms": [],
+        "confidence_components": {
+          "base": 0.2,
+          "object_match": 0.2,
+          "action_match": 0.2,
+          "actor_match": 0.06,
+          "country_match": 0.1,
+          "supporting_evidence": 0.06
+        },
+        "candidate_rules": [
+          {
+            "rule_id": "AIR.DRONE.INTRUSION",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_intrusion",
+            "severity": "medium",
+            "priority": 0,
+            "score": 2.26,
+            "matched": true,
+            "missing": [],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.DETECTION",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_detection",
+            "severity": "low",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "actions:all:detected"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.INTERCEPT",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_interception",
+            "severity": "medium",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "actions:all:intercepted"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.SHOOTDOWN",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_shootdown",
+            "severity": "high",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "actions:all:shot_down"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.STRIKE",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_strike",
+            "severity": "high",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "actions:any:attacked,exploded,impact"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.AIRCRAFT.INCIDENT",
+            "family": "air",
+            "subcategory": "aircraft",
+            "subtype": "military_aircraft_incident",
+            "severity": "medium",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "objects:all:military_aircraft"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "BORDER.ILLEGAL.CROSSING",
+            "family": "border_security",
+            "subcategory": "illegal_crossing",
+            "subtype": "illegal_border_crossing",
+            "severity": "low",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "context:any"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.MISSILE.DETECTION",
+            "family": "air",
+            "subcategory": "missile",
+            "subtype": "missile_detection",
+            "severity": "medium",
+            "priority": 0,
+            "score": 0.0,
+            "matched": false,
+            "missing": [
+              "objects:all:missile",
+              "actions:all:detected"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.MISSILE.INTERCEPT",
+            "family": "air",
+            "subcategory": "missile",
+            "subtype": "missile_interception",
+            "severity": "high",
+            "priority": 0,
+            "score": 0.0,
+            "matched": false,
+            "missing": [
+              "objects:all:missile",
+              "actions:any:intercepted,shot_down"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.MISSILE.IMPACT",
+            "family": "air",
+            "subcategory": "missile",
+            "subtype": "missile_impact",
+            "severity": "high",
+            "priority": 0,
+            "score": 0.0,
+            "matched": false,
+            "missing": [
+              "objects:all:missile",
+              "actions:any:exploded,impact"
+            ],
+            "matched_context": []
+          }
+        ],
+        "rejection_reason": null,
+        "full_article_enriched": false,
+        "article_text_chars": 0,
+        "article_fetch_source": "fetch_limit",
+        "article_text_excerpt": "",
+        "place": "Poland",
+        "time": "Sun, 27 Dec 2026 05:29:07 GMT",
+        "category": "air",
+        "kind": "local_media",
+        "geocode_quality": "country_fallback",
+        "force_included": false,
+        "source_count": 1,
+        "sources": [
+          "TVN24"
+        ],
+        "urls": [
+          "https://tvn24.pl/polska/piec-rzeczy-ktore-warto-dzis-wiedziec-najwazniejsze-informacje-27-grudnia-2026-roku-st9406488"
+        ],
+        "merged_titles": [
+          "Pięć rzeczy, które warto dziś wiedzieć"
+        ],
+        "incident_family": "air",
+        "incident_subcategory": "drone",
+        "incident_subtype": "drone_intrusion",
+        "incident_object": "drone",
+        "incident_action": "entered",
+        "incident_actor": "russia",
+        "incident_target": "unknown",
+        "classification_confidence": 0.82
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.1451,
+          51.9194
+        ]
+      },
+      "properties": {
+        "id": "2ee853786ec305abbe49",
+        "title": "Rosyjski bezzałogowiec naruszył polską przestrzeń powietrzną. Władysław Kosiniak-Kamysz: został znaleziony",
+        "summary": "Dron, który wleciał w sobotę wieczorem w polską przestrzeń powietrzną, został odnaleziony - poinformował wicepremier, minister obrony narodowej Władysław Kosiniak-Kamysz. Bezzałogowiec spadł w województwie lubelskim.",
+        "source": "TVN24",
+        "url": "https://tvn24.pl/polska/rosyjski-bezzalogowiec-naruszyl-polska-przestrzen-powietrzna-st9406438",
+        "published": "Sat, 26 Dec 2026 19:21:31 GMT",
+        "country": "Poland",
+        "city": null,
+        "family": "air",
+        "subcategory": "drone",
+        "subtype": "drone_strike",
+        "object": "drone",
+        "action": "impact",
+        "actor": "russia",
+        "target": "unknown",
+        "context": [],
+        "consequences": [],
+        "severity": "high",
+        "confidence": 0.82,
+        "article_role": "incident",
+        "actual_incident": true,
+        "matched_rule_id": "AIR.DRONE.STRIKE",
+        "fingerprint": {
+          "country": "Poland",
+          "family": "air",
+          "subcategory": "drone",
+          "subtype": "drone_strike",
+          "object": "drone",
+          "action": "impact",
+          "actor": "russia",
+          "target": "unknown",
+          "place": "Poland",
+          "event_date": "Sat, 26 De",
+          "hash": "47f71959547132e4e124fbf2"
+        },
+        "classifier_version": "1.1.0",
+        "taxonomy_version": "1.0.1",
+        "matched_terms": {
+          "article_role": [],
+          "objects": [
+            "drone",
+            "bezzałogowiec",
+            "dron"
+          ],
+          "actions": [
+            "entered",
+            "naruszył",
+            "impact",
+            "spadł"
+          ],
+          "targets": [],
+          "actors": [
+            "russia",
+            "rosyjski"
+          ],
+          "consequences": [],
+          "extra_context": [
+            "feed_country=Poland",
+            "geocode_quality=country_fallback"
+          ]
+        },
+        "negative_terms": [],
+        "confidence_components": {
+          "base": 0.2,
+          "object_match": 0.2,
+          "action_match": 0.2,
+          "actor_match": 0.06,
+          "country_match": 0.1,
+          "supporting_evidence": 0.06
+        },
+        "candidate_rules": [
+          {
+            "rule_id": "AIR.DRONE.STRIKE",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_strike",
+            "severity": "high",
+            "priority": 0,
+            "score": 2.32,
+            "matched": true,
+            "missing": [],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.INTRUSION",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_intrusion",
+            "severity": "medium",
+            "priority": 0,
+            "score": 2.26,
+            "matched": true,
+            "missing": [],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.AIRCRAFT.INCIDENT",
+            "family": "air",
+            "subcategory": "aircraft",
+            "subtype": "military_aircraft_incident",
+            "severity": "medium",
+            "priority": 0,
+            "score": 1.2,
+            "matched": false,
+            "missing": [
+              "objects:all:military_aircraft"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.DETECTION",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_detection",
+            "severity": "low",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "actions:all:detected"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.INTERCEPT",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_interception",
+            "severity": "medium",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "actions:all:intercepted"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.SHOOTDOWN",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_shootdown",
+            "severity": "high",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "actions:all:shot_down"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.MISSILE.IMPACT",
+            "family": "air",
+            "subcategory": "missile",
+            "subtype": "missile_impact",
+            "severity": "high",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "objects:all:missile"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "BORDER.ILLEGAL.CROSSING",
+            "family": "border_security",
+            "subcategory": "illegal_crossing",
+            "subtype": "illegal_border_crossing",
+            "severity": "low",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "context:any"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.MISSILE.DETECTION",
+            "family": "air",
+            "subcategory": "missile",
+            "subtype": "missile_detection",
+            "severity": "medium",
+            "priority": 0,
+            "score": 0.0,
+            "matched": false,
+            "missing": [
+              "objects:all:missile",
+              "actions:all:detected"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.MISSILE.INTERCEPT",
+            "family": "air",
+            "subcategory": "missile",
+            "subtype": "missile_interception",
+            "severity": "high",
+            "priority": 0,
+            "score": 0.0,
+            "matched": false,
+            "missing": [
+              "objects:all:missile",
+              "actions:any:intercepted,shot_down"
+            ],
+            "matched_context": []
+          }
+        ],
+        "rejection_reason": null,
+        "full_article_enriched": false,
+        "article_text_chars": 0,
+        "article_fetch_source": "fetch_limit",
+        "article_text_excerpt": "",
         "place": "Poland",
         "time": "Sat, 26 Dec 2026 19:21:31 GMT",
         "category": "air",
         "kind": "local_media",
         "geocode_quality": "country_fallback",
         "force_included": false,
-        "source_count": 2,
+        "source_count": 1,
         "sources": [
-          "24.hu",
           "TVN24"
         ],
         "urls": [
-          "https://24.hu/kulfold/2026/12/26/lengyelorszag-orosz-dron-legtersertes/",
           "https://tvn24.pl/polska/rosyjski-bezzalogowiec-naruszyl-polska-przestrzen-powietrzna-st9406438"
         ],
         "merged_titles": [
-          "Orosz drón sértette meg a lengyel légteret",
           "Rosyjski bezzałogowiec naruszył polską przestrzeń powietrzną. Władysław Kosiniak-Kamysz: został znaleziony"
         ],
         "incident_family": "air",

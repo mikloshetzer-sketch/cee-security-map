@@ -12,6 +12,60 @@
       },
       "properties": {
         "source": "DIRECT_FEED",
+        "feed_name": "Telex Belföld",
+        "kind": "news_direct",
+        "type": "News",
+        "time": "2026-12-26T20:35:27Z",
+        "title": "Orosz drón hatolt be a lengyel légtérbe, majd lezuhant",
+        "description": "Hrubieszów településtől nem messze esett le az orosz eszköz, előtte riadóztatták a lakosságot is.",
+        "url": "https://telex.hu/kulfold/2026/12/26/orosz-dron-lengyel-legter-lezuhant-orosz-ukran-haboru",
+        "country_hint": "Poland",
+        "relation_hits": [],
+        "category": "air",
+        "impact_mult": 1.0,
+        "incident_family": "air",
+        "incident_subcategory": "drone",
+        "incident_subtype": "drone_strike",
+        "incident_object": "drone",
+        "incident_action": "impact",
+        "incident_actor": "russia",
+        "incident_target": "unknown",
+        "severity": "high",
+        "classification_confidence": 0.82,
+        "matched_rule_id": "AIR.DRONE.STRIKE",
+        "article_role": "incident",
+        "actual_incident": true,
+        "risk_eligible": true,
+        "fingerprint": {
+          "country": "Poland",
+          "family": "air",
+          "subcategory": "drone",
+          "subtype": "drone_strike",
+          "object": "drone",
+          "action": "impact",
+          "actor": "russia",
+          "target": "unknown",
+          "place": "Poland",
+          "event_date": "2026-12-26",
+          "hash": "fb8eac93be44a4fb1c179f13"
+        },
+        "classification_source": "security_classifier",
+        "classifier_version": "1.1.0",
+        "taxonomy_version": "1.0.1",
+        "rejection_reason": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.15,
+          52.1
+        ]
+      },
+      "properties": {
+        "source": "DIRECT_FEED",
         "feed_name": "The Guardian Europe",
         "kind": "news_direct",
         "type": "News",
@@ -228,119 +282,6 @@
           "place": "Hungary",
           "event_date": "2026-12-21",
           "hash": "5b98bbdd39bf6a3d3e1a8dc2"
-        },
-        "classification_source": "security_classifier",
-        "classifier_version": "1.1.0",
-        "taxonomy_version": "1.0.1",
-        "rejection_reason": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.1,
-          44.43
-        ]
-      },
-      "properties": {
-        "source": "DIRECT_FEED",
-        "feed_name": "DW Top Stories",
-        "kind": "news_direct",
-        "type": "News",
-        "time": "2026-12-19T16:48:00Z",
-        "title": "Romania says Russia is targeting ships in Black Sea drone attacks",
-        "description": "Romania accuses Russia of targeting three merchant ships in Black Sea drone attacks, setting one vessel ablaze. An F-16 fighter jet also shot down a drone in Romanian airspace amid rising tensions.",
-        "url": "https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-xml-mrss",
-        "country_hint": "Romania",
-        "relation_hits": [
-          "Russia",
-          "Black Sea"
-        ],
-        "category": "air",
-        "impact_mult": 1.2400000000000002,
-        "incident_family": "air",
-        "incident_subcategory": "drone",
-        "incident_subtype": "drone_shootdown",
-        "incident_object": "drone",
-        "incident_action": "shot_down",
-        "incident_actor": "russia",
-        "incident_target": "unknown",
-        "severity": "high",
-        "classification_confidence": 0.82,
-        "matched_rule_id": "AIR.DRONE.SHOOTDOWN",
-        "article_role": "incident",
-        "actual_incident": true,
-        "risk_eligible": true,
-        "fingerprint": {
-          "country": "Romania",
-          "family": "air",
-          "subcategory": "drone",
-          "subtype": "drone_shootdown",
-          "object": "drone",
-          "action": "shot_down",
-          "actor": "russia",
-          "target": "unknown",
-          "place": "Romania",
-          "event_date": "2026-12-19",
-          "hash": "ed28dca9fdeff4ca881b6039"
-        },
-        "classification_source": "security_classifier",
-        "classifier_version": "1.1.0",
-        "taxonomy_version": "1.0.1",
-        "rejection_reason": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          25.9,
-          54.3
-        ]
-      },
-      "properties": {
-        "source": "DIRECT_FEED",
-        "feed_name": "DW Top Stories",
-        "kind": "news_direct",
-        "type": "News",
-        "time": "2026-12-19T15:37:00Z",
-        "title": "Lithuania: Parked Ryanair jet hit by cigarette-smuggling balloon",
-        "description": "Local authorities said boxes of cigarettes carried by balloons that came from Belarus hit a parked plane at Kaunas airport. Ryanair said the plane was not damaged.",
-        "url": "https://www.dw.com/en/lithuania-parked-ryanair-jet-hit-by-cigarette-smuggling-balloon/a-80266622?maca=en-rss-en-all-1573-xml-mrss",
-        "country_hint": "Lithuania",
-        "relation_hits": [
-          "Belarus"
-        ],
-        "category": "maritime",
-        "impact_mult": 1.12,
-        "incident_family": "maritime",
-        "incident_subcategory": "port_security",
-        "incident_subtype": "port_disruption",
-        "incident_object": "critical_infrastructure",
-        "incident_action": "damaged",
-        "incident_actor": "belarus",
-        "incident_target": "transport",
-        "severity": "medium",
-        "classification_confidence": 0.9,
-        "matched_rule_id": "MARITIME.PORT.DISRUPTION",
-        "article_role": "incident",
-        "actual_incident": true,
-        "risk_eligible": true,
-        "fingerprint": {
-          "country": "Lithuania",
-          "family": "maritime",
-          "subcategory": "port_security",
-          "subtype": "port_disruption",
-          "object": "critical_infrastructure",
-          "action": "damaged",
-          "actor": "belarus",
-          "target": "transport",
-          "place": "Lithuania",
-          "event_date": "2026-12-19",
-          "hash": "8bac777cdd2bfcfdae3b1072"
         },
         "classification_source": "security_classifier",
         "classifier_version": "1.1.0",

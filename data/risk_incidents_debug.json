@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-26T12:21:59.325730+00:00",
+  "generated_utc": "2026-12-27T03:47:41.263710+00:00",
   "purpose": "Exact validated incident records admitted to cee_country_risk_v2.",
   "model": "cee_country_risk_v2",
   "window_days": 7,
   "totals": {
-    "incident_count": 1,
-    "local_event_count": 1,
+    "incident_count": 3,
+    "local_event_count": 3,
     "crossborder_event_count": 0
   },
   "country_summary": {
@@ -30,9 +30,13 @@
       "source_files": {}
     },
     "Poland": {
-      "incident_count": 0,
-      "category_counts": {},
-      "source_files": {}
+      "incident_count": 2,
+      "category_counts": {
+        "drone": 2
+      },
+      "source_files": {
+        "local_events.geojson": 2
+      }
     },
     "Lithuania": {
       "incident_count": 0,
@@ -59,7 +63,50 @@
     "Hungary": [],
     "Romania": [],
     "Slovakia": [],
-    "Poland": [],
+    "Poland": [
+      {
+        "id": "9774ccfc7d0db618e2c0",
+        "date": "2026-12-26",
+        "time": "2026-12-26T20:35:27+00:00",
+        "category": "drone",
+        "severity": "high",
+        "title": "Orosz drón hatolt be a lengyel légtérbe, majd lezuhant",
+        "source": "Telex",
+        "url": "https://telex.hu/kulfold/2026/12/26/orosz-dron-lengyel-legter-lezuhant-orosz-ukran-haboru",
+        "source_file": "local_events.geojson",
+        "classification_source": "security_classifier_compatible_local",
+        "actual_incident": true,
+        "risk_eligible": null,
+        "article_role": "incident",
+        "incident_family": "air",
+        "incident_subcategory": "drone",
+        "incident_subtype": "drone_strike",
+        "classification_confidence": 0.9,
+        "matched_rule_id": "AIR.DRONE.STRIKE",
+        "fingerprint_hash": "a5f1a51170284336cc638b66"
+      },
+      {
+        "id": "2fbc769c316ff270995f",
+        "date": "2026-12-26",
+        "time": "2026-12-26T19:21:31+00:00",
+        "category": "drone",
+        "severity": "high",
+        "title": "Orosz drón sértette meg a lengyel légteret",
+        "source": "24.hu",
+        "url": "https://24.hu/kulfold/2026/12/26/lengyelorszag-orosz-dron-legtersertes/",
+        "source_file": "local_events.geojson",
+        "classification_source": "security_classifier_compatible_local",
+        "actual_incident": true,
+        "risk_eligible": null,
+        "article_role": "incident",
+        "incident_family": "air",
+        "incident_subcategory": "drone",
+        "incident_subtype": "drone_strike",
+        "classification_confidence": 0.82,
+        "matched_rule_id": "AIR.DRONE.STRIKE",
+        "fingerprint_hash": "47f71959547132e4e124fbf2"
+      }
+    ],
     "Lithuania": [],
     "Latvia": [],
     "Estonia": [

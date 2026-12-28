@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-27T21:56:40.793780+00:00",
+  "generated_utc": "2026-12-28T04:10:39.924418+00:00",
   "purpose": "Exact validated incident records admitted to cee_country_risk_v2.",
   "model": "cee_country_risk_v2",
   "window_days": 7,
   "totals": {
-    "incident_count": 8,
-    "local_event_count": 8,
+    "incident_count": 7,
+    "local_event_count": 7,
     "crossborder_event_count": 0
   },
   "country_summary": {
@@ -39,13 +39,9 @@
       "source_files": {}
     },
     "Poland": {
-      "incident_count": 1,
-      "category_counts": {
-        "drone": 1
-      },
-      "source_files": {
-        "local_events.geojson": 1
-      }
+      "incident_count": 0,
+      "category_counts": {},
+      "source_files": {}
     },
     "Lithuania": {
       "incident_count": 0,
@@ -200,29 +196,7 @@
       }
     ],
     "Slovakia": [],
-    "Poland": [
-      {
-        "id": "b5443bfc9979bb101dfd",
-        "date": "2026-12-27",
-        "time": "2026-12-27T20:17:07+00:00",
-        "category": "drone",
-        "severity": "high",
-        "title": "Drona rusească prăbușită în Polonia este, cel mai probabil, de tip Geran-5, anunță procurorii polonezi",
-        "source": "Digi24",
-        "url": "https://www.digi24.ro/stiri/externe/ue/drona-ruseasca-prabusita-in-polonia-este-cel-mai-probabil-de-tip-geran-5-anunta-procurorii-polonezi-4096687",
-        "source_file": "local_events.geojson",
-        "classification_source": "security_classifier_compatible_local",
-        "actual_incident": true,
-        "risk_eligible": null,
-        "article_role": "incident",
-        "incident_family": "air",
-        "incident_subcategory": "drone",
-        "incident_subtype": "drone_strike",
-        "classification_confidence": 0.84,
-        "matched_rule_id": "AIR.DRONE.STRIKE",
-        "fingerprint_hash": "53fce242dc21e69c0118834e"
-      }
-    ],
+    "Poland": [],
     "Lithuania": [],
     "Latvia": [],
     "Estonia": [

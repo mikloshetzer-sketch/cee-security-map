@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-27T21:56:40.793205+00:00",
+  "generated_utc": "2026-12-28T04:10:39.923449+00:00",
   "country_scores": {
     "Czech Republic": {
       "normalized": 0.0,
@@ -30,13 +30,13 @@
       }
     },
     "Hungary": {
-      "normalized": 3.544,
+      "normalized": 3.443,
       "overall": "elevated",
       "confidence": "medium",
       "confidence_value": 0.515,
       "dimensions": {
-        "incident_pressure": 4.032,
-        "military_drone": 3.846,
+        "incident_pressure": 3.895,
+        "military_drone": 3.548,
         "cyber": 0.0,
         "infrastructure": 3.769,
         "crossborder": 0.0,
@@ -63,13 +63,13 @@
       }
     },
     "Romania": {
-      "normalized": 3.723,
+      "normalized": 3.617,
       "overall": "elevated",
       "confidence": "medium",
       "confidence_value": 0.465,
       "dimensions": {
-        "incident_pressure": 4.771,
-        "military_drone": 6.46,
+        "incident_pressure": 4.553,
+        "military_drone": 6.257,
         "cyber": 0.0,
         "infrastructure": 0.0,
         "crossborder": 0.0,
@@ -123,27 +123,23 @@
       }
     },
     "Poland": {
-      "normalized": 2.675,
-      "overall": "elevated",
+      "normalized": 0.0,
+      "overall": "insufficient_data",
       "confidence": "low",
-      "confidence_value": 0.355,
+      "confidence_value": 0.2,
       "dimensions": {
-        "incident_pressure": 2.727,
-        "military_drone": 4.286,
+        "incident_pressure": 0.0,
+        "military_drone": 0.0,
         "cyber": 0.0,
         "infrastructure": 0.0,
         "crossborder": 0.0,
-        "trend": 10.0
+        "trend": 0.0
       },
-      "drivers": [
-        "friss aktivitási trend",
-        "katonai és drónaktivitás",
-        "biztonsági incidensnyomás"
-      ],
-      "local_event_count": 1,
+      "drivers": [],
+      "local_event_count": 0,
       "infra_proximity_count": 0,
       "high_critical_infra_count": 0,
-      "evidence_status": "observed",
+      "evidence_status": "no_validated_evidence",
       "model": "cee_country_risk_v2",
       "weights": {
         "incident_pressure": 0.3,
@@ -246,8 +242,8 @@
     {
       "country": "Romania",
       "overall": "elevated",
-      "overall_score": 3.723,
-      "normalized": 3.723,
+      "overall_score": 3.617,
+      "normalized": 3.617,
       "confidence": "medium",
       "confidence_value": 0.465,
       "drivers": [
@@ -256,8 +252,8 @@
         "friss aktivitási trend"
       ],
       "dimensions": {
-        "incident_pressure": 4.771,
-        "military_drone": 6.46,
+        "incident_pressure": 4.553,
+        "military_drone": 6.257,
         "cyber": 0.0,
         "infrastructure": 0.0,
         "crossborder": 0.0,
@@ -267,8 +263,8 @@
     {
       "country": "Hungary",
       "overall": "elevated",
-      "overall_score": 3.544,
-      "normalized": 3.544,
+      "overall_score": 3.443,
+      "normalized": 3.443,
       "confidence": "medium",
       "confidence_value": 0.515,
       "drivers": [
@@ -278,31 +274,10 @@
         "kritikus infrastruktúra-kitettség"
       ],
       "dimensions": {
-        "incident_pressure": 4.032,
-        "military_drone": 3.846,
+        "incident_pressure": 3.895,
+        "military_drone": 3.548,
         "cyber": 0.0,
         "infrastructure": 3.769,
-        "crossborder": 0.0,
-        "trend": 10.0
-      }
-    },
-    {
-      "country": "Poland",
-      "overall": "elevated",
-      "overall_score": 2.675,
-      "normalized": 2.675,
-      "confidence": "low",
-      "confidence_value": 0.355,
-      "drivers": [
-        "friss aktivitási trend",
-        "katonai és drónaktivitás",
-        "biztonsági incidensnyomás"
-      ],
-      "dimensions": {
-        "incident_pressure": 2.727,
-        "military_drone": 4.286,
-        "cyber": 0.0,
-        "infrastructure": 0.0,
         "crossborder": 0.0,
         "trend": 10.0
       }
@@ -362,6 +337,23 @@
       }
     },
     {
+      "country": "Poland",
+      "overall": "insufficient_data",
+      "overall_score": 0.0,
+      "normalized": 0.0,
+      "confidence": "low",
+      "confidence_value": 0.2,
+      "drivers": [],
+      "dimensions": {
+        "incident_pressure": 0.0,
+        "military_drone": 0.0,
+        "cyber": 0.0,
+        "infrastructure": 0.0,
+        "crossborder": 0.0,
+        "trend": 0.0
+      }
+    },
+    {
       "country": "Lithuania",
       "overall": "insufficient_data",
       "overall_score": 0.0,
@@ -398,18 +390,18 @@
   ],
   "region": {
     "overall": "normal",
-    "overall_score": 1.393,
+    "overall_score": 1.033,
     "confidence": "low",
-    "confidence_value": 0.311,
+    "confidence_value": 0.292,
     "dimension_scores": {
-      "incident_pressure": 1.614,
-      "military_drone": 2.127,
+      "incident_pressure": 1.228,
+      "military_drone": 1.529,
       "cyber": 0.0,
       "infrastructure": 0.471,
       "crossborder": 0.0,
-      "trend": 4.129
+      "trend": 2.879
     },
-    "evidence_count": 8,
+    "evidence_count": 7,
     "evidence_status": "observed"
   },
   "model": {

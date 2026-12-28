@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-28T04:10:39.924418+00:00",
+  "generated_utc": "2026-12-28T15:24:50.109692+00:00",
   "purpose": "Exact validated incident records admitted to cee_country_risk_v2.",
   "model": "cee_country_risk_v2",
   "window_days": 7,
   "totals": {
-    "incident_count": 7,
-    "local_event_count": 7,
+    "incident_count": 2,
+    "local_event_count": 2,
     "crossborder_event_count": 0
   },
   "country_summary": {
@@ -15,23 +15,14 @@
       "source_files": {}
     },
     "Hungary": {
-      "incident_count": 3,
-      "category_counts": {
-        "drone": 1,
-        "infrastructure_disruption": 2
-      },
-      "source_files": {
-        "local_events.geojson": 3
-      }
+      "incident_count": 0,
+      "category_counts": {},
+      "source_files": {}
     },
     "Romania": {
-      "incident_count": 3,
-      "category_counts": {
-        "drone": 3
-      },
-      "source_files": {
-        "local_events.geojson": 3
-      }
+      "incident_count": 0,
+      "category_counts": {},
+      "source_files": {}
     },
     "Slovakia": {
       "incident_count": 0,
@@ -39,9 +30,13 @@
       "source_files": {}
     },
     "Poland": {
-      "incident_count": 0,
-      "category_counts": {},
-      "source_files": {}
+      "incident_count": 1,
+      "category_counts": {
+        "drone": 1
+      },
+      "source_files": {
+        "local_events.geojson": 1
+      }
     },
     "Lithuania": {
       "incident_count": 0,
@@ -65,138 +60,32 @@
   },
   "countries": {
     "Czech Republic": [],
-    "Hungary": [
-      {
-        "id": "318a224daddd3dc0f542",
-        "date": "2026-12-27",
-        "time": "2026-12-27T15:59:00+00:00",
-        "category": "drone",
-        "severity": "high",
-        "title": "Robbanást véltek hallani a helyiek Magyarország szomszédjában: vadászgépeket kellett riasztani egy gyanús célpont miatt",
-        "source": "Portfolio",
-        "url": "https://www.portfolio.hu/global/20261227/robbanast-veltek-hallani-a-helyiek-magyarorszag-szomszedjaban-vadaszgepeket-kellett-riasztani-egy-gyanus-celpont-miatt-885817",
-        "source_file": "local_events.geojson",
-        "classification_source": "security_classifier_compatible_local",
-        "actual_incident": true,
-        "risk_eligible": null,
-        "article_role": "incident",
-        "incident_family": "air",
-        "incident_subcategory": "drone",
-        "incident_subtype": "drone_strike",
-        "classification_confidence": 0.98,
-        "matched_rule_id": "AIR.DRONE.STRIKE",
-        "fingerprint_hash": "bee7a20c71af0d41ee4d259b"
-      },
-      {
-        "id": "a4efbf8cc9c36615e4d4",
-        "date": "2026-12-27",
-        "time": "2026-12-27T14:57:00+00:00",
-        "category": "infrastructure_disruption",
-        "severity": "medium",
-        "title": "Megadta magát a vezeték, leállt a vízszolgáltatás: már dolgoznak a szakemberek, de kora estig tarthat a fennakadás",
-        "source": "Portfolio",
-        "url": "https://www.portfolio.hu/gazdasag/20261227/megadta-magat-a-vezetek-leallt-a-vizszolgaltatas-mar-dolgoznak-a-szakemberek-de-kora-estig-tarthat-a-fennakadas-885807",
-        "source_file": "local_events.geojson",
-        "classification_source": "security_classifier_compatible_local",
-        "actual_incident": true,
-        "risk_eligible": null,
-        "article_role": "incident",
-        "incident_family": "energy",
-        "incident_subcategory": "power_grid",
-        "incident_subtype": "energy_service_outage",
-        "classification_confidence": 0.92,
-        "matched_rule_id": "ENERGY.SERVICE.OUTAGE",
-        "fingerprint_hash": "f4eba660cf24b2fbe8dad286"
-      },
-      {
-        "id": "fd0331f4596665e748bb",
-        "date": "2026-12-27",
-        "time": "2026-12-27T14:31:00+00:00",
-        "category": "infrastructure_disruption",
-        "severity": "high",
-        "title": "Magyarország közelében is manipulálták az utasszállítók navigációját - Lehet, hogy az oroszok",
-        "source": "Portfolio",
-        "url": "https://www.portfolio.hu/global/20261227/magyarorszag-kozeleben-is-manipulaltak-az-utasszallitok-navigaciojat-lehet-hogy-az-oroszok-885805",
-        "source_file": "local_events.geojson",
-        "classification_source": "security_classifier_compatible_local",
-        "actual_incident": true,
-        "risk_eligible": null,
-        "article_role": "incident",
-        "incident_family": "critical_infrastructure",
-        "incident_subcategory": "public_services",
-        "incident_subtype": "critical_infrastructure_disruption",
-        "classification_confidence": 0.82,
-        "matched_rule_id": "CRITICAL.INFRASTRUCTURE.DISRUPTION",
-        "fingerprint_hash": "3877c635e4bf0f93e22eb643"
-      }
-    ],
-    "Romania": [
-      {
-        "id": "268eb632084172892288",
-        "date": "2026-12-27",
-        "time": "2026-12-27T20:56:55+00:00",
-        "category": "drone",
-        "severity": "high",
-        "title": "Ministrul Apărării a vizitat portul militar Tulcea și Farul de aterizare de la Sulina. Ce măsuri de securitate au fost analizate",
-        "source": "Digi24",
-        "url": "https://www.digi24.ro/stiri/actualitate/ministrul-apararii-a-vizitat-portul-militar-tulcea-si-farul-de-aterizare-de-la-sulina-ce-masuri-de-securitate-au-fost-analizate-4096485",
-        "source_file": "local_events.geojson",
-        "classification_source": "security_classifier_compatible_local",
-        "actual_incident": true,
-        "risk_eligible": null,
-        "article_role": "incident",
-        "incident_family": "air",
-        "incident_subcategory": "drone",
-        "incident_subtype": "drone_strike",
-        "classification_confidence": 0.9,
-        "matched_rule_id": "AIR.DRONE.STRIKE",
-        "fingerprint_hash": "1c153f0804c1c08a97cdd7cf"
-      },
-      {
-        "id": "e8785377963f51d7fb89",
-        "date": "2026-12-27",
-        "time": "2026-12-27T16:30:39+00:00",
-        "category": "drone",
-        "severity": "low",
-        "title": "UPDATE Drone detectate de radar în spațiul aerian al Republicii Moldova și în cel ucrainean / Populația din Tulcea, alertată / Avioane F-16 au decolat de la Baza 86 Aeriană Fetești / Aeronavele au trecut în regim de zbor supersonic deasupra Focșaniului",
-        "source": "G4Media",
-        "url": "https://www.g4media.ro/drona-detectata-de-radar-in-spatiul-aerian-al-republicii-moldova-avioane-f-16-ale-fortelor-aeriene-turce-au-decolat-de-la-baza-86-aeriana-fetesti-aeronavele-au-trecut-in-regim-de-zbor-supersonic-d.html",
-        "source_file": "local_events.geojson",
-        "classification_source": "security_classifier_compatible_local",
-        "actual_incident": true,
-        "risk_eligible": null,
-        "article_role": "incident",
-        "incident_family": "air",
-        "incident_subcategory": "drone",
-        "incident_subtype": "drone_detection",
-        "classification_confidence": 0.98,
-        "matched_rule_id": "AIR.DRONE.DETECTION",
-        "fingerprint_hash": "c13a97141db329210111b923"
-      },
-      {
-        "id": "a806a654af9c3c7d8fcd",
-        "date": "2026-12-27",
-        "time": "2026-12-27T13:40:41+00:00",
-        "category": "drone",
-        "severity": "high",
-        "title": "Ambasadorul României în Republica Moldova reacționează după ce o dronă s-a prăbușit pe teritoriul țării: Rusia demonstrează dispreț",
-        "source": "Digi24",
-        "url": "https://www.digi24.ro/stiri/actualitate/ambasadorul-romaniei-in-republica-moldova-reactioneaza-dupa-ce-o-drona-s-a-prabusit-pe-teritoriul-tarii-rusia-demonstreaza-dispret-4096229",
-        "source_file": "local_events.geojson",
-        "classification_source": "security_classifier_compatible_local",
-        "actual_incident": true,
-        "risk_eligible": null,
-        "article_role": "incident",
-        "incident_family": "air",
-        "incident_subcategory": "drone",
-        "incident_subtype": "drone_strike",
-        "classification_confidence": 0.82,
-        "matched_rule_id": "AIR.DRONE.STRIKE",
-        "fingerprint_hash": "7c0403dd00b145dc29aacacb"
-      }
-    ],
+    "Hungary": [],
+    "Romania": [],
     "Slovakia": [],
-    "Poland": [],
+    "Poland": [
+      {
+        "id": "9ef0599e688a95e67260",
+        "date": "2026-12-28",
+        "time": "2026-12-28T10:55:12+00:00",
+        "category": "drone",
+        "severity": "high",
+        "title": "Object that hit Poland likely Russian jet-powered attack drone armed with warhead, say investigators",
+        "source": "NotesFromPoland",
+        "url": "https://notesfrompoland.com/2026/12/28/object-that-hit-poland-likely-russian-jet-powered-attack-drone-armed-with-warhead-say-investigators/",
+        "source_file": "local_events.geojson",
+        "classification_source": "security_classifier_compatible_local",
+        "actual_incident": true,
+        "risk_eligible": null,
+        "article_role": "incident",
+        "incident_family": "air",
+        "incident_subcategory": "drone",
+        "incident_subtype": "drone_strike",
+        "classification_confidence": 0.82,
+        "matched_rule_id": "AIR.DRONE.STRIKE",
+        "fingerprint_hash": "8456d58da2c8dde9460f8104"
+      }
+    ],
     "Lithuania": [],
     "Latvia": [],
     "Estonia": [

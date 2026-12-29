@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-29T14:29:46.484808+00:00",
+  "generated_utc": "2026-12-29T23:10:20.426927+00:00",
   "purpose": "Exact validated incident records admitted to cee_country_risk_v2.",
   "model": "cee_country_risk_v2",
   "window_days": 7,
@@ -34,12 +34,12 @@
       "source_files": {}
     },
     "Poland": {
-      "incident_count": 1,
+      "incident_count": 2,
       "category_counts": {
-        "drone": 1
+        "drone": 2
       },
       "source_files": {
-        "local_events.geojson": 1
+        "local_events.geojson": 2
       }
     },
     "Lithuania": {
@@ -53,13 +53,9 @@
       "source_files": {}
     },
     "Estonia": {
-      "incident_count": 1,
-      "category_counts": {
-        "kinetic_attack": 1
-      },
-      "source_files": {
-        "local_events.geojson": 1
-      }
+      "incident_count": 0,
+      "category_counts": {},
+      "source_files": {}
     }
   },
   "countries": {
@@ -91,6 +87,27 @@
     "Slovakia": [],
     "Poland": [
       {
+        "id": "c178800a4b8d38a73604",
+        "date": "2026-12-29",
+        "time": "2026-12-29T14:56:55+00:00",
+        "category": "drone",
+        "severity": "high",
+        "title": "Downed drone “unequivocally Russian and I’ll send evidence to Kremlin,” says Polish PM after Putin denial",
+        "source": "NotesFromPoland",
+        "url": "https://notesfrompoland.com/2026/12/29/downed-drone-unequivocally-russian-and-ill-send-evidence-to-kremlin-says-polish-pm-after-putin-denial/",
+        "source_file": "local_events.geojson",
+        "classification_source": "security_classifier_compatible_local",
+        "actual_incident": true,
+        "risk_eligible": null,
+        "article_role": "incident",
+        "incident_family": "air",
+        "incident_subcategory": "drone",
+        "incident_subtype": "drone_strike",
+        "classification_confidence": 0.82,
+        "matched_rule_id": "AIR.DRONE.STRIKE",
+        "fingerprint_hash": "741361f0d521fd9dc832bde8"
+      },
+      {
         "id": "9ef0599e688a95e67260",
         "date": "2026-12-28",
         "time": "2026-12-28T10:55:12+00:00",
@@ -114,28 +131,6 @@
     ],
     "Lithuania": [],
     "Latvia": [],
-    "Estonia": [
-      {
-        "id": "0606fe490273bc60d50a",
-        "date": "2026-12-26",
-        "time": "2026-12-26T08:21:00+00:00",
-        "category": "kinetic_attack",
-        "severity": "high",
-        "title": "Estonian leaders support Finland after suspected Russian missile shot down",
-        "source": "ERR",
-        "url": "https://news.err.ee/1610233942/estonian-leaders-support-finland-after-suspected-russian-missile-shot-down",
-        "source_file": "local_events.geojson",
-        "classification_source": "security_classifier_compatible_local",
-        "actual_incident": true,
-        "risk_eligible": null,
-        "article_role": "incident",
-        "incident_family": "air",
-        "incident_subcategory": "missile",
-        "incident_subtype": "missile_interception",
-        "classification_confidence": 0.82,
-        "matched_rule_id": "AIR.MISSILE.INTERCEPT",
-        "fingerprint_hash": "db07c2bbca0a0fe600495afa"
-      }
-    ]
+    "Estonia": []
   }
 }

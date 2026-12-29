@@ -1,9 +1,513 @@
 {
   "type": "FeatureCollection",
-  "generated_utc": "2026-12-29T01:39:15.384074+00:00",
+  "generated_utc": "2026-12-29T14:29:38.739798+00:00",
   "classifier_version": "1.1.0",
   "taxonomy_version": "1.0.1",
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.5033,
+          47.1625
+        ]
+      },
+      "properties": {
+        "id": "df930eb5dd15c7cf9857",
+        "title": "Az Európai Bizottsághoz fordul a Fidesz, miután az Euronews arról írt, Magyarék már a választások előtt Von der Leyennel egyeztettek",
+        "summary": "A volt kormánypártok szerint ha mindez bebizonyosodik, az „a magyarországi választásokba történő, példátlanul durva külföldi beavatkozás gyanúját veti fel”.",
+        "source": "HVG",
+        "url": "https://hvg.hu/itthon/20261229_europai-bizottsag-ursula-von-der-leyen-magyar-peter-tisza-part-egyeztetes-valasztasok-elott-fidesz-kdnp-level",
+        "published": "Tue, 29 Dec 2026 09:33:29 Z",
+        "country": "Hungary",
+        "city": null,
+        "family": "intelligence",
+        "subcategory": "foreign_interference",
+        "subtype": "foreign_interference",
+        "object": "unknown",
+        "action": "unknown",
+        "actor": "unknown",
+        "target": "unknown",
+        "context": [
+          "külföldi beavatkozás"
+        ],
+        "consequences": [],
+        "severity": "medium",
+        "confidence": 0.76,
+        "article_role": "incident",
+        "actual_incident": true,
+        "matched_rule_id": "INTELLIGENCE.FOREIGN.INTERFERENCE",
+        "fingerprint": {
+          "country": "Hungary",
+          "family": "intelligence",
+          "subcategory": "foreign_interference",
+          "subtype": "foreign_interference",
+          "object": "unknown",
+          "action": "unknown",
+          "actor": "unknown",
+          "target": "unknown",
+          "place": "Hungary",
+          "event_date": "Tue, 29 De",
+          "hash": "4877b7186ce7b98941df2baa"
+        },
+        "classifier_version": "1.1.0",
+        "taxonomy_version": "1.0.1",
+        "matched_terms": {
+          "article_role": [],
+          "objects": [],
+          "actions": [],
+          "targets": [],
+          "actors": [],
+          "consequences": [],
+          "extra_context": [
+            "feed_country=Hungary",
+            "geocode_quality=country_fallback"
+          ]
+        },
+        "negative_terms": [],
+        "confidence_components": {
+          "base": 0.2,
+          "object_match": 0.2,
+          "action_match": 0.2,
+          "country_match": 0.1,
+          "supporting_evidence": 0.06
+        },
+        "candidate_rules": [
+          {
+            "rule_id": "INTELLIGENCE.FOREIGN.INTERFERENCE",
+            "family": "intelligence",
+            "subcategory": "foreign_interference",
+            "subtype": "foreign_interference",
+            "severity": "medium",
+            "priority": 0,
+            "score": 0.97,
+            "matched": true,
+            "missing": [],
+            "matched_context": [
+              "külföldi beavatkozás"
+            ]
+          },
+          {
+            "rule_id": "AIR.DRONE.DETECTION",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_detection",
+            "severity": "low",
+            "priority": 0,
+            "score": 0.0,
+            "matched": false,
+            "missing": [
+              "objects:all:drone",
+              "actions:all:detected"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.INTRUSION",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_intrusion",
+            "severity": "medium",
+            "priority": 0,
+            "score": 0.0,
+            "matched": false,
+            "missing": [
+              "objects:all:drone",
+              "actions:all:entered"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.INTERCEPT",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_interception",
+            "severity": "medium",
+            "priority": 0,
+            "score": 0.0,
+            "matched": false,
+            "missing": [
+              "objects:all:drone",
+              "actions:all:intercepted"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.SHOOTDOWN",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_shootdown",
+            "severity": "high",
+            "priority": 0,
+            "score": 0.0,
+            "matched": false,
+            "missing": [
+              "objects:all:drone",
+              "actions:all:shot_down"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.STRIKE",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_strike",
+            "severity": "high",
+            "priority": 0,
+            "score": 0.0,
+            "matched": false,
+            "missing": [
+              "objects:all:drone",
+              "actions:any:attacked,exploded,impact"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.MISSILE.DETECTION",
+            "family": "air",
+            "subcategory": "missile",
+            "subtype": "missile_detection",
+            "severity": "medium",
+            "priority": 0,
+            "score": 0.0,
+            "matched": false,
+            "missing": [
+              "objects:all:missile",
+              "actions:all:detected"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.MISSILE.INTERCEPT",
+            "family": "air",
+            "subcategory": "missile",
+            "subtype": "missile_interception",
+            "severity": "high",
+            "priority": 0,
+            "score": 0.0,
+            "matched": false,
+            "missing": [
+              "objects:all:missile",
+              "actions:any:intercepted,shot_down"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.MISSILE.IMPACT",
+            "family": "air",
+            "subcategory": "missile",
+            "subtype": "missile_impact",
+            "severity": "high",
+            "priority": 0,
+            "score": 0.0,
+            "matched": false,
+            "missing": [
+              "objects:all:missile",
+              "actions:any:exploded,impact"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.AIRCRAFT.INCIDENT",
+            "family": "air",
+            "subcategory": "aircraft",
+            "subtype": "military_aircraft_incident",
+            "severity": "medium",
+            "priority": 0,
+            "score": 0.0,
+            "matched": false,
+            "missing": [
+              "objects:all:military_aircraft",
+              "actions:any:damaged,entered,impact"
+            ],
+            "matched_context": []
+          }
+        ],
+        "rejection_reason": null,
+        "full_article_enriched": false,
+        "article_text_chars": 0,
+        "article_fetch_source": "not_requested",
+        "article_text_excerpt": "",
+        "place": "Hungary",
+        "time": "Tue, 29 Dec 2026 09:33:29 Z",
+        "category": "intelligence",
+        "kind": "local_media",
+        "geocode_quality": "country_fallback",
+        "force_included": false,
+        "source_count": 1,
+        "sources": [
+          "HVG"
+        ],
+        "urls": [
+          "https://hvg.hu/itthon/20261229_europai-bizottsag-ursula-von-der-leyen-magyar-peter-tisza-part-egyeztetes-valasztasok-elott-fidesz-kdnp-level"
+        ],
+        "merged_titles": [
+          "Az Európai Bizottsághoz fordul a Fidesz, miután az Euronews arról írt, Magyarék már a választások előtt Von der Leyennel egyeztettek"
+        ],
+        "incident_family": "intelligence",
+        "incident_subcategory": "foreign_interference",
+        "incident_subtype": "foreign_interference",
+        "incident_object": "unknown",
+        "incident_action": "unknown",
+        "incident_actor": "unknown",
+        "incident_target": "unknown",
+        "classification_confidence": 0.76
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.008,
+          45.435
+        ]
+      },
+      "properties": {
+        "id": "daa2b13facff071db80e",
+        "title": "Atacuri tot mai frecvente cu drone în apropierea României. Cum reacționează MApN și ce măsuri de apărare a luat",
+        "summary": "Ministerul Apărării Naționale (MApN) anunță o intensificare a acțiunilor militare în regiunea Mării Negre, în special a atacurilor cu drone în apropierea frontierelor României cu Ucraina și Republica Moldova, care generează riscuri suplimentare pentru securitatea spațiului aerian național și pentru populația din zonele de frontieră. În perioada 26–29 decembrie, au fost executate zece misiuni de poliție aeriană și au fost transmise 13 mesaje RO-Alert în județele Tulcea și Galați.",
+        "source": "Digi24",
+        "url": "https://www.digi24.ro/stiri/actualitate/atacuri-tot-mai-frecvente-cu-drone-in-apropierea-romaniei-cum-reactioneaza-mapn-si-ce-masuri-de-aparare-a-luat-4099011",
+        "published": "Tue, 29 Dec 2026 16:14:59 +0200",
+        "country": "Romania",
+        "city": "Galați",
+        "family": "air",
+        "subcategory": "drone",
+        "subtype": "drone_detection",
+        "object": "drone",
+        "action": "detected",
+        "actor": "ukraine",
+        "target": "unknown",
+        "context": [],
+        "consequences": [],
+        "severity": "low",
+        "confidence": 0.9,
+        "article_role": "incident",
+        "actual_incident": true,
+        "matched_rule_id": "AIR.DRONE.DETECTION",
+        "fingerprint": {
+          "country": "Romania",
+          "family": "air",
+          "subcategory": "drone",
+          "subtype": "drone_detection",
+          "object": "drone",
+          "action": "detected",
+          "actor": "ukraine",
+          "target": "unknown",
+          "place": "Galați",
+          "event_date": "Tue, 29 De",
+          "hash": "ece760715921a012c3dd8719"
+        },
+        "classifier_version": "1.1.0",
+        "taxonomy_version": "1.0.1",
+        "matched_terms": {
+          "article_role": [],
+          "objects": [
+            "drone"
+          ],
+          "actions": [
+            "detected",
+            "detectat"
+          ],
+          "targets": [],
+          "actors": [
+            "ukraine",
+            "ucraina",
+            "nato"
+          ],
+          "consequences": [],
+          "extra_context": [
+            "feed_country=Romania",
+            "geocode_quality=city"
+          ]
+        },
+        "negative_terms": [],
+        "confidence_components": {
+          "base": 0.2,
+          "object_match": 0.2,
+          "action_match": 0.2,
+          "actor_match": 0.06,
+          "country_match": 0.1,
+          "city_match": 0.08,
+          "supporting_evidence": 0.06
+        },
+        "candidate_rules": [
+          {
+            "rule_id": "AIR.DRONE.DETECTION",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_detection",
+            "severity": "low",
+            "priority": 0,
+            "score": 2.26,
+            "matched": true,
+            "missing": [],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.INTRUSION",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_intrusion",
+            "severity": "medium",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "actions:all:entered"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.INTERCEPT",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_interception",
+            "severity": "medium",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "actions:all:intercepted"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.SHOOTDOWN",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_shootdown",
+            "severity": "high",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "actions:all:shot_down"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.DRONE.STRIKE",
+            "family": "air",
+            "subcategory": "drone",
+            "subtype": "drone_strike",
+            "severity": "high",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "actions:any:attacked,exploded,impact"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.MISSILE.DETECTION",
+            "family": "air",
+            "subcategory": "missile",
+            "subtype": "missile_detection",
+            "severity": "medium",
+            "priority": 0,
+            "score": 1.1,
+            "matched": false,
+            "missing": [
+              "objects:all:missile"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.MISSILE.INTERCEPT",
+            "family": "air",
+            "subcategory": "missile",
+            "subtype": "missile_interception",
+            "severity": "high",
+            "priority": 0,
+            "score": 0.0,
+            "matched": false,
+            "missing": [
+              "objects:all:missile",
+              "actions:any:intercepted,shot_down"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.MISSILE.IMPACT",
+            "family": "air",
+            "subcategory": "missile",
+            "subtype": "missile_impact",
+            "severity": "high",
+            "priority": 0,
+            "score": 0.0,
+            "matched": false,
+            "missing": [
+              "objects:all:missile",
+              "actions:any:exploded,impact"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "AIR.AIRCRAFT.INCIDENT",
+            "family": "air",
+            "subcategory": "aircraft",
+            "subtype": "military_aircraft_incident",
+            "severity": "medium",
+            "priority": 0,
+            "score": 0.0,
+            "matched": false,
+            "missing": [
+              "objects:all:military_aircraft",
+              "actions:any:damaged,entered,impact"
+            ],
+            "matched_context": []
+          },
+          {
+            "rule_id": "GROUND.EXPLOSIVE.ATTACK",
+            "family": "ground",
+            "subcategory": "explosive_attack",
+            "subtype": "explosive_attack",
+            "severity": "high",
+            "priority": 0,
+            "score": 0.0,
+            "matched": false,
+            "missing": [
+              "objects:all:explosive_device",
+              "actions:any:attacked,exploded"
+            ],
+            "matched_context": []
+          }
+        ],
+        "rejection_reason": null,
+        "full_article_enriched": true,
+        "article_text_chars": 3209,
+        "article_fetch_source": "network",
+        "article_text_excerpt": "Ministerul Apărării Naționale (MApN) anunță o intensificare a acțiunilor militare în regiunea Mării Negre, în special a atacurilor cu drone în apropierea frontierelor României cu Ucraina și Republica Moldova, care generează riscuri suplimentare pentru securitatea spațiului aerian național și pentru populația din zonele de frontieră. În perioada 26–29 decembrie, au fost executate zece misiuni de poliție aeriană și au fost transmise 13 mesaje RO-Alert în județele Tulcea și Galați. Armata României monitorizează permanent situația de securitate din regiune și adaptează măsurile de supraveghere și apărare în funcție de evoluția amenințărilor, în strânsă coordonare cu structurile de comandă ale NATO, potrivit unei informări de presă transmise marți de MApN. „Creșterea frecvenței alertelor aeriene din ultima perioadă reflectă atât intensificarea acțiunilor militare, cât și nivelul de vigilență al forțelor române și aliate”, precizează ministerul. Ministerul Apărării subliniază că Armata Român",
+        "place": "Galați",
+        "time": "Tue, 29 Dec 2026 16:14:59 +0200",
+        "category": "air",
+        "kind": "local_media",
+        "geocode_quality": "city",
+        "force_included": false,
+        "source_count": 1,
+        "sources": [
+          "Digi24"
+        ],
+        "urls": [
+          "https://www.digi24.ro/stiri/actualitate/atacuri-tot-mai-frecvente-cu-drone-in-apropierea-romaniei-cum-reactioneaza-mapn-si-ce-masuri-de-aparare-a-luat-4099011"
+        ],
+        "merged_titles": [
+          "Atacuri tot mai frecvente cu drone în apropierea României. Cum reacționează MApN și ce măsuri de apărare a luat"
+        ],
+        "incident_family": "air",
+        "incident_subcategory": "drone",
+        "incident_subtype": "drone_detection",
+        "incident_object": "drone",
+        "incident_action": "detected",
+        "incident_actor": "ukraine",
+        "incident_target": "unknown",
+        "classification_confidence": 0.9
+      }
+    },
     {
       "type": "Feature",
       "geometry": {

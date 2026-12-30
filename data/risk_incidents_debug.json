@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-29T23:10:20.426927+00:00",
+  "generated_utc": "2026-12-30T04:31:20.756570+00:00",
   "purpose": "Exact validated incident records admitted to cee_country_risk_v2.",
   "model": "cee_country_risk_v2",
   "window_days": 7,
   "totals": {
-    "incident_count": 3,
-    "local_event_count": 3,
+    "incident_count": 6,
+    "local_event_count": 6,
     "crossborder_event_count": 0
   },
   "country_summary": {
@@ -20,12 +20,13 @@
       "source_files": {}
     },
     "Romania": {
-      "incident_count": 1,
+      "incident_count": 3,
       "category_counts": {
-        "drone": 1
+        "drone": 2,
+        "infrastructure_disruption": 1
       },
       "source_files": {
-        "local_events.geojson": 1
+        "local_events.geojson": 3
       }
     },
     "Slovakia": {
@@ -53,15 +54,61 @@
       "source_files": {}
     },
     "Estonia": {
-      "incident_count": 0,
-      "category_counts": {},
-      "source_files": {}
+      "incident_count": 1,
+      "category_counts": {
+        "kinetic_attack": 1
+      },
+      "source_files": {
+        "local_events.geojson": 1
+      }
     }
   },
   "countries": {
     "Czech Republic": [],
     "Hungary": [],
     "Romania": [
+      {
+        "id": "81d3581d4b65ac32e198",
+        "date": "2026-12-29",
+        "time": "2026-12-29T19:12:47+00:00",
+        "category": "infrastructure_disruption",
+        "severity": "high",
+        "title": "Apel al arheologilor către Guvern: Fără recompense financiare pentru comorile găsite cu detectorul de metale / „Contextul distrus nu mai poate fi reconstituit” / Comisia de Arheologie cere stoparea căutărilor necontrolate de artefacte",
+        "source": "G4Media",
+        "url": "https://www.g4media.ro/apel-al-arheologilor-catre-guvern-fara-recompense-financiare-pentru-comorile-gasite-cu-detectorul-de-metale-contextul-distrus-nu-mai-poate-fi-reconstituit-comisia-de-arheologie.html",
+        "source_file": "local_events.geojson",
+        "classification_source": "security_classifier_compatible_local",
+        "actual_incident": true,
+        "risk_eligible": null,
+        "article_role": "incident",
+        "incident_family": "maritime",
+        "incident_subcategory": "ship_incident",
+        "incident_subtype": "ship_attack",
+        "classification_confidence": 0.76,
+        "matched_rule_id": "MARITIME.SHIP.ATTACK",
+        "fingerprint_hash": "58faac8056f25d9c5c6a3da0"
+      },
+      {
+        "id": "e91caa10d069cbee03e9",
+        "date": "2026-12-29",
+        "time": "2026-12-29T15:34:23+00:00",
+        "category": "drone",
+        "severity": "low",
+        "title": "Val de alerte de dronă în România: S-a ajuns la zece în mai puțin de 24 de ore",
+        "source": "Digi24",
+        "url": "https://www.digi24.ro/stiri/actualitate/val-de-alerte-de-drona-in-romania-s-a-ajuns-la-zece-in-mai-putin-de-24-de-ore-4099209",
+        "source_file": "local_events.geojson",
+        "classification_source": "security_classifier_compatible_local",
+        "actual_incident": true,
+        "risk_eligible": null,
+        "article_role": "incident",
+        "incident_family": "air",
+        "incident_subcategory": "drone",
+        "incident_subtype": "drone_detection",
+        "classification_confidence": 0.98,
+        "matched_rule_id": "AIR.DRONE.DETECTION",
+        "fingerprint_hash": "0dc32521318429a15a180879"
+      },
       {
         "id": "daa2b13facff071db80e",
         "date": "2026-12-29",
@@ -131,6 +178,28 @@
     ],
     "Lithuania": [],
     "Latvia": [],
-    "Estonia": []
+    "Estonia": [
+      {
+        "id": "0606fe490273bc60d50a",
+        "date": "2026-12-26",
+        "time": "2026-12-26T08:21:00+00:00",
+        "category": "kinetic_attack",
+        "severity": "high",
+        "title": "Estonian leaders support Finland after suspected Russian missile shot down",
+        "source": "ERR",
+        "url": "https://news.err.ee/1610233942/estonian-leaders-support-finland-after-suspected-russian-missile-shot-down",
+        "source_file": "local_events.geojson",
+        "classification_source": "security_classifier_compatible_local",
+        "actual_incident": true,
+        "risk_eligible": null,
+        "article_role": "incident",
+        "incident_family": "air",
+        "incident_subcategory": "missile",
+        "incident_subtype": "missile_interception",
+        "classification_confidence": 0.82,
+        "matched_rule_id": "AIR.MISSILE.INTERCEPT",
+        "fingerprint_hash": "db07c2bbca0a0fe600495afa"
+      }
+    ]
   }
 }

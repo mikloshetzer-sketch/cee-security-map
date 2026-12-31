@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-31T13:58:22.056617+00:00",
+  "generated_utc": "2026-12-31T23:13:52.292234+00:00",
   "purpose": "Exact validated incident records admitted to cee_country_risk_v2.",
   "model": "cee_country_risk_v2",
   "window_days": 7,
   "totals": {
-    "incident_count": 2,
-    "local_event_count": 2,
+    "incident_count": 3,
+    "local_event_count": 3,
     "crossborder_event_count": 0
   },
   "country_summary": {
@@ -30,12 +30,12 @@
       "source_files": {}
     },
     "Poland": {
-      "incident_count": 2,
+      "incident_count": 3,
       "category_counts": {
-        "drone": 2
+        "drone": 3
       },
       "source_files": {
-        "local_events.geojson": 2
+        "local_events.geojson": 3
       }
     },
     "Lithuania": {
@@ -60,6 +60,27 @@
     "Romania": [],
     "Slovakia": [],
     "Poland": [
+      {
+        "id": "a96b1aa68821f91f53b3",
+        "date": "2026-12-31",
+        "time": "2026-12-31T18:09:12+00:00",
+        "category": "drone",
+        "severity": "high",
+        "title": "Co spadło pod Hrubieszowem? Polski rząd wysłał notę do Rosji ze zdjęciami",
+        "source": "TVN24",
+        "url": "https://tvn24.pl/polska/dron-pod-hrubieszowem-polski-rzad-wyslal-note-protestacyjna-do-rosji-ze-zdjeciami-szczatkow-maszyny-st9412758",
+        "source_file": "local_events.geojson",
+        "classification_source": "security_classifier_compatible_local",
+        "actual_incident": true,
+        "risk_eligible": null,
+        "article_role": "incident",
+        "incident_family": "air",
+        "incident_subcategory": "drone",
+        "incident_subtype": "drone_strike",
+        "classification_confidence": 0.76,
+        "matched_rule_id": "AIR.DRONE.STRIKE",
+        "fingerprint_hash": "88445505c7b16f360345ff4d"
+      },
       {
         "id": "c178800a4b8d38a73604",
         "date": "2026-12-29",

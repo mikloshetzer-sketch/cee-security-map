@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2027-01-01T23:15:19.759253+00:00",
+  "generated_utc": "2027-01-02T04:23:59.299902+00:00",
   "purpose": "Exact validated incident records admitted to cee_country_risk_v2.",
   "model": "cee_country_risk_v2",
   "window_days": 7,
   "totals": {
-    "incident_count": 3,
-    "local_event_count": 3,
+    "incident_count": 2,
+    "local_event_count": 2,
     "crossborder_event_count": 0
   },
   "country_summary": {
@@ -20,13 +20,9 @@
       "source_files": {}
     },
     "Romania": {
-      "incident_count": 1,
-      "category_counts": {
-        "cyber": 1
-      },
-      "source_files": {
-        "local_events.geojson": 1
-      }
+      "incident_count": 0,
+      "category_counts": {},
+      "source_files": {}
     },
     "Slovakia": {
       "incident_count": 0,
@@ -61,29 +57,7 @@
   "countries": {
     "Czech Republic": [],
     "Hungary": [],
-    "Romania": [
-      {
-        "id": "b0e14886ede6a0694416",
-        "date": "2027-01-01",
-        "time": "2027-01-01T15:36:12+00:00",
-        "category": "cyber",
-        "severity": "high",
-        "title": "Un nou lanț de magazine din România a fost atacat cibernetic. Mesajul transmis clienților",
-        "source": "HotNews",
-        "url": "https://hotnews.ro/animax-un-nou-lant-de-magazine-din-romania-a-fost-atacat-cibernetic-mesajul-transmis-clientilor-2447162",
-        "source_file": "local_events.geojson",
-        "classification_source": "security_classifier_compatible_local",
-        "actual_incident": true,
-        "risk_eligible": null,
-        "article_role": "incident",
-        "incident_family": "cyber",
-        "incident_subcategory": "intrusion",
-        "incident_subtype": "cyber_intrusion",
-        "classification_confidence": 0.76,
-        "matched_rule_id": "CYBER.INTRUSION",
-        "fingerprint_hash": "46bf54efbdc1e445c58ab52a"
-      }
-    ],
+    "Romania": [],
     "Slovakia": [],
     "Poland": [
       {
